@@ -1,0 +1,103 @@
+{
+  "id": "md",
+  "name": "Maryland",
+  "law": "Maryland Public Information Act, Md. Code, General Provisions 4-101 et seq.",
+  "clock": {
+    "count": 30,
+    "unit": "calendar",
+    "words": "30",
+    "unitWords": "calendar days",
+    "citation": "Md. Code, General Provisions 4-203(a)(1)",
+    "requires": "decide-and-notify"
+  },
+  "events": [
+    {
+      "kind": "delay notice",
+      "words": "10 working days",
+      "citation": "Md. Code, General Provisions 4-203(b)(2)",
+      "rule": "delay"
+    }
+  ],
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Md. Code, General Provisions 4-203(a)(1)",
+    "note": "The statute counts from the custodian's receipt of the application and has no after-hours or closed-day receipt rule, so the clock counts from the date received, which gives the earlier deadline. The 30-day period is calendar days (the statute uses 'working days' where it means business days, and 'days' otherwise). The statute's computation-of-time rule for a last day that falls on a weekend or holiday was not found in the fetched text, so no roll-forward is modeled; a deadline on a weekend or holiday is therefore shown as the plain 30th day."
+  },
+  "holidays": {
+    "citation": "Not used: the clock counts calendar days",
+    "fixed": [],
+    "nth": [],
+    "easter": [],
+    "published": [],
+    "words": "Maryland state holidays",
+    "note": "The 30-day clock counts calendar days, so no holiday table is used. The delay notice (10 working days) is shown as an event and is not counted."
+  },
+  "extension": {
+    "count": 30,
+    "unit": "calendar",
+    "citation": "Md. Code, General Provisions 4-203(d)(1)",
+    "conditions": "Only with the consent of the applicant. The statute lets any time limit under section 4-203 be extended by up to 30 days in this way.",
+    "notice": "The custodian's written notice of the delay under 4-203(b)(2) names the time it expects to need and the reason for the delay."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Md. Code, General Provisions 4-203(a)(1)",
+      "quote": "the custodian shall grant or deny the application promptly, but not more than 30 days after receiving the application.",
+      "urls": [
+        "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&enactments=false&section=4-203"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&enactments=false&section=4-203",
+            "found": true,
+            "sha256": "203ef7d0d7cfb6bb3d4e07b7542d4740a3393396be3b3b965708ddd0752ebcfe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "delay",
+      "citation": "Md. Code, General Provisions 4-203(b)(2)",
+      "quote": "If the custodian reasonably believes that it will take more than 10 working days to produce the public record, the custodian shall indicate in writing or by electronic mail within 10 working days after receipt of the request:",
+      "urls": [
+        "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&enactments=false&section=4-203"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&enactments=false&section=4-203",
+            "found": true,
+            "sha256": "203ef7d0d7cfb6bb3d4e07b7542d4740a3393396be3b3b965708ddd0752ebcfe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "Md. Code, General Provisions 4-203(d)(1)",
+      "quote": "Any time limit imposed under this section: (1) with the consent of the applicant, may be extended for not more than 30 days;",
+      "urls": [
+        "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&enactments=false&section=4-203"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&enactments=false&section=4-203",
+            "found": true,
+            "sha256": "203ef7d0d7cfb6bb3d4e07b7542d4740a3393396be3b3b965708ddd0752ebcfe"
+          }
+        ]
+      }
+    }
+  ]
+}

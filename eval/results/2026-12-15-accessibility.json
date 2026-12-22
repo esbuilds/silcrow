@@ -1,0 +1,2318 @@
+{
+ "at": "2026-12-15T17:56:08.116Z",
+ "rerunAt": "2026-12-15T18:04:28.935Z",
+ "site": "https://one-atlas-zize.atlassian.net",
+ "widths": [
+  280,
+  375,
+  768,
+  1024,
+  1440
+ ],
+ "themes": [
+  "light",
+  "dark"
+ ],
+ "results": [
+  {
+   "screen": "panel-before-search",
+   "theme": "light",
+   "width": 280,
+   "url": "/browse/REC-2",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-before-search",
+   "theme": "light",
+   "width": 375,
+   "url": "/browse/REC-2",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-before-search",
+   "theme": "light",
+   "width": 768,
+   "url": "/browse/REC-2",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-before-search",
+   "theme": "light",
+   "width": 1024,
+   "url": "/browse/REC-2",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-before-search",
+   "theme": "light",
+   "width": 1440,
+   "url": "/browse/REC-2",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-before-search",
+   "theme": "dark",
+   "width": 280,
+   "url": "/browse/REC-2",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-before-search",
+   "theme": "dark",
+   "width": 375,
+   "url": "/browse/REC-2",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-before-search",
+   "theme": "dark",
+   "width": 768,
+   "url": "/browse/REC-2",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21,
+   "rerun": true
+  },
+  {
+   "screen": "panel-before-search",
+   "theme": "dark",
+   "width": 1024,
+   "url": "/browse/REC-2",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-before-search",
+   "theme": "dark",
+   "width": 1440,
+   "url": "/browse/REC-2",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-search",
+   "theme": "light",
+   "width": 280,
+   "url": "/browse/REC-29",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      ".css-rijq8a:nth-child(1) > ._42d1HA1Y8M._37wbyuFlnN._17lj8p1Y8M > ._17lj8p2ADO._42d1HA2ADO._0aFT5v1qpb:nth-child(4) > ._46hvQmNvrM._0xmtkoNvrM._42KcrLnXvL > ._2DoaPjYbGa._3Uh30Oz8Lp[placeholder=\"Reason (required)\"]",
+      ".css-rijq8a:nth-child(2) > ._42d1HA1Y8M._37wbyuFlnN._17lj8p1Y8M > ._17lj8p2ADO._42d1HA2ADO._0aFT5v1qpb:nth-child(4) > ._46hvQmNvrM._0xmtkoNvrM._42KcrLnXvL > ._2DoaPjYbGa._3Uh30Oz8Lp[placeholder=\"Reason (required)\"]"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (12px by 36px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 14px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-search",
+   "theme": "light",
+   "width": 375,
+   "url": "/browse/REC-29",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-search",
+   "theme": "light",
+   "width": 768,
+   "url": "/browse/REC-29",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21,
+   "rerun": true
+  },
+  {
+   "screen": "panel-after-search",
+   "theme": "light",
+   "width": 1024,
+   "url": "/browse/REC-29",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-search",
+   "theme": "light",
+   "width": 1440,
+   "url": "/browse/REC-29",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-search",
+   "theme": "dark",
+   "width": 280,
+   "url": "/browse/REC-29",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      ".css-rijq8a:nth-child(1) > ._42d1HA1Y8M._37wbyuFlnN._17lj8p1Y8M > ._17lj8p2ADO._42d1HA2ADO._0aFT5v1qpb:nth-child(4) > ._46hvQmNvrM._0xmtkoNvrM._42KcrLnXvL > ._2DoaPjYbGa._3Uh30Oz8Lp[placeholder=\"Reason (required)\"]",
+      ".css-rijq8a:nth-child(2) > ._42d1HA1Y8M._37wbyuFlnN._17lj8p1Y8M > ._17lj8p2ADO._42d1HA2ADO._0aFT5v1qpb:nth-child(4) > ._46hvQmNvrM._0xmtkoNvrM._42KcrLnXvL > ._2DoaPjYbGa._3Uh30Oz8Lp[placeholder=\"Reason (required)\"]"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (12px by 36px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 14px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-search",
+   "theme": "dark",
+   "width": 375,
+   "url": "/browse/REC-29",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-search",
+   "theme": "dark",
+   "width": 768,
+   "url": "/browse/REC-29",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-search",
+   "theme": "dark",
+   "width": 1024,
+   "url": "/browse/REC-29",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-search",
+   "theme": "dark",
+   "width": 1440,
+   "url": "/browse/REC-29",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-with-drafts",
+   "theme": "light",
+   "width": 280,
+   "url": "/browse/REC-24",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 14,
+     "targets": [
+      "._0bjKvDcjp5",
+      "#forge-app-dd57c-custodians",
+      ".css-rijq8a:nth-child(1) > ._42d1HA1Y8M._37wbyuFlnN._17lj8p1Y8M > ._17lj8p2ADO._42d1HA2ADO._0aFT5v1qpb:nth-child(5) > ._46hvQmNvrM._0xmtkoNvrM._42KcrLnXvL > ._2DoaPjYbGa._3Uh30Oz8Lp[placeholder=\"Reason (required)\"]",
+      ".css-rijq8a:nth-child(2) > ._42d1HA1Y8M._37wbyuFlnN._17lj8p1Y8M > ._17lj8p2ADO._42d1HA2ADO._0aFT5v1qpb:nth-child(5) > ._46hvQmNvrM._0xmtkoNvrM._42KcrLnXvL > ._2DoaPjYbGa._3Uh30Oz8Lp[placeholder=\"Reason (required)\"]",
+      ".css-rijq8a:nth-child(4) > ._42d1HA1Y8M._37wbyuFlnN._17lj8p1Y8M > ._17lj8p2ADO._42d1HA2ADO._0aFT5v1qpb:nth-child(5) > ._46hvQmNvrM._0xmtkoNvrM._42KcrLnXvL > ._2DoaPjYbGa._3Uh30Oz8Lp[placeholder=\"Reason (required)\"]"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-with-drafts",
+   "theme": "light",
+   "width": 375,
+   "url": "/browse/REC-24",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._0bjKvDcjp5",
+      "#forge-app-def6d-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-with-drafts",
+   "theme": "light",
+   "width": 768,
+   "url": "/browse/REC-24",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-be11c-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-with-drafts",
+   "theme": "light",
+   "width": 1024,
+   "url": "/browse/REC-24",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-2094b-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-with-drafts",
+   "theme": "light",
+   "width": 1440,
+   "url": "/browse/REC-24",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-c3a3c-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-with-drafts",
+   "theme": "dark",
+   "width": 280,
+   "url": "/browse/REC-24",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 15,
+     "targets": [
+      "._0bjKvDcjp5",
+      "#forge-app-e688e-custodians",
+      ".css-rijq8a:nth-child(1) > ._42d1HA1Y8M._37wbyuFlnN._17lj8p1Y8M > ._17lj8p2ADO._42d1HA2ADO._0aFT5v1qpb:nth-child(5) > ._46hvQmNvrM._0xmtkoNvrM._42KcrLnXvL > ._2DoaPjYbGa._3Uh30Oz8Lp[placeholder=\"Reason (required)\"]",
+      ".css-rijq8a:nth-child(2) > ._42d1HA1Y8M._37wbyuFlnN._17lj8p1Y8M > ._17lj8p2ADO._42d1HA2ADO._0aFT5v1qpb:nth-child(5) > ._46hvQmNvrM._0xmtkoNvrM._42KcrLnXvL > ._2DoaPjYbGa._3Uh30Oz8Lp[placeholder=\"Reason (required)\"]",
+      "._37wbyuFlnN._17lj8p2ADO._42d1HA2ADO:nth-child(14) > .css-rijq8a:nth-child(3) > ._42d1HA1Y8M._37wbyuFlnN._17lj8p1Y8M > ._17lj8p2ADO._42d1HA2ADO._0aFT5v1qpb:nth-child(4) > ._46hvQmNvrM._0xmtkoNvrM._42KcrLnXvL > ._2DoaPjYbGa._3Uh30Oz8Lp[placeholder=\"Reason (required)\"]"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-with-drafts",
+   "theme": "dark",
+   "width": 375,
+   "url": "/browse/REC-24",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._0bjKvDcjp5",
+      "#forge-app-d083c-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-with-drafts",
+   "theme": "dark",
+   "width": 768,
+   "url": "/browse/REC-24",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-564e3-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-with-drafts",
+   "theme": "dark",
+   "width": 1024,
+   "url": "/browse/REC-24",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-24da8-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-with-drafts",
+   "theme": "dark",
+   "width": 1440,
+   "url": "/browse/REC-24",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-044f0-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-send",
+   "theme": "light",
+   "width": 280,
+   "url": "/browse/REC-31",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"][target=\"_blank\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.75:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1868db, surrounding text: #292a2e)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-92b43-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-send",
+   "theme": "light",
+   "width": 375,
+   "url": "/browse/REC-31",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"][target=\"_blank\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.75:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1868db, surrounding text: #292a2e)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-c7b6e-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-send",
+   "theme": "light",
+   "width": 768,
+   "url": "/browse/REC-31",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"][target=\"_blank\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.75:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1868db, surrounding text: #292a2e)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-72e8b-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-send",
+   "theme": "light",
+   "width": 1024,
+   "url": "/browse/REC-31",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"][target=\"_blank\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.75:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1868db, surrounding text: #292a2e)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-607ab-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-send",
+   "theme": "light",
+   "width": 1440,
+   "url": "/browse/REC-31",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"][target=\"_blank\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.75:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1868db, surrounding text: #292a2e)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-a4b1c-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-send",
+   "theme": "dark",
+   "width": 280,
+   "url": "/browse/REC-31",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"][target=\"_blank\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.76:1 with the surrounding text. (Minimum contrast is 3:1, link text: #669df1, surrounding text: #cecfd2)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-0da8a-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-send",
+   "theme": "dark",
+   "width": 375,
+   "url": "/browse/REC-31",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"][target=\"_blank\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.76:1 with the surrounding text. (Minimum contrast is 3:1, link text: #669df1, surrounding text: #cecfd2)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-2cf29-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-send",
+   "theme": "dark",
+   "width": 768,
+   "url": "/browse/REC-31",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"][target=\"_blank\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.76:1 with the surrounding text. (Minimum contrast is 3:1, link text: #669df1, surrounding text: #cecfd2)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-a6e47-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-send",
+   "theme": "dark",
+   "width": 1024,
+   "url": "/browse/REC-31",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"][target=\"_blank\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.76:1 with the surrounding text. (Minimum contrast is 3:1, link text: #669df1, surrounding text: #cecfd2)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-43d1e-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "panel-after-send",
+   "theme": "dark",
+   "width": 1440,
+   "url": "/browse/REC-31",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 3,
+     "targets": [
+      "#react-select-6-input",
+      "#react-select-7-input",
+      "#react-select-8-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"][target=\"_blank\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.76:1 with the surrounding text. (Minimum contrast is 3:1, link text: #669df1, surrounding text: #cecfd2)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "nodes": 2,
+     "targets": [
+      "._2Y7lL4Pgdg",
+      "#forge-app-44ca9-custodians"
+     ],
+     "summary": "Fix any of the following:\n  Target has insufficient size (16px by 16px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 7.4px instead of at least 24px."
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "setup",
+   "theme": "light",
+   "width": 280,
+   "url": "/jira/settings/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.75:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1868db, surrounding text: #292a2e)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 16
+  },
+  {
+   "screen": "setup",
+   "theme": "light",
+   "width": 375,
+   "url": "/jira/settings/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.75:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1868db, surrounding text: #292a2e)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 16
+  },
+  {
+   "screen": "setup",
+   "theme": "light",
+   "width": 768,
+   "url": "/jira/settings/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.75:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1868db, surrounding text: #292a2e)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 16
+  },
+  {
+   "screen": "setup",
+   "theme": "light",
+   "width": 1024,
+   "url": "/jira/settings/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.75:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1868db, surrounding text: #292a2e)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 16
+  },
+  {
+   "screen": "setup",
+   "theme": "light",
+   "width": 1440,
+   "url": "/jira/settings/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 2.75:1 with the surrounding text. (Minimum contrast is 3:1, link text: #1868db, surrounding text: #292a2e)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 15
+  },
+  {
+   "screen": "setup",
+   "theme": "dark",
+   "width": 280,
+   "url": "/jira/settings/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.76:1 with the surrounding text. (Minimum contrast is 3:1, link text: #669df1, surrounding text: #cecfd2)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 16
+  },
+  {
+   "screen": "setup",
+   "theme": "dark",
+   "width": 375,
+   "url": "/jira/settings/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.76:1 with the surrounding text. (Minimum contrast is 3:1, link text: #669df1, surrounding text: #cecfd2)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 16
+  },
+  {
+   "screen": "setup",
+   "theme": "dark",
+   "width": 768,
+   "url": "/jira/settings/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.76:1 with the surrounding text. (Minimum contrast is 3:1, link text: #669df1, surrounding text: #cecfd2)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 16
+  },
+  {
+   "screen": "setup",
+   "theme": "dark",
+   "width": 1024,
+   "url": "/jira/settings/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.76:1 with the surrounding text. (Minimum contrast is 3:1, link text: #669df1, surrounding text: #cecfd2)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 16
+  },
+  {
+   "screen": "setup",
+   "theme": "dark",
+   "width": 1440,
+   "url": "/jira/settings/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1,
+     "targets": [
+      ".css-dldovr > a[rel=\"noopener noreferrer\"]"
+     ],
+     "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.76:1 with the surrounding text. (Minimum contrast is 3:1, link text: #669df1, surrounding text: #cecfd2)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 15
+  },
+  {
+   "screen": "docket",
+   "theme": "light",
+   "width": 280,
+   "url": "/jira/servicedesk/projects/REC/queues/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 6
+  },
+  {
+   "screen": "docket",
+   "theme": "light",
+   "width": 375,
+   "url": "/jira/servicedesk/projects/REC/queues/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 6
+  },
+  {
+   "screen": "docket",
+   "theme": "light",
+   "width": 768,
+   "url": "/jira/servicedesk/projects/REC/queues/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 6
+  },
+  {
+   "screen": "docket",
+   "theme": "light",
+   "width": 1024,
+   "url": "/jira/servicedesk/projects/REC/queues/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 6
+  },
+  {
+   "screen": "docket",
+   "theme": "light",
+   "width": 1440,
+   "url": "/jira/servicedesk/projects/REC/queues/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 6
+  },
+  {
+   "screen": "docket",
+   "theme": "dark",
+   "width": 280,
+   "url": "/jira/servicedesk/projects/REC/queues/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 6
+  },
+  {
+   "screen": "docket",
+   "theme": "dark",
+   "width": 375,
+   "url": "/jira/servicedesk/projects/REC/queues/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 6
+  },
+  {
+   "screen": "docket",
+   "theme": "dark",
+   "width": 768,
+   "url": "/jira/servicedesk/projects/REC/queues/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 6
+  },
+  {
+   "screen": "docket",
+   "theme": "dark",
+   "width": 1024,
+   "url": "/jira/servicedesk/projects/REC/queues/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 6
+  },
+  {
+   "screen": "docket",
+   "theme": "dark",
+   "width": 1440,
+   "url": "/jira/servicedesk/projects/REC/queues/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 6
+  },
+  {
+   "screen": "intake",
+   "theme": "light",
+   "width": 280,
+   "url": "/servicedesk/customer/portal/14/create/336",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 0
+  },
+  {
+   "screen": "intake",
+   "theme": "light",
+   "width": 375,
+   "url": "/servicedesk/customer/portal/14/create/336",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 0
+  },
+  {
+   "screen": "intake",
+   "theme": "light",
+   "width": 768,
+   "url": "/servicedesk/customer/portal/14/create/336",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 0
+  },
+  {
+   "screen": "intake",
+   "theme": "light",
+   "width": 1024,
+   "url": "/servicedesk/customer/portal/14/create/336",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 0
+  },
+  {
+   "screen": "intake",
+   "theme": "light",
+   "width": 1440,
+   "url": "/servicedesk/customer/portal/14/create/336",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 0
+  },
+  {
+   "screen": "intake",
+   "theme": "dark",
+   "width": 280,
+   "url": "/servicedesk/customer/portal/14/create/336",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 0
+  },
+  {
+   "screen": "intake",
+   "theme": "dark",
+   "width": 375,
+   "url": "/servicedesk/customer/portal/14/create/336",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 0
+  },
+  {
+   "screen": "intake",
+   "theme": "dark",
+   "width": 768,
+   "url": "/servicedesk/customer/portal/14/create/336",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 0
+  },
+  {
+   "screen": "intake",
+   "theme": "dark",
+   "width": 1024,
+   "url": "/servicedesk/customer/portal/14/create/336",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 0
+  },
+  {
+   "screen": "intake",
+   "theme": "dark",
+   "width": 1440,
+   "url": "/servicedesk/customer/portal/14/create/336",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 0
+  },
+  {
+   "screen": "requester-status",
+   "theme": "light",
+   "width": 280,
+   "url": "/servicedesk/customer/portal/14/REC-31",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 1
+  },
+  {
+   "screen": "requester-status",
+   "theme": "light",
+   "width": 375,
+   "url": "/servicedesk/customer/portal/14/REC-31",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 1
+  },
+  {
+   "screen": "requester-status",
+   "theme": "light",
+   "width": 768,
+   "url": "/servicedesk/customer/portal/14/REC-31",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 1
+  },
+  {
+   "screen": "requester-status",
+   "theme": "light",
+   "width": 1024,
+   "url": "/servicedesk/customer/portal/14/REC-31",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 1
+  },
+  {
+   "screen": "requester-status",
+   "theme": "light",
+   "width": 1440,
+   "url": "/servicedesk/customer/portal/14/REC-31",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 1
+  },
+  {
+   "screen": "requester-status",
+   "theme": "dark",
+   "width": 280,
+   "url": "/servicedesk/customer/portal/14/REC-31",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 1
+  },
+  {
+   "screen": "requester-status",
+   "theme": "dark",
+   "width": 375,
+   "url": "/servicedesk/customer/portal/14/REC-31",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 1
+  },
+  {
+   "screen": "requester-status",
+   "theme": "dark",
+   "width": 768,
+   "url": "/servicedesk/customer/portal/14/REC-31",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 1
+  },
+  {
+   "screen": "requester-status",
+   "theme": "dark",
+   "width": 1024,
+   "url": "/servicedesk/customer/portal/14/REC-31",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 1
+  },
+  {
+   "screen": "requester-status",
+   "theme": "dark",
+   "width": 1440,
+   "url": "/servicedesk/customer/portal/14/REC-31",
+   "found": true,
+   "violations": [],
+   "error": null,
+   "colorMode": "light",
+   "passes": 1
+  },
+  {
+   "screen": "public-log-signed-in",
+   "theme": "light",
+   "width": 280,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-in",
+   "theme": "light",
+   "width": 375,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-in",
+   "theme": "light",
+   "width": 768,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-in",
+   "theme": "light",
+   "width": 1024,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-in",
+   "theme": "light",
+   "width": 1440,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "light",
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-in",
+   "theme": "dark",
+   "width": 280,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-in",
+   "theme": "dark",
+   "width": 375,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-in",
+   "theme": "dark",
+   "width": 768,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-in",
+   "theme": "dark",
+   "width": 1024,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-in",
+   "theme": "dark",
+   "width": 1440,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": "dark",
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-out",
+   "theme": "light",
+   "width": 280,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": null,
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-out",
+   "theme": "light",
+   "width": 375,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": null,
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-out",
+   "theme": "light",
+   "width": 768,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": null,
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-out",
+   "theme": "light",
+   "width": 1024,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": null,
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-out",
+   "theme": "light",
+   "width": 1440,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": null,
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-out",
+   "theme": "dark",
+   "width": 280,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": null,
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-out",
+   "theme": "dark",
+   "width": 375,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": null,
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-out",
+   "theme": "dark",
+   "width": 768,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": null,
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-out",
+   "theme": "dark",
+   "width": 1024,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": null,
+   "passes": 21
+  },
+  {
+   "screen": "public-log-signed-out",
+   "theme": "dark",
+   "width": 1440,
+   "url": "/jira/apps/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928",
+   "found": true,
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1,
+     "targets": [
+      "#react-select-2-input"
+     ],
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ],
+   "error": null,
+   "colorMode": null,
+   "passes": 21
+  }
+ ]
+}

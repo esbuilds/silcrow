@@ -1,0 +1,40 @@
+/* Atlassian design tokens arrive with view.theme.enable(); the fallbacks are Jira light. No vh/vw: the Frame sizes
+   to content (Forge Frame limitations). */
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--ds-surface, #fff); color: var(--ds-text, #172b4d);
+  font: 14px/1.43 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+button { font: inherit; color: var(--ds-text, #172b4d); background: var(--ds-background-neutral, #091e420f);
+  border: 0; border-radius: 3px; padding: 6px 12px; cursor: pointer; }
+button[aria-pressed="true"] { background: var(--ds-background-selected, #e9f2ff); color: var(--ds-text-selected, #0c66e4); }
+:focus-visible { outline: 2px solid var(--ds-border-focused, #388bff); outline-offset: 2px; }
+a { color: var(--ds-link, #0c66e4); }
+.head { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 8px 0;
+  background: var(--ds-surface, #fff); border-bottom: 1px solid var(--ds-border, #091e4224); }
+.skip { position: absolute; left: -9999px; } .skip:focus { position: static; }
+.records { list-style: none; margin: 0; padding: 0; }
+.records li { display: flex; justify-content: space-between; gap: 8px; padding: 8px; border-radius: 3px; cursor: pointer; overflow-wrap: anywhere; }
+.records li[aria-selected="true"] { background: var(--ds-background-selected, #e9f2ff); }
+.records .state { color: var(--ds-text-subtle, #44546f); white-space: nowrap; }
+.paths { color: var(--ds-text-subtle, #44546f); padding-left: 16px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+h2 { font-size: 16px; margin: 8px 0; }
+.decide { border: 0; padding: 0; margin: 12px 0; display: grid; gap: 8px; max-width: 100%; }
+.decide textarea { width: 100%; font: inherit; color: inherit; background: var(--ds-background-input, #fff); border: 1px solid var(--ds-border-input, #8590a2); border-radius: 3px; padding: 6px; }
+button.primary { background: var(--ds-background-brand-bold, #0c66e4); color: var(--ds-text-inverse, #fff); }
+button[aria-disabled="true"], button:disabled { background: var(--ds-background-disabled, #091e4208); color: var(--ds-text-disabled, #091e424f); cursor: not-allowed; }
+.error { color: var(--ds-text-danger, #ae2e24); }
+.row { display: flex; flex-wrap: wrap; gap: 8px; }
+.note { color: var(--ds-text-subtle, #44546f); margin: 0; }
+.withhold { display: grid; gap: 8px; }
+.decide select { font: inherit; color: inherit; background: var(--ds-background-input, #fff); border: 1px solid var(--ds-border-input, #8590a2); border-radius: 3px; padding: 6px; max-width: 100%; }
+button.link { background: none; padding: 0; color: var(--ds-link, #0c66e4); text-decoration: underline; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; } dd { margin: 0; overflow-wrap: anywhere; }
+/* 280-599: one pane at a time. 600-899: stacked. 900+: 55/45. */
+.switch { display: flex; gap: 8px; margin: 8px 0; }
+.split { display: grid; gap: 16px; }
+.pane-record .right, .pane-decision .left { display: none; }
+@media (min-width: 600px) {
+  .switch { display: none; }
+  .pane-record .right, .pane-decision .left { display: block; }
+}
+@media (min-width: 900px) { .split { grid-template-columns: 55fr 45fr; } }

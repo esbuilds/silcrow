@@ -1,0 +1,31 @@
+{
+  "id": "ks",
+  "what": "Days Kansas executive-branch offices close, as the Department of Administration's Holidays for State of Kansas Executive Branch Employees pages list them for 2024 to 2027. Copied by hand from each page on 2026-12-15. Discretionary days are not closures and are not included. The Department's page is the executive branch's calendar; the Kansas Judicial Branch and the Board of Regents publish their own calendars, which are not used here.",
+  "years": {
+    "2024": {
+      "source": "Kansas Department of Administration, Holidays for 2024",
+      "url": "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees/holidays-for-2024",
+      "dates": ["2024-01-01", "2024-01-15", "2024-05-27", "2024-06-19", "2024-07-04", "2024-09-02", "2024-11-11", "2024-11-28", "2024-11-29", "2024-12-25"]
+    },
+    "2025": {
+      "source": "Kansas Department of Administration, Holidays for 2025",
+      "url": "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees/holidays-for-2025",
+      "dates": ["2025-01-01", "2025-01-20", "2025-05-26", "2025-06-19", "2025-07-04", "2025-09-01", "2025-11-11", "2025-11-27", "2025-11-28", "2025-12-25"]
+    },
+    "2026": {
+      "source": "Kansas Department of Administration, Holidays for 2026",
+      "url": "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees/holidays-for-2026",
+      "dates": ["2026-01-01", "2026-01-19", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-24", "2026-12-25"]
+    },
+    "2027": {
+      "source": "Kansas Department of Administration, Holidays for 2027 (lists New Year's Day 2028, observed Friday, December 31, 2027)",
+      "url": "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees/holidays-for-2027",
+      "dates": ["2027-01-01", "2027-01-18", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-11", "2027-11-25", "2027-11-26", "2027-12-24", "2027-12-31"]
+    }
+  },
+  "openForLocalBodies": {
+    "dates": ["2024-11-29", "2025-11-28", "2026-11-27", "2026-12-24", "2027-11-26"],
+    "why": "The day after Thanksgiving and Christmas Eve (2026) are on the executive-branch employee calendar, not in K.S.A. 35-107, and a city, county or school district can be open. The clock counts both, which gives the earlier date. Changed 2026-12-17.",
+    "notConfirmed": "K.S.A. 45-217(b) says a business day isn't a day designated as a holiday by the governor. The calendar pages don't say whether the governor designated these two days, or whether a designation for state employees would count for a local body. If it does, the true deadline is one business day later than this clock's, never earlier."
+  }
+}

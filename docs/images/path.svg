@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">How the Teamwork Graph reaches records a keyword search misses</title>
+  <desc id="d">The sample request asks for records about Main Street signal timing. The keyword search on those words finds "Main Street signal timing study", which no work item links, so the graph can't reach it. The graph starts from the custodian, Cassi Owens. She is assigned "Retime signals on the Main corridor", and that work item is linked from "Corridor retiming field notes", a page that never says Main Street. She is also assigned "Citizen complaint: long red at 5th and Main", linked from "Complaint reply draft, 5th and Main". Keyword search misses both pages. The panel runs both searches and shows each record's path.</desc>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6e5dc6"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#626f86"/></marker>
+  </defs>
+  <rect width="900" height="420" fill="#ffffff"/>
+  <text x="24" y="34" font-size="18" font-weight="600" fill="#172b4d">How the graph reaches records the requester's words miss</text>
+  <text x="24" y="56" font-size="13" fill="#44546f">The demo's sample request. Graph path in purple, keyword search in gray.</text>
+
+  <!-- keyword lane -->
+  <rect x="24" y="84" width="200" height="58" rx="6" fill="#f1f2f4" stroke="#8590a2"/>
+  <text x="124" y="108" font-size="12" fill="#44546f" text-anchor="middle">Requester's words</text>
+  <text x="124" y="127" font-size="13" font-weight="600" fill="#172b4d" text-anchor="middle">"Main Street signal timing"</text>
+  <line x1="224" y1="113" x2="630" y2="113" stroke="#626f86" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#k)"/>
+  <text x="430" y="104" font-size="12" fill="#44546f" text-anchor="middle">keyword search</text>
+  <rect x="634" y="84" width="246" height="58" rx="6" fill="#f1f2f4" stroke="#8590a2"/>
+  <text x="757" y="108" font-size="12.5" font-weight="600" fill="#172b4d" text-anchor="middle">Main Street signal timing study</text>
+  <text x="757" y="127" font-size="12" fill="#44546f" text-anchor="middle">keyword only: no work item links it</text>
+
+  <!-- custodian -->
+  <rect x="24" y="230" width="180" height="58" rx="6" fill="#f3f0ff" stroke="#6e5dc6"/>
+  <text x="114" y="254" font-size="12" fill="#5e4db2" text-anchor="middle">Custodian</text>
+  <text x="114" y="273" font-size="13" font-weight="600" fill="#172b4d" text-anchor="middle">Cassi Owens</text>
+
+  <!-- graph lane 1 -->
+  <path d="M204 248 C 240 248, 240 197, 282 197" fill="none" stroke="#6e5dc6" stroke-width="2" marker-end="url(#g)"/>
+  <text x="214" y="200" font-size="12" fill="#5e4db2">assigned</text>
+  <rect x="286" y="168" width="296" height="58" rx="6" fill="#f3f0ff" stroke="#6e5dc6"/>
+  <text x="434" y="192" font-size="12" fill="#5e4db2" text-anchor="middle">Jira work item</text>
+  <text x="434" y="211" font-size="13" font-weight="600" fill="#172b4d" text-anchor="middle">Retime signals on the Main corridor</text>
+  <line x1="582" y1="197" x2="630" y2="197" stroke="#6e5dc6" stroke-width="2" marker-end="url(#g)"/>
+  <text x="606" y="160" font-size="11.5" fill="#5e4db2" text-anchor="middle">linked</text>
+  <text x="606" y="174" font-size="11.5" fill="#5e4db2" text-anchor="middle">from</text>
+  <rect x="634" y="168" width="246" height="58" rx="6" fill="#ffffff" stroke="#6e5dc6" stroke-width="2"/>
+  <text x="757" y="192" font-size="12.5" font-weight="600" fill="#172b4d" text-anchor="middle">Corridor retiming field notes</text>
+  <text x="757" y="211" font-size="12" fill="#5e4db2" text-anchor="middle">graph only: never says Main Street</text>
+
+  <!-- graph lane 2 -->
+  <path d="M204 270 C 240 270, 240 323, 282 323" fill="none" stroke="#6e5dc6" stroke-width="2" marker-end="url(#g)"/>
+  <text x="214" y="342" font-size="12" fill="#5e4db2">assigned</text>
+  <rect x="286" y="294" width="296" height="58" rx="6" fill="#f3f0ff" stroke="#6e5dc6"/>
+  <text x="434" y="318" font-size="12" fill="#5e4db2" text-anchor="middle">Jira work item</text>
+  <text x="434" y="337" font-size="13" font-weight="600" fill="#172b4d" text-anchor="middle">Citizen complaint: long red at 5th and Main</text>
+  <line x1="582" y1="323" x2="630" y2="323" stroke="#6e5dc6" stroke-width="2" marker-end="url(#g)"/>
+  <text x="606" y="286" font-size="11.5" fill="#5e4db2" text-anchor="middle">linked</text>
+  <text x="606" y="300" font-size="11.5" fill="#5e4db2" text-anchor="middle">from</text>
+  <rect x="634" y="294" width="246" height="58" rx="6" fill="#ffffff" stroke="#6e5dc6" stroke-width="2"/>
+  <text x="757" y="318" font-size="12.5" font-weight="600" fill="#172b4d" text-anchor="middle">Complaint reply draft, 5th and Main</text>
+  <text x="757" y="337" font-size="12" fill="#5e4db2" text-anchor="middle">graph only: keyword search missed it</text>
+
+  <text x="24" y="384" font-size="12.5" fill="#44546f">In the panel each record carries its path as one line: "Cassi Owens (assigned, reported), PWIT-n, linked from, Corridor retiming field notes".</text>
+  <text x="24" y="404" font-size="12.5" fill="#44546f">Sample request on a Codegeist demo site: Records 12 (graph 11, keyword 2). Every query runs as the clerk.</text>
+</svg>

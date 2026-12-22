@@ -1,0 +1,16 @@
+{
+  "id": "id",
+  "rule": "Idaho Code 74-103(2): \"within three (3) working days of the date of the receipt of the request\" (resident requester). Counted by hand from the Idaho state holiday list for 2026; day of receipt is day zero.",
+  "cases": [
+    { "received": "2026-03-02", "due": "2026-03-05", "why": "Mon receipt, no holiday: Tue, Wed, Thu are the three working days" },
+    { "received": "2026-01-14", "due": "2026-01-20", "why": "Wed receipt: Thu 1/15, Fri 1/16, then Martin Luther King Jr. Day (Mon 1/19) is skipped; Tue 1/20 is day three" },
+    { "received": "2026-11-23", "due": "2026-11-27", "why": "Mon receipt; Thanksgiving (Thu 11/26) is skipped, and Fri 11/27 is not a state holiday, so it counts" },
+    { "received": "2026-11-06", "due": "2026-11-12", "why": "Fri receipt: Mon 11/9, Tue 11/10, Veterans Day (Wed 11/11) skipped, Thu 11/12" },
+    { "received": "2026-03-07", "due": "2026-03-11", "why": "Saturday receipt counts from the date received, so Monday 3/9 is day one; Idaho has no closed-day receipt rule" },
+    { "received": "2026-12-24", "due": "2026-12-30", "why": "Christmas (Fri 12/25) skipped along with the weekend; Mon 12/28, Tue 12/29, Wed 12/30" },
+    { "received": "2026-06-17", "due": "2026-06-23", "why": "Juneteenth (Fri 6/19) is on the state holiday list, so it is skipped" }
+  ],
+  "extended": [
+    { "received": "2026-03-02", "due": "2026-03-16", "why": "Ten working days after the request for a resident (74-103): 3/3 through 3/16 with no holidays between" }
+  ]
+}

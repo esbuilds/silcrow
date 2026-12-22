@@ -1,0 +1,220 @@
+{
+  "id": "va",
+  "name": "Virginia",
+  "law": "Virginia Freedom of Information Act, Va. Code 2.2-3700 to 2.2-3714",
+  "clock": {
+    "count": 5,
+    "unit": "working",
+    "words": "five",
+    "unitWords": "working days",
+    "citation": "Va. Code 2.2-3704(B)",
+    "requires": "decide-and-notify",
+    "kind": "fixed"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Va. Code 2.2-3704(B)",
+    "note": "The five working days run from the public body's receipt of the request, and the statute has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. Within the five working days the custodian must provide the records or make one of the written responses listed in 2.2-3704(B)(1) through (4)."
+  },
+  "holidays": {
+    "citation": "Va. Code 2.2-3300",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr., Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "George Washington Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Columbus Day and Yorktown Victory Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Election Day",
+        "month": 11,
+        "weekday": 1,
+        "n": 1,
+        "offset": 1
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      },
+      {
+        "name": "Day After Thanksgiving",
+        "month": 11,
+        "weekday": 4,
+        "n": 4,
+        "offset": 1
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "note": "Va. Code 2.2-3300 lists the legal holidays and says a holiday that falls on a Saturday is observed the Friday before and one that falls on a Sunday the Monday after. The Department of Human Resource Management's Pay and Holiday Calendars for 2026 and 2027 give the state office closings, and the table follows them. Christmas Eve (December 24, 2026) and November 25, 2026 are not in the table: the 2026 calendar gives them as additional holiday hours, not closures, so they count as business days. That gives the earlier deadline. The 2027 calendar lists Friday, December 31, 2027 for New Year's Day 2028, observed; it is in the 2027 calendar file, as in the other states' files.",
+    "words": "Virginia state holidays"
+  },
+  "extension": {
+    "count": 7,
+    "unit": "working",
+    "citation": "Va. Code 2.2-3704(B)",
+    "conditions": "The response within the five working days states the conditions that make a response impossible, and the request is for records that cannot be provided within five working days.",
+    "notice": "A written response within the five working days that names the conditions which make the response impossible, then one of the four responses in 2.2-3704(B)."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Va. Code 2.2-3704(B)",
+      "quote": "Any public body that is subject to this chapter and that is the custodian of the requested records shall promptly, but in all cases within five working days of receiving a request, provide the requested records to the requester or make one of the following responses in writing:",
+      "urls": [
+        "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3704/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3704/",
+            "found": true,
+            "sha256": "8c2272c5b42eab756ae5890df60f7de54c0f4169141410e24daa0dc884f23782"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "Va. Code 2.2-3704(B)",
+      "quote": "If the response is made within five working days, the public body shall have an additional seven work days or, in the case of a request for criminal investigative files pursuant to § 2.2-3706.1 , 60 work days in which to provide one of the four preceding responses.",
+      "urls": [
+        "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3704/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3704/",
+            "found": true,
+            "sha256": "8c2272c5b42eab756ae5890df60f7de54c0f4169141410e24daa0dc884f23782"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "Va. Code 2.2-3300",
+      "quote": "In each year, the following days are designated as legal holidays:",
+      "urls": [
+        "https://law.lis.virginia.gov/vacode/2.2-3300/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://law.lis.virginia.gov/vacode/2.2-3300/",
+            "found": true,
+            "sha256": "d9553d51c6d1dc1b583b2f2c95f86b66e45ddf2c3be92dabd269486cf1ab786c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-observed",
+      "citation": "Va. Code 2.2-3300",
+      "quote": "Whenever any of such days falls on Saturday, the Friday next preceding such day, or whenever any of such days falls on Sunday, the Monday next following such day",
+      "urls": [
+        "https://law.lis.virginia.gov/vacode/2.2-3300/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://law.lis.virginia.gov/vacode/2.2-3300/",
+            "found": true,
+            "sha256": "d9553d51c6d1dc1b583b2f2c95f86b66e45ddf2c3be92dabd269486cf1ab786c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "Department of Human Resource Management, Pay and Holiday Calendar, 2026 and 2027",
+      "quote": "State Holidays",
+      "urls": [
+        "https://www.dhrm.virginia.gov/docs/default-source/default-document-library/2026-pay-and-holiday-calendar.pdf?sfvrsn=301dddbc_0",
+        "https://www.dhrm.virginia.gov/docs/default-source/default-document-library/2027-pay-and-holiday-calendar.pdf?sfvrsn=19dff6ab_2"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.dhrm.virginia.gov/docs/default-source/default-document-library/2026-pay-and-holiday-calendar.pdf?sfvrsn=301dddbc_0",
+            "found": true,
+            "sha256": "f94297b03eb888beb3c79cacd00f0a453dd435391fa50328cfad17c354632ac4"
+          },
+          {
+            "url": "https://www.dhrm.virginia.gov/docs/default-source/default-document-library/2027-pay-and-holiday-calendar.pdf?sfvrsn=19dff6ab_2",
+            "found": true,
+            "sha256": "cc28d54a9b6cd9ac381a1ec8e9ea220b6b3c7e27e0cf1412612036111cbd92a9"
+          }
+        ]
+      }
+    }
+  ]
+}

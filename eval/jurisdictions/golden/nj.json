@@ -1,0 +1,13 @@
+{
+  "id": "nj",
+  "rule": "N.J.S.A. 47:1A-5(i)(1): \"as soon as possible, but not later than seven business days after receiving the request\". Counted by hand from the State Agency Holiday Schedule (eval/jurisdictions/calendars/nj.json), less the days in its openForLocalBodies and the weekend rule; the day of receipt is not counted, and the statute gives no closed-day roll-forward.",
+  "cases": [
+    { "received": "2026-03-02", "due": "2026-03-11", "why": "Mon receipt; days one to seven run Tue 3 through Wed 11 with no closures" },
+    { "received": "2026-04-02", "due": "2026-04-13", "why": "Thu receipt; Good Friday (Fri Apr 3) is a State closure that a local body can work through, so it is day one; Mon Apr 13 is day seven" },
+    { "received": "2026-10-29", "due": "2026-11-09", "why": "Thu receipt; Election Day (Tue Nov 3) is a State closure that a local body can work through, so it is day three; Mon Nov 9 is day seven" },
+    { "received": "2026-11-20", "due": "2026-12-02", "why": "Fri receipt; Thanksgiving (Thu Nov 26) is closed but the day after is not a State holiday, so Fri Nov 27 counts as day four" },
+    { "received": "2026-07-02", "due": "2026-07-14", "why": "Independence Day falls on Saturday, State offices closed Fri Jul 3; Mon Jul 6 is day one" },
+    { "received": "2027-03-22", "due": "2027-03-31", "why": "Mon receipt; Good Friday (Fri Mar 26, 2027) is a State closure that a local body can work through, so it is day four; Wed Mar 31 is day seven" },
+    { "received": "2027-12-22", "due": "2028-01-04", "why": "Christmas observed Fri Dec 24 and New Year's Day 2028 observed Fri Dec 31 are closed; Mon Jan 3 is day six, Tue Jan 4 is day seven" }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "fl",
+  "name": "Florida",
+  "law": "Public Records Act, Fla. Stat. Chapter 119 (119.01 to 119.15)",
+  "clock": {
+    "count": null,
+    "unit": "none",
+    "words": "promptly",
+    "unitWords": "",
+    "citation": "Fla. Stat. 119.07(1)(c)",
+    "requires": "acknowledge"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Fla. Stat. 119.07(1)(c)",
+    "note": "The statute sets no number of days and no after-hours or closed-day rule. Silcrow shows no due date for Florida. The acknowledgment is due promptly; the statute does not say when a response is due."
+  },
+  "holidays": {
+    "citation": "None needed: Florida's clock has no day count.",
+    "fixed": [],
+    "nth": [],
+    "published": [],
+    "words": "Florida state holidays",
+    "note": "No day count, so no holiday table is used."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "Fla. Stat. 119.07(1)(c)",
+    "conditions": "None stated in the statute.",
+    "notice": "None stated in the statute."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Fla. Stat. 119.07(1)(c)",
+      "quote": "A custodian of public records and his or her designee must acknowledge requests to inspect or copy records promptly and respond to such requests in good faith.",
+      "urls": [
+        "https://www.flsenate.gov/Laws/Statutes/2026/119.07"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.flsenate.gov/Laws/Statutes/2026/119.07",
+            "found": true,
+            "sha256": "0bb6489184a232a96745c9fc9191bfea7cd4e615e790f710aff0a0c250ec2e5c"
+          }
+        ]
+      }
+    }
+  ]
+}

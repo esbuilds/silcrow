@@ -1,0 +1,219 @@
+{
+  "id": "ne",
+  "name": "Nebraska",
+  "law": "Nebraska Public Records Act, Neb. Rev. Stat. 84-712 to 84-712.09",
+  "clock": {
+    "count": 4,
+    "unit": "business",
+    "words": "four",
+    "unitWords": "business days",
+    "citation": "Neb. Rev. Stat. 84-712(4)",
+    "kind": "fixed",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Neb. Rev. Stat. 84-712(4)",
+    "note": "The statute says the four business days are computed by excluding the day the request is received, so the count starts the day after actual receipt. It has no after-hours or closed-day rule for receipt, so the clock counts from the date received. That gives the earlier deadline. The statute defines a business day as a day other than a Saturday, a Sunday, or a day on which the custodian's offices are closed. The table uses the Department of Administrative Services' state holiday schedule as the closure list, which is the state-office calendar the custodian is most likely to follow; a custodian with its own closures (a county or city office) can have different days."
+  },
+  "holidays": {
+    "citation": "Neb. Rev. Stat. 62-301(1); Nebraska Department of Administrative Services, State Personnel Holiday Schedule",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth National Independence Day",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "President's Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Columbus Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "State of Nebraska holidays",
+    "note": "The Department of Administrative Services lists the state holidays by rule rather than by date, and its weekend rule moves a holiday that falls on the first day of a weekend to the day before (Saturday to Friday) and one on the second day to the day after (Sunday to Monday). Two of its days are left out: Arbor Day and the day after Thanksgiving. Under 84-712(4) a day is closed only when the custodian's own offices are closed, and a city, county or school district can be open, so both are business days here. That gives the earlier deadline. An office that does close can enter it as a closure. The table applies the remaining rules, so the dated closures are computed, not copied from a dated list; the Department has not published a dated 2026 or 2027 list that this table could be checked against. Neb. Rev. Stat. 62-301(1) enumerates the same days but only for the Uniform Commercial Code and section 62-301.01; it is quoted as the statutory list. Neb. Rev. Stat. 25-2221 gives courts a similar list. Good Friday and Election Day are not state holidays. Christmas Eve is not on the DAS list, and the University of Nebraska's Christmas closure (December 25 through 29) is not a state-office closure, so neither is counted here. A New Year's Day on Saturday, January 1, 2028 moves to Friday, December 31, 2027 under the DAS rule."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "Neb. Rev. Stat. 84-712(4)(c)",
+    "conditions": "If the entire request cannot with reasonable good faith efforts be fulfilled within four business days after actual receipt, due to the significant difficulty or the extensiveness of the request, the custodian gives a written explanation, including the earliest practicable date for fulfilling the request. The statute sets no day count.",
+    "notice": "A written explanation, including the earliest practicable date for fulfilling the request, an estimate of the expected cost of any copies, and an opportunity for the requester to modify or prioritize the items within the request."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Neb. Rev. Stat. 84-712(4)",
+      "quote": "Upon receipt of a written request for access to or copies of a public record, the custodian of such record shall provide to the requester as soon as is practicable and without delay, but not more than four business days after actual receipt of the request",
+      "urls": [
+        "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712",
+            "found": true,
+            "sha256": "3db9dd0750c964aec7772ce8b5760d9b168c12dd9e64621fc5efe2ae3b0c1ee7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "count",
+      "citation": "Neb. Rev. Stat. 84-712(4)",
+      "quote": "The four business days shall be computed by excluding the day the request is received",
+      "urls": [
+        "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712",
+            "found": true,
+            "sha256": "3db9dd0750c964aec7772ce8b5760d9b168c12dd9e64621fc5efe2ae3b0c1ee7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "business-day",
+      "citation": "Neb. Rev. Stat. 84-712(4)",
+      "quote": "Business day does not include a Saturday, a Sunday, or a day during which the offices of the custodian of the public records are closed.",
+      "urls": [
+        "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712",
+            "found": true,
+            "sha256": "3db9dd0750c964aec7772ce8b5760d9b168c12dd9e64621fc5efe2ae3b0c1ee7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "Neb. Rev. Stat. 62-301(1)",
+      "quote": "For the purposes of the Uniform Commercial Code and section 62-301.01, the following days shall be holidays: New Year's Day, January 1; Birthday of Martin Luther King, Jr., the third Monday in January; President's Day, the third Monday in February; Arbor Day, the last Friday in April; Memorial Day, the last Monday in May; Juneteenth National Independence Day, June 19; Independence Day, July 4; Labor Day, the first Monday in September; Indigenous Peoples' Day and Columbus Day, the second Monday in October; Veterans Day, November 11",
+      "urls": [
+        "https://nebraskalegislature.gov/laws/statutes.php?statute=62-301"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=62-301",
+            "found": true,
+            "sha256": "cab473f056bb7116692a7f8f14848c539d6fc1dc068c2139193b81c6ae359322"
+          }
+        ]
+      }
+    },
+    {
+      "id": "weekend",
+      "citation": "Nebraska Department of Administrative Services, State Personnel Holiday Schedule, weekend holidays (Personnel Rules and Regulations 003.01)",
+      "quote": "When a holiday falls on the first day of a teammate's weekend, it shall be observed on the preceding day. When a holiday falls on the second day of a teammate's weekend, it shall be observed on the following day.",
+      "urls": [
+        "https://das.nebraska.gov/personnel/holiday.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://das.nebraska.gov/personnel/holiday.html",
+            "found": true,
+            "sha256": "a846bd36bc82f8b4fe5981347a035d89e3076a2c6dd780d379498de04ee76718"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "Nebraska Department of Administrative Services, State Personnel Holiday Schedule",
+      "quote": "State Holidays New Year's Day-January 1 Martin Luther King Day-Third Monday in January President's Day-Third Monday in February Arbor Day-Last Friday in April Memorial Day-Last Monday in May Juneteenth-June 19 Independence Day-July 4 Labor Day-First Monday in September Columbus Day-Second Monday in October Veterans Day-November 11 Thanksgiving Day-Fourth Thursday in November Day after Thanksgiving-Friday following Thanksgiving Christmas Day-December 25",
+      "urls": [
+        "https://das.nebraska.gov/personnel/holiday.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://das.nebraska.gov/personnel/holiday.html",
+            "found": true,
+            "sha256": "a846bd36bc82f8b4fe5981347a035d89e3076a2c6dd780d379498de04ee76718"
+          }
+        ]
+      }
+    }
+  ]
+}

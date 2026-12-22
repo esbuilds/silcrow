@@ -1,0 +1,4 @@
+[
+  { "id": "H1", "requestText": "Records about upgrading the audio and video equipment in the council chamber, including bids and streaming setup.", "scope": { "custodians": ["Mitch Davis"], "from": "2026-09-01", "to": "2027-02-28" }, "keywordPhrase": "council chamber AV", "responsive": ["P701", "P702", "P703", "P705"] },
+  { "id": "H2", "requestText": "Records of any ransomware exercise or backup testing done by the city's IT staff this fall.", "scope": { "custodians": ["Ryan Lee", "Cassi Owens"], "from": "2026-09-01", "to": "2027-02-28" }, "keywordPhrase": "ransomware tabletop exercise", "responsive": ["P801", "P802", "P803"] }
+]

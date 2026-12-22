@@ -1,0 +1,197 @@
+{
+  "id": "ct",
+  "name": "Connecticut",
+  "law": "Freedom of Information Act, Conn. Gen. Stat. 1-200 to 1-243",
+  "clock": {
+    "count": 4,
+    "unit": "business",
+    "words": "four",
+    "unitWords": "business days",
+    "citation": "Conn. Gen. Stat. 1-206(a)",
+    "requires": "decide-and-notify",
+    "kind": "conditional",
+    "condition": "any denial of the right to inspect or copy records provided for under section 1-210"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Conn. Gen. Stat. 1-206(a)",
+    "note": "The four-business-day limit runs only for a written denial. It counts from the request, and the statute sets no after-hours or closed-day rule. Silcrow shows no due date for Connecticut, because a denial is the only act with a counted deadline. A request that is granted has no counted deadline; the statute says inspection happens promptly during regular office or business hours (1-210(a))."
+  },
+  "holidays": {
+    "citation": "Conn. Gen. Stat. 1-4",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Lincoln Day",
+        "month": 2,
+        "day": 12
+      },
+      {
+        "name": "Juneteenth Independence Day",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans' Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Washington's Birthday",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Columbus Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [
+      "2026-04-03"
+    ],
+    "words": "Connecticut state holidays",
+    "note": "The statute lists the legal holidays. Thanksgiving is not in 1-4's list, but the Governor's Thanksgiving day is on the DAS list, so it is in the table. Good Friday (2026-04-03) is on the DAS list as a state holiday; it is entered as a published closure because 1-4 reaches it only through a governor's observance day. The DAS list is the 2026 closure calendar, in eval/jurisdictions/calendars/ct.json. A conditional clock shows no date, so the table is used only for the record."
+  },
+  "extension": {
+    "count": null,
+    "unit": "business",
+    "citation": "Conn. Gen. Stat. 1-206(a)",
+    "conditions": "None stated for the denial deadline.",
+    "notice": "None stated."
+  },
+  "exemptions": null,
+  "events": [
+    {
+      "kind": "inspection",
+      "words": "promptly during regular office or business hours",
+      "citation": "Conn. Gen. Stat. 1-210(a)(1)",
+      "rule": "promptly"
+    }
+  ],
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Conn. Gen. Stat. 1-206(a)",
+      "quote": "Any denial of the right to inspect or copy records provided for under section 1-210 shall be made to the person requesting such right by the public agency official who has custody or control of the public record, in writing, within four business days of such request",
+      "urls": [
+        "https://www.cga.ct.gov/current/pub/chap_014.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.cga.ct.gov/current/pub/chap_014.htm",
+            "found": true,
+            "sha256": "6ee2c43e8685f9898d833138015fe11e0f89232d68a952e4be00039cd0db061e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "promptly",
+      "citation": "Conn. Gen. Stat. 1-210(a)(1)",
+      "quote": "inspect such records promptly during regular office or business hours",
+      "urls": [
+        "https://www.cga.ct.gov/current/pub/chap_014.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.cga.ct.gov/current/pub/chap_014.htm",
+            "found": true,
+            "sha256": "6ee2c43e8685f9898d833138015fe11e0f89232d68a952e4be00039cd0db061e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "Conn. Gen. Stat. 1-4",
+      "quote": "In each year the first day of January (known as New Year's Day), the fifteenth day of January of each year prior to 1986, and commencing on the twentieth day of January in 1986, the first Monday occurring on or after January fifteenth (known as Martin Luther King, Jr. Day), the twelfth day of February (known as Lincoln Day), the third Monday in February (known as Washington's Birthday), the last Monday in May (known as Memorial Day or Decoration Day), the nineteenth day of June (known as Juneteenth Independence Day), the fourth day of July (known as Independence Day), the first Monday in September (known as Labor Day), the second Monday in October (known as Columbus Day), the eleventh day of November (known as Veterans' Day) and the twenty-fifth day of December (known as Christmas) and any day appointed or recommended by the Governor of this state or the President of the United States as a day of thanksgiving, fasting or religious observance, shall each be a legal holiday, except that whenever any of such days which are not designated to occur on Monday, occurs upon a Sunday, the Monday next following such day shall be a legal holiday and whenever any of such days occurs upon a Saturday, the Friday immediately preceding such day shall be a legal holiday.",
+      "urls": [
+        "https://www.cga.ct.gov/current/pub/chap_002.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.cga.ct.gov/current/pub/chap_002.htm",
+            "found": true,
+            "sha256": "7373aacd7aba1b3fb46288a85a07c716f95aa6f12860286d3966145f8bb2199d"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "Connecticut state holidays 2026 (DAS)",
+      "quote": "Christmas Day - Friday, December 25, 2026",
+      "urls": [
+        "https://portal.ct.gov/das/services-for-state-employees/holidays"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://portal.ct.gov/das/services-for-state-employees/holidays",
+            "found": true,
+            "sha256": "941924a1c80d392c9a9d0e6961acbab319fe8a5b94f2330e191e84db928046bf"
+          }
+        ]
+      }
+    }
+  ]
+}

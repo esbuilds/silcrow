@@ -1,0 +1,11 @@
+{
+  "id": "wv",
+  "what": "Days West Virginia state offices close, as the Division of Personnel's 2026 Holiday/Semi-Monthly Pay Day Calendar lists them under HOLIDAYS. Copied by hand from the PDF on 2026-12-15. Christmas Eve (Dec 24) and New Year's Eve (Dec 31) are half-days on the calendar and are not listed: they count as business days.",
+  "years": {
+    "2026": {
+      "source": "West Virginia Division of Personnel, Holiday/Semi-Monthly Pay Day Calendar 2026",
+      "url": "https://personnel.wv.gov/sites/default/files/2025-12/SemiMonthlyCalendar2026.pdf",
+      "dates": ["2026-01-01", "2026-01-19", "2026-02-16", "2026-05-12", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-10-12", "2026-11-03", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-25"]
+    }
+  }
+}

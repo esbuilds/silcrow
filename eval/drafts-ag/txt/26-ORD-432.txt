@@ -1,0 +1,156 @@
+                                      26-ORD-432
+
+                                  September 25, 2026
+
+
+In re: Sam Stecklow/Kentucky Law Enforcement Council
+
+      Summary: The Kentucky Law Enforcement Council (“the Council”)
+      did not violate the Open Records Act (“the Act”) when it did not provide
+      records that fit the parameters of the Appellant’s request because it has
+      established by clear and convincing evidence that the request posed an
+      unreasonable burden under KRS 61.872(6). The Office cannot resolve
+      the factual dispute regarding whether the Appellant’s reply to the
+      Council’s response to a prior information request was a new request for
+      records.
+
+                               Open Records Decision
+
+       On September 11, 2025, Sam Stecklow (“Appellant”) submitted a request to
+the Council seeking “databases used by [the Council], limited to tables that house
+information about officer names, positions, certifications, employment changes,
+training, administrative discipline, or criminal charges.” The Appellant further states
+that “unique identifiers used by the database for relationships between tables . . .
+must be included to maintain the relational metadata between the tables.” In
+response, the Council granted the request in part and denied it in part. First, the
+Council provided “a copy of existing reports that contain officer names, positions,
+peace officer certifications, and employment changes, which [the Council] generated
+using existing queries.” The Council stated that it redacted dates of birth pursuant
+to KRS 61.878(1)(a). However, the Council denied the request for exports from its
+database because extracting the information the Appellant seeks would place an
+unreasonable burden upon it, within the meaning of KRS 61.872(6). The Council
+explained that its database contains information related to 48,000 individuals, not
+all of whom are the peace officers whose information the Appellant seeks. Moreover,
+the Council explained that it “does not have the capability to generate a single report
+listing the training history for every certified officer. The existing query is limited to
+individuals or [a] specific agency.” Finally, the Council explained that the request
+implicated about 20,000 records.
+26-ORD-432
+Page 2
+
+
+
+       After the Council issued its denial, the Appellant submitted multiple follow-up
+inquiries to it. On September 24, 2025, the Appellant submitted five questions to the
+Council. In response, though noting that the Act does not require it to answer
+requests for information, the Council answered the Appellant’s questions. Then, on
+October 2, 2025, the Appellant submitted what he asserts was a new request for
+records. That email asked the Council to “clarify regarding the maintenance of basic
+training academies and reciprocity data” and then restated his original September 11
+request. After receiving no further response from the Council, the Appellant asked,
+on October 14, 2025, if the Council was working on his request. On October 17, the
+Council confirmed that it was “working on [the Appellant’s] request.” After receiving
+no further response from the Council, the Appellant initiated this appeal. 1
+
+      On appeal, the Appellant asserts that the Council’s original record production
+included “a failure to include consistent unique IDs across various datasets” and that
+the Council violated the Act by failing to explain the basis of its redactions. He also
+asserts that the Council violated the Act by failing to respond to his October 2 request.
+
+      For its part, the Council maintains that providing the Appellant with a
+database that fits the parameters of his request would place an unreasonable burden
+upon it, within the meaning of KRS 61.872(6).
+
+       Under KRS 61.872(6), if a request for public records “places an unreasonable
+burden in producing public records . . . the official custodian may refuse to permit
+inspection of the public records or mail copies thereof. However, refusal under this
+section shall be sustained by clear and convincing evidence.” “When determining
+whether a particular request places an unreasonable burden on an agency, the Office
+considers the number of records implicated, whether the records are in a physical or
+electronic format, and whether the records contain exempt material requiring
+redaction.” 22-ORD-221. Of these, the number of records implicated “is the most
+important factor to be considered.” 22-ORD-182.
+
+      In 25-ORD-322, the Office found an agency had shown an unreasonable burden
+by clear and convincing evidence when its search resulted in 11,482 emails and
+attachments, which required review for “exemptions under personal privacy and [the
+Family Educational Rights and Privacy Act (FERPA), 20 U.S.C. § 1232g], and
+potentially attorney-client privilege or preliminary drafts, notes, correspondence, or
+recommendations or memoranda.”
+
+       Here, the Council has explained that the fulfilling the request would require it
+to individually review “approximately 20,000 records” pertaining to 48,000
+individuals whose information is in its database. The Council further explains that
+
+1   The Council also withheld information under KRS 61.878(1)(h), (i), and (j). The Appellant has not
+challenged the invocation of those exemptions.
+26-ORD-432
+Page 3
+
+
+
+the database contains “records regarding post critical incident training” that are
+exempt under KRS 15.518(7).
+
+       Consequently, here, the burden on the Council in fulfilling the request is much
+greater than the burden found to be unreasonable in 25-ORD-322. Accordingly, the
+Council has established by clear and convincing evidence that it properly denied the
+request under KRS 61.872(6). As a result, the Office cannot find that the Council
+violated the Act.
+
+       Regarding its redactions, the Council stated it was redacting dates of birth
+under KRS 61.878(1)(a). That statute exempts from disclosure “information of a
+personal nature where the public disclosure thereof would constitute a clearly
+unwarranted invasion of personal privacy.” However, the Supreme Court has held
+that certain categories of information about private individuals provide minimal
+insight into governmental affairs and may be categorically redacted under
+KRS 61.878(1)(a). Ky. New Era, Inc. v. City of Hopkinsville, 415 S.W.3d 76, 89 (Ky.
+2013). Among these categories are dates of birth. Id. Therefore, the Council did not
+violate the Act when it redacted the dates of birth from the records.
+
+       Finally, the Appellant complains that the Council did not grant or deny his
+October 2 request. Under KRS 61.880(1), upon receiving a request for records under
+the Act, a public agency “shall determine within five (5) [business] days . . . after the
+receipt of any such request whether to comply with the request and shall notify in
+writing the person making the request, within the five (5) day period, of its decision.”
+The Council asserts that there was “no new request for additional or different
+information. [The] Appellant merely restated earlier requests which had been
+answered, in most cases on more than one occasion.” Notably, the Appellant’s October
+2 email—which was a reply to the Council’s response to his request for information—
+did not include the information a custodian of records may require under
+KRS 61.872(2)(a) and KRS 61.876(4)(c), including a statement explaining how the
+requester qualifies as a resident of the Commonwealth and whether the request is
+made for a commercial purpose. Ultimately, the Office is unable to adjudicate
+disputed issues of fact, such as whether a reply to a response to a request for records
+was intended by the Appellant to be a new request for records. See, e.g., 25-ORD-081;
+25-ORD-017. Therefore, the Office cannot find that the Council violated the Act when
+it did not respond to the Appellant’s October 2, 2025, email.
+
+       A party aggrieved by this decision may appeal it by initiating an action in the
+appropriate circuit court pursuant to KRS 61.880(5) and KRS 61.882 within 30 days
+from the date of this decision. Pursuant to KRS 61.880(3), the Attorney General shall
+be notified of any action in circuit court, but shall not be named as a party in that
+action or in any subsequent proceedings. The Attorney General will accept notice of
+the complaint emailed to OAGAppeals@ky.gov.
+26-ORD-432
+Page 4
+
+
+
+                                    Russell Coleman
+                                    Attorney General
+
+
+                                    /s/ Zachary M. Zimmerer
+                                    Zachary M. Zimmerer
+                                    Assistant Attorney General
+
+#623
+
+Distributed to:
+
+Sam Stecklow, Appellant
+Rob Ratliff, Kentucky Law Enforcement Council, Executive Director
+Melissa Beck, Kentucky Law Enforcement Council, Executive Staff Advisor
+Elizabeth Bond, Kentucky Law Enforcement Council, Legal Counsel
+

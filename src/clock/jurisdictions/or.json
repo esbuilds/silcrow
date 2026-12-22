@@ -1,0 +1,263 @@
+{
+  "id": "or",
+  "name": "Oregon",
+  "law": "Public Records Law, ORS 192.311 to 192.478 (response duties at ORS 192.324 and 192.329)",
+  "clock": {
+    "count": 5,
+    "unit": "business",
+    "words": "five",
+    "unitWords": "business days",
+    "citation": "ORS 192.324(2)",
+    "requires": "acknowledge"
+  },
+  "events": [
+    {
+      "kind": "complete",
+      "words": "as soon as reasonably possible but not later than 10 business days after the date by which a public body is required to acknowledge receipt",
+      "citation": "ORS 192.329(5)",
+      "rule": "complete"
+    }
+  ],
+  "tolls": [
+    "information",
+    "fees"
+  ],
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "ORS 192.324(2); ORS 192.329",
+    "note": "ORS 192.324(2) counts five business days after receiving the request and has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. Under ORS 192.329(3)(a) the duty to complete the response is suspended until a requested fee is paid or waived; under ORS 192.329(4)(a) it is suspended until the requester answers a good-faith request for information or clarification. The tolls list records both. The duty applies to an individual the public body designates under its procedure in ORS 192.324(7)(a); a request that reaches someone else is not covered by the five-day clock as written. ORS 192.311(1) defines a business day as a day other than a Saturday, Sunday or legal holiday on which at least one paid employee of the public body is scheduled to and does report to work. This table uses the legal holidays in ORS 187.010."
+  },
+  "holidays": {
+    "citation": "ORS 187.010; Oregon DAS Policy 60.010.01 (paid holidays); DAS state agency closure list",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Presidents Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "easter": [],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "note": "ORS 187.010 lists the legal holidays and their weekend observance (Sunday to the following Monday, Saturday to the preceding Friday). The DAS paid-holiday policy and the DAS 2026 closure list also close state agencies on the Friday after Thanksgiving, which ORS 187.010 does not list; it is not a legal holiday and a city, county or school district can be open, so it is a business day here. That gives the earlier deadline. An office that does close can enter it as a closure. Juneteenth is on ORS 187.010 and the DAS list. The Oregon Judicial Department's courts close on ten statutory holidays without the Friday after Thanksgiving, so its 2027 list differs from this table only on that day. Sundays are legal holidays under ORS 187.010(1)(a) but are not business days in any case.",
+    "words": "Oregon state holidays"
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "ORS 192.329",
+    "conditions": "No fixed extension of the five-day period is set in ORS 192.324 or 192.329; the public body's response is subject to the timing and suspension rules in ORS 192.329.",
+    "notice": ""
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "ORS 192.324(2)",
+      "quote": "the public body shall within five business days after receiving the request acknowledge receipt of the request or complete the public body's response to the request.",
+      "urls": [
+        "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html",
+            "found": true,
+            "sha256": "b90ef0b94d526157aebaa431298427d1ac843927f62a8c1d67655fba6657ada5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "complete",
+      "citation": "ORS 192.329(5)",
+      "quote": "As soon as reasonably possible but not later than 10 business days after the date by which a public body is required to acknowledge receipt of the request under ORS 192.324, a public body shall:",
+      "urls": [
+        "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html",
+            "found": true,
+            "sha256": "b90ef0b94d526157aebaa431298427d1ac843927f62a8c1d67655fba6657ada5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "toll-fees",
+      "citation": "ORS 192.329(3)(a)",
+      "quote": "If a public body has informed a requester of a fee permitted under ORS 192.324 (4), the obligation of the public body to complete its response to the request is suspended until the requester has paid the fee, the fee has been waived by the public body pursuant to ORS 192.324 (5) or the fee otherwise has been ordered waived.",
+      "urls": [
+        "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html",
+            "found": true,
+            "sha256": "b90ef0b94d526157aebaa431298427d1ac843927f62a8c1d67655fba6657ada5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "toll-information",
+      "citation": "ORS 192.329(4)(a)",
+      "quote": "If the public body has requested additional information or clarification in good faith, the public body's obligation to further complete its response to the request is suspended until the requester provides the requested information or clarification or affirmatively declines to provide that information or clarification.",
+      "urls": [
+        "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html",
+            "found": true,
+            "sha256": "b90ef0b94d526157aebaa431298427d1ac843927f62a8c1d67655fba6657ada5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "ORS 187.010(1)",
+      "quote": "The following days are legal holidays in this state:",
+      "urls": [
+        "https://www.oregonlegislature.gov/bills_laws/ors/ors187.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors187.html",
+            "found": true,
+            "sha256": "251fa36f24c3902db7618ba1a7f2048ab62cc8452c265ac984ca78a47a604bea"
+          }
+        ]
+      }
+    },
+    {
+      "id": "observed",
+      "citation": "ORS 187.010(2)",
+      "quote": "Each time a holiday, other than Sunday, listed in subsection (1) of this section falls on Sunday, the succeeding Monday shall be a legal holiday. Each time a holiday listed in subsection (1) of this section falls on Saturday, the preceding Friday shall be a legal holiday.",
+      "urls": [
+        "https://www.oregonlegislature.gov/bills_laws/ors/ors187.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors187.html",
+            "found": true,
+            "sha256": "251fa36f24c3902db7618ba1a7f2048ab62cc8452c265ac984ca78a47a604bea"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "Oregon DAS Policy 60.010.01, Holidays (paid holidays, observance)",
+      "quote": "The following are paid holidays:",
+      "urls": [
+        "https://www.oregon.gov/das/Policies/60-010-01.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.oregon.gov/das/Policies/60-010-01.pdf",
+            "found": true,
+            "sha256": "f048e5197e90a1e93880602cc0f095db61dc361cf47cd6c7cf4b7ea9317c9a00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2026",
+      "citation": "Oregon DAS, Holiday Closures (2026)",
+      "quote": "State agencies will close on the following days:",
+      "urls": [
+        "https://www.oregon.gov/das/pages/buildingclosure.aspx"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.oregon.gov/das/pages/buildingclosure.aspx",
+            "found": true,
+            "sha256": "38516e4b4f6175594b93c197814c527fd154112f8f32e5e3fd45d37427180837"
+          }
+        ]
+      }
+    }
+  ]
+}

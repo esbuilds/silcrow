@@ -1,0 +1,182 @@
+{
+  "id": "wa",
+  "name": "Washington",
+  "law": "Public Records Act, RCW 42.56",
+  "clock": {
+    "count": 5,
+    "unit": "business",
+    "words": "five",
+    "unitWords": "business days",
+    "citation": "RCW 42.56.520(1)",
+    "requires": "acknowledge",
+    "kind": "fixed"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "RCW 42.56.520(1)",
+    "note": "The statute counts the five business days from receiving the request and has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. Within five business days the agency must respond one of the ways listed in RCW 42.56.520(1)(a) through (e). Granting the record, acknowledging with a reasonable estimate, asking for clarification and denying are all responses, so the first required action may be an acknowledgment and not the record itself."
+  },
+  "holidays": {
+    "citation": "RCW 1.16.050",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans' Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Presidents' Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      },
+      {
+        "name": "Native American Heritage Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4,
+        "offset": 1
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "note": "RCW 1.16.050 lists the state legal holidays and moves a holiday that falls on a Sunday to the following Monday and one that falls on a Saturday to the preceding Friday. The Department of Revenue publishes the state holiday schedule for each year, and the table follows it. The 2024 and 2025 schedules were not on the page the agent fetched, so only 2026 and 2027 are in the calendar file.",
+    "words": "Washington state holidays"
+  },
+  "extension": {
+    "count": null,
+    "unit": "business",
+    "citation": "RCW 42.56.520(2)",
+    "conditions": "Additional time may be based on the need to clarify the intent of the request, to locate and assemble the information requested, to notify third persons or agencies affected by the request, or to determine whether any of the information requested is exempt and that a denial should be made as to all or part of the request.",
+    "notice": "Acknowledging receipt and providing a reasonable estimate of the time the agency will require to respond, under RCW 42.56.520(1)(c) or (d). The statute sets no fixed number of extra days."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "RCW 42.56.520(1)",
+      "quote": "Within five business days of receiving a public record request, an agency, the office of the secretary of the senate, or the office of the chief clerk of the house of representatives must respond in one of the ways provided in this subsection (1):",
+      "urls": [
+        "https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.520"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.520",
+            "found": true,
+            "sha256": "16fc5f9ec28a59a7fef2edbdd57d2a1d5bb044eb51a937b232a9caebe0361158"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "RCW 1.16.050(1)",
+      "quote": "(1) The following are state legal holidays:",
+      "urls": [
+        "https://app.leg.wa.gov/RCW/default.aspx?cite=1.16.050"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=1.16.050",
+            "found": true,
+            "sha256": "ba96af6ecde1e35c56b298aa4ae51ec217f1b0743eaa3ecd0f215b145e54839d"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-observed",
+      "citation": "RCW 1.16.050(5)",
+      "quote": "(5) Whenever any state legal holiday: (a) Other than Sunday, falls upon a Sunday, the following Monday is the legal holiday; or (b) Falls upon a Saturday, the preceding Friday is the legal holiday.",
+      "urls": [
+        "https://app.leg.wa.gov/RCW/default.aspx?cite=1.16.050"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=1.16.050",
+            "found": true,
+            "sha256": "ba96af6ecde1e35c56b298aa4ae51ec217f1b0743eaa3ecd0f215b145e54839d"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "Department of Revenue, State holiday schedule (2026 and 2027)",
+      "quote": "State holiday schedule",
+      "urls": [
+        "https://dor.wa.gov/contact/state-holiday-schedule"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://dor.wa.gov/contact/state-holiday-schedule",
+            "found": true,
+            "sha256": "86a693be509a28dbe67bff2d6853587a43a35509511e27e99ca8038dd124e23d"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "va",
+  "rule": "Va. Code 2.2-3704(B): \"within five working days of receiving a request\". Counted by hand from the DHRM Pay and Holiday Calendars 2026 and 2027 (eval/jurisdictions/calendars/va.json); the day of receipt is day zero. The extension is seven working days after the five (2.2-3704(B)).",
+  "cases": [
+    { "received": "2026-11-20", "due": "2026-12-01", "why": "Fri receipt; Thanksgiving (Thu Nov 26) and the day after (Fri Nov 27) skipped" },
+    { "received": "2026-10-30", "due": "2026-11-09", "why": "Election Day (Tue Nov 3) skipped" },
+    { "received": "2026-10-08", "due": "2026-10-16", "why": "Columbus Day and Yorktown Victory Day (Mon Oct 12) skipped" },
+    { "received": "2026-12-21", "due": "2026-12-29", "why": "Christmas (Fri Dec 25) skipped; Christmas Eve (Thu Dec 24) is additional holiday hours, not a closure, so it counts" },
+    { "received": "2027-12-21", "due": "2027-12-29", "why": "Christmas falls on Saturday, observed Fri Dec 24, skipped" }
+  ],
+  "extended": [
+    { "received": "2026-11-20", "due": "2026-12-10", "why": "2.2-3704(B): seven working days after the Dec 1 due date (Dec 2 to Dec 10)" }
+  ]
+}

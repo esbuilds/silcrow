@@ -1,0 +1,259 @@
+{
+  "id": "ri",
+  "name": "Rhode Island",
+  "law": "Access to Public Records Act, R.I. Gen. Laws 38-2-1 et seq.",
+  "clock": {
+    "count": 10,
+    "unit": "business",
+    "words": "ten (10)",
+    "unitWords": "business days",
+    "citation": "R.I. Gen. Laws 38-2-3(e)",
+    "requires": "produce"
+  },
+  "events": [
+    {
+      "kind": "delay-notice",
+      "words": "shall forthwith explain in writing the need for additional time",
+      "citation": "R.I. Gen. Laws 38-2-3(e)",
+      "rule": "explain"
+    },
+    {
+      "kind": "deemed-denial",
+      "words": "shall be deemed to be a denial",
+      "citation": "R.I. Gen. Laws 38-2-7(b)",
+      "rule": "deemed"
+    }
+  ],
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "R.I. Gen. Laws 38-2-3(e)",
+    "note": "The statute counts ten business days from receipt of the request and has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. Good cause can extend the period by up to twenty business days under 38-2-3(e) (see extension). The statute's business-day count is not defined in chapter 38-2; this table uses the state's own holiday calendar, the same days state offices close."
+  },
+  "holidays": {
+    "citation": "R.I. Gen. Laws 25-1-1; Rhode Island Division of Human Resources, 2024 to 2027 Payroll & Holiday Calendars",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth National Freedom Day",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans' Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Dr. Martin Luther King, Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Victory Day",
+        "month": 8,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Columbus Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      },
+      {
+        "name": "Election Day",
+        "month": 11,
+        "weekday": 1,
+        "n": 1,
+        "offset": 1,
+        "years": "even"
+      }
+    ],
+    "easter": [],
+    "observed": {
+      "saturday": 0,
+      "sunday": 1
+    },
+    "published": [],
+    "note": "When a fixed holiday falls on a Saturday, the statute says state employees celebrate it the following Monday: July 6, 2026, June 21, 2027 and December 27, 2027. That covers state employees only, and a city, county or school district can be open (Providence took Friday, July 3, 2026 instead), so those Mondays are business days here. That gives the earlier deadline. An office that does close can enter it as a closure. Sunday cases move to Monday by the observed shift. The statute also names Rhode Island Independence Day (May 4) and Washington's Birthday (third Monday in February); the 2024 to 2027 official calendars do not list either as a state office closure, so the table omits them. The statute's last clause also covers days the governor or the General Assembly appoints; those are not modeled. The engine has no dates for 2028 and later.",
+    "words": "Rhode Island state holidays"
+  },
+  "extension": {
+    "count": 20,
+    "unit": "business",
+    "citation": "R.I. Gen. Laws 38-2-3(e)",
+    "conditions": "Good cause: the public body can demonstrate that the voluminous nature of the request, the number of requests for records pending, or the difficulty in searching for and retrieving or copying the requested records makes additional time necessary to avoid an undue burden.",
+    "notice": "The public body shall forthwith explain in writing the need for additional time to comply with the request, and the explanation must be particularized to the specific request."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "R.I. Gen. Laws 38-2-3(e)",
+      "quote": "A public body receiving a request shall permit the inspection or copying within ten (10) business days after receiving a request.",
+      "urls": [
+        "https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-3.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-3.htm",
+            "found": true,
+            "sha256": "847f817edd001639feb28ff2bdb363626b6aca4e64adec74d32af76efeb8e87b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "R.I. Gen. Laws 38-2-3(e)",
+      "quote": "In such cases the public body may have up to an additional twenty (20) business days to comply with the request if it can demonstrate that the voluminous nature of the request, the number of requests for records pending, or the difficulty in searching for and retrieving or copying the requested records, is such that additional time is necessary to avoid imposing an undue burden on the public body.",
+      "urls": [
+        "https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-3.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-3.htm",
+            "found": true,
+            "sha256": "847f817edd001639feb28ff2bdb363626b6aca4e64adec74d32af76efeb8e87b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "explain",
+      "citation": "R.I. Gen. Laws 38-2-3(e)",
+      "quote": "If the inspection or copying is not permitted within ten (10) business days, the public body shall forthwith explain in writing the need for additional time to comply with the request.",
+      "urls": [
+        "https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-3.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-3.htm",
+            "found": true,
+            "sha256": "847f817edd001639feb28ff2bdb363626b6aca4e64adec74d32af76efeb8e87b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deemed",
+      "citation": "R.I. Gen. Laws 38-2-7(b)",
+      "quote": "Failure to comply with a request to inspect or copy the public record within the ten (10) business day period shall be deemed to be a denial.",
+      "urls": [
+        "https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-7.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-7.htm",
+            "found": true,
+            "sha256": "e3e1688b0b91af754ac2138c3355e0e8d8d9eeb6ece8f341a917d88f1a370d7f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "R.I. Gen. Laws 25-1-1",
+      "quote": "The first day of January or, in the event that day is a Saturday or Sunday, then state employees will celebrate the holiday on the following Monday (as New Year’s Day), the third Monday of January (as Dr. Martin Luther King, Jr.’s Birthday), the third Monday of February (as Washington’s Birthday), the fourth day of May (as Rhode Island Independence Day), the last Monday of May (as Memorial Day), the nineteenth day of June or, in the event that day is a Saturday or Sunday, then state employees will celebrate the holiday on the following Monday (as Juneteenth National Freedom Day), the fourth day of July or, in the event that day is a Saturday or Sunday, then state employees will celebrate the holiday on the following Monday (as Independence Day), the second Monday of August (as Victory Day), the first Monday of September (as Labor Day), the second Monday of October (as Columbus Day), the eleventh day of November or, in the event that day is a Saturday or Sunday, then state employees will celebrate the holiday on the following Monday (as Veterans’ Day), the twenty-fifth day of December, or in the event that day is a Saturday or Sunday, then state employees will celebrate the holiday on the following Monday (as Christmas Day), and each of the above days in every year, or when either of the above days falls on the first day of the week, then the day following it, the Tuesday next after the first Monday in November in each year in which a general election of state officers is held (as election day), the first day of every week (commonly called Sunday), and any other days as the governor or general assembly of this state or the president or the Congress of the United States shall appoint as holidays for any purpose, days of thanksgiving, or days of solemn fast, shall be holidays.",
+      "urls": [
+        "https://webserver.rilegislature.gov/Statutes/TITLE25/25-1/25-1-1.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE25/25-1/25-1-1.htm",
+            "found": true,
+            "sha256": "eec7595f5951013cc63870e77ff95b8d316bb8612dc9710defc5d4cde23e170e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "Rhode Island Division of Human Resources, Payroll & Holiday Calendar (2024 to 2027)",
+      "quote": "State Holiday Celebrations",
+      "urls": [
+        "https://hr.ri.gov/documents/Calendars/HR%20Calendar%202024.pdf",
+        "https://hr.ri.gov/documents/Calendars/HR%20Calendar%202025.pdf",
+        "https://hr.ri.gov/documents/Calendars/HR%20Calendar%202026.pdf",
+        "https://hr.ri.gov/documents/Calendars/HR%20Calendar%202027.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://hr.ri.gov/documents/Calendars/HR%20Calendar%202024.pdf",
+            "found": true,
+            "sha256": "a05c6230a073a4a55e72f79f7572008e3f9af495028e3e2f6b89cdc2098eed11"
+          },
+          {
+            "url": "https://hr.ri.gov/documents/Calendars/HR%20Calendar%202025.pdf",
+            "found": true,
+            "sha256": "424d640ba2d82902a1ac72a56dea690cc822b6b743c21a2394e961dfe11c0284"
+          },
+          {
+            "url": "https://hr.ri.gov/documents/Calendars/HR%20Calendar%202026.pdf",
+            "found": true,
+            "sha256": "d2054defd83e20d13dff5fbfbddbe3c88bf0bd928ec87703155ad101df822de7"
+          },
+          {
+            "url": "https://hr.ri.gov/documents/Calendars/HR%20Calendar%202027.pdf",
+            "found": true,
+            "sha256": "0464d56f677992bd68657f96e315592f80f6f3200161b4ae74d900aca0a4bfe5"
+          }
+        ]
+      }
+    }
+  ]
+}

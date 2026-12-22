@@ -1,0 +1,25 @@
+{
+  "id": "sc",
+  "what": "Days South Carolina state offices close, as the State Human Resources holiday schedule lists them (2026 and 2027), and the South Carolina holiday schedule copy for 2025. Copied from each schedule on 2026-12-15. Weekend holidays appear on the day they fall where the schedule moves them, and the schedule's Monday or Friday observance is listed. No official 2024 schedule was found. 2027-12-31 is not on the 2027 HR schedule; it is the Friday observance of New Year's Day 2028 (a Saturday) under the Saturday rule in S.C. Code 53-5-10, and is included so the table matches the statute.",
+  "years": {
+    "2025": {
+      "source": "South Carolina Holiday Schedule 2025-2026 (BHDD copy of the state schedule): Confederate Memorial Day Friday May 9 (May 10 is a Saturday); Christmas Eve Wed Dec 24; Christmas Thu Dec 25; Day after Christmas Fri Dec 26",
+      "url": "https://bhdd.sc.gov/news/holiday-schedule-2025-2026",
+      "dates": ["2025-01-01", "2025-01-20", "2025-02-17", "2025-05-09", "2025-05-26", "2025-07-04", "2025-09-01", "2025-11-11", "2025-11-27", "2025-11-28", "2025-12-24", "2025-12-25", "2025-12-26"]
+    },
+    "2026": {
+      "source": "South Carolina State Human Resources, 2026 Holiday Schedule (Independence Day observed Friday July 3; Day after Christmas observed Monday December 28)",
+      "url": "https://admin.sc.gov/services/state-human-resources/benefits-and-leave/holiday-leave",
+      "dates": ["2026-01-01", "2026-01-19", "2026-02-16", "2026-05-11", "2026-05-25", "2026-07-03", "2026-09-07", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-24", "2026-12-25", "2026-12-28"]
+    },
+    "2027": {
+      "source": "South Carolina State Human Resources, 2027 Holiday Schedule (Independence Day observed Monday July 5; Christmas observed Monday December 27; Day after Christmas Tuesday December 28)",
+      "url": "https://admin.sc.gov/services/state-human-resources/benefits-and-leave/holiday-leave",
+      "dates": ["2027-01-01", "2027-01-18", "2027-02-15", "2027-05-10", "2027-05-31", "2027-07-05", "2027-09-06", "2027-11-11", "2027-11-25", "2027-11-26", "2027-12-24", "2027-12-25", "2027-12-27", "2027-12-28", "2027-12-31"]
+    }
+  },
+  "openForLocalBodies": {
+    "dates": ["2026-12-28", "2027-12-28"],
+    "why": "State HR closes state offices on these days for the day after Christmas. S.C. Code 53-5-30 moves a Saturday holiday to the Friday before and a Sunday one to the Monday after, so neither date is a legal holiday for a city or county. The clock counts both, which gives the earlier date. Changed 2026-12-17."
+  }
+}

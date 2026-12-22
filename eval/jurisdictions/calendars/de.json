@@ -1,0 +1,59 @@
+{
+  "id": "de",
+  "what": "Days Delaware state offices close, as the Division of Human Resources' yearly State Holidays page lists them under 1 Del. C. 501. Copied from each page on 2026-12-15. The 2024 page returned 404, so 2024 is not included. One deliberate difference: Return Day (2026-11-05) is on the official list but left out here, because 1 Del. C. 501(a)(13) makes it a holiday only in Sussex County after noon (see the holidays note in src/clock/jurisdictions/de.json).",
+  "years": {
+    "2025": {
+      "source": "Division of Human Resources, 2025 State Holidays",
+      "url": "https://dhr.delaware.gov/holidays/2025.shtml",
+      "dates": [
+        "2025-01-01",
+        "2025-01-20",
+        "2025-04-18",
+        "2025-05-26",
+        "2025-06-19",
+        "2025-07-04",
+        "2025-09-01",
+        "2025-11-11",
+        "2025-11-27",
+        "2025-11-28",
+        "2025-12-25"
+      ]
+    },
+    "2026": {
+      "source": "Division of Human Resources, 2026 State Holidays",
+      "url": "https://dhr.delaware.gov/holidays/2026.shtml",
+      "dates": [
+        "2026-01-01",
+        "2026-01-19",
+        "2026-04-03",
+        "2026-05-25",
+        "2026-06-19",
+        "2026-07-03",
+        "2026-09-07",
+        "2026-11-03",
+        "2026-11-11",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-12-25"
+      ]
+    },
+    "2027": {
+      "source": "Division of Human Resources, 2027 State Holidays (also lists New Year's Day 2028, observed Friday, December 31, 2027)",
+      "url": "https://dhr.delaware.gov/holidays/2027.shtml",
+      "dates": [
+        "2027-01-01",
+        "2027-01-18",
+        "2027-03-26",
+        "2027-05-31",
+        "2027-06-18",
+        "2027-07-05",
+        "2027-09-06",
+        "2027-11-11",
+        "2027-11-25",
+        "2027-11-26",
+        "2027-12-24",
+        "2027-12-31"
+      ]
+    }
+  }
+}

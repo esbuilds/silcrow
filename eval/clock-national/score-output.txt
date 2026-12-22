@@ -1,0 +1,22 @@
+1. Exact deadline accuracy
+   A. five business days, last day stated, full clock: 47 of 92 exact, 5 later than OOR, 40 earlier
+   A. five business days, last day stated, count only: 78 of 92 exact, 8 later than OOR, 6 earlier
+   B. 30-day extension, last day stated, full clock: 74 of 145 exact, 5 later than OOR, 66 earlier
+   B. 30-day extension, last day stated, count only: 91 of 145 exact, 6 later than OOR, 48 earlier
+2. Receipt normalization (OOR moved receipt: after hours, weekend or holiday)
+   rows where OOR moved receipt, full clock: 3 of 65 exact, 2 later than OOR, 60 earlier
+   rows where OOR moved receipt, count only: 51 of 65 exact, 6 later than OOR, 8 earlier
+   rows where it didn't, full clock: 118 of 172 exact, 8 later than OOR, 46 earlier
+   rows where it didn't, count only: 118 of 172 exact, 8 later than OOR, 46 earlier
+3. Holidays crossed (a Commonwealth closure between receipt and OOR's due date)
+   crossing one or more, full clock: 55 of 117 exact, 4 later than OOR, 58 earlier
+   crossing one or more, count only: 70 of 117 exact, 7 later than OOR, 40 earlier
+   crossing none, full clock: 66 of 120 exact, 6 later than OOR, 48 earlier
+   crossing none, count only: 99 of 120 exact, 7 later than OOR, 14 earlier
+4. Extensions: set B above (145 rows)
+5. Abstentions
+   Silcrow gave no date on 0 of 237 scored rows
+   labeler: 245 decisions skipped, 23 rows dropped by the quote check, 19 CONFLICTING (listed, not scored)
+   C. deemed-denied date only (listed, not scored): 5 rows
+6. Wrong but confident (Silcrow showed a date that isn't OOR's), full clock
+   116 of 237: 10 later than OOR (the harmful kind), 106 earlier

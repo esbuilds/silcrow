@@ -1,0 +1,49 @@
+name: verify
+
+# Reruns everything the README reports from this repo alone: the tests, the search benchmark, the clock scores,
+# and the hashes that froze each answer key before it was scored. No Atlassian site or login is needed.
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+      - name: Answer keys still match their pre-registered hashes
+        run: |
+          for f in eval/clock-fresh.sha256 eval/clock-backfill.sha256 eval/drafts.sha256 eval/redactions.sha256 eval/search-outside.sha256 eval/search-outside-claude.sha256 eval/drafts-ag.sha256; do sha256sum -c "$f"; done
+          (cd eval/ag-2026 && sha256sum -c violations.sha256)
+      - name: Search benchmark, labeled and held out
+        run: |
+          node --no-warnings eval/score.js eval/results/2026-11-14-labels.json
+          node --no-warnings eval/score.js eval/results/2026-11-14-heldout.json eval/heldout.json
+      - name: Search benchmark against the outside answer keys (gpt-oss-120b, then Claude)
+        run: |
+          node --no-warnings eval/score.js eval/results/2026-11-14-labels.json eval/search-outside-labels.json
+          node --no-warnings eval/score.js eval/results/2026-11-14-heldout.json eval/search-outside-heldout.json
+          node --no-warnings eval/score.js eval/results/2026-11-14-labels.json eval/search-outside-labels-claude.json
+          node --no-warnings eval/score.js eval/results/2026-11-14-heldout.json eval/search-outside-heldout-claude.json
+      - name: The browser verifier, docs/verify.html, against the hash vectors and a one-byte change
+        run: |
+          npx playwright install --with-deps chromium firefox webkit
+          node --no-warnings eval/verify-page/ci.mjs chromium firefox webkit
+      - name: Drafting against real AG rulings, rescored from the committed drafter outputs
+        run: |
+          node --no-warnings eval/drafts-ag/check.mjs
+          node --no-warnings eval/drafts-ag/score.mjs
+      - name: Clock against Attorney General rulings
+        run: |
+          node --no-warnings eval/score-clock-heldout.js eval/clock-fresh-ag.json
+          node --no-warnings eval/score-clock-backfill.js
+          node --no-warnings eval/score-clock-heldout.js
+      - name: National clock test (Pennsylvania OOR), answer key by hash, score reproduced exactly
+        run: |
+          grep -E 'labels.json|inventory.json|seen.json' eval/clock-national/labels.sha256 | sha256sum -c
+          node --no-warnings eval/clock-national/score.mjs | diff - eval/clock-national/score-output.txt

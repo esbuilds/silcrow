@@ -1,0 +1,20 @@
+{
+  "id": "or",
+  "what": "Days Oregon state agencies close, from the DAS paid-holiday policy (60.010.01) and ORS 187.010, for each year. 2026 matches the DAS Holiday Closures list exactly. 2027 is computed from the same rules and cross-checked against the Oregon Judicial Department's 2027 closure list, which agrees except for the Friday after Thanksgiving (courts do not close that day). Copied on 2026-12-15. No DAS list for 2024 or 2025 was found in a readable form.",
+  "years": {
+    "2026": {
+      "source": "Oregon DAS, Holiday Closures (2026): New Year's Day Jan 1; MLK Jan 19; Presidents Day Feb 16; Memorial Day May 25; Juneteenth Jun 19; Independence Day Fri Jul 3; Labor Day Sep 7; Veterans Day Nov 11; Thanksgiving Nov 26; Day after Thanksgiving Nov 27; Christmas Fri Dec 25",
+      "url": "https://www.oregon.gov/das/pages/buildingclosure.aspx",
+      "dates": ["2026-01-01", "2026-01-19", "2026-02-16", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-25"]
+    },
+    "2027": {
+      "source": "Computed from Oregon DAS Policy 60.010.01 and ORS 187.010 (weekend observance); cross-checked against the Oregon Judicial Department 2027 Holiday Court Closures (New Year's Day Fri Jan 1; MLK Jan 18; President's Day Feb 15; Memorial Day May 31; Juneteenth Fri Jun 18; Independence Day Mon Jul 5; Labor Day Sep 6; Veterans Day Nov 11; Thanksgiving Nov 25; Christmas Fri Dec 24; New Year's Day 2028 Fri Dec 31)",
+      "url": "https://www.oregon.gov/das/Policies/60-010-01.pdf",
+      "dates": ["2027-01-01", "2027-01-18", "2027-02-15", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-11", "2027-11-25", "2027-11-26", "2027-12-24", "2027-12-31"]
+    }
+  },
+  "openForLocalBodies": {
+    "dates": ["2026-11-27", "2027-11-26"],
+    "why": "The Friday after Thanksgiving is on the state employee list. ORS 192.311(1) excludes only weekends, legal holidays and days no paid employee reports to work, and ORS 187.010 doesn't make the Friday a legal holiday. The clock counts it, which gives the earlier date. Changed 2026-12-17."
+  }
+}

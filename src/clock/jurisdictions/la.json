@@ -1,0 +1,79 @@
+{
+  "id": "la",
+  "name": "Louisiana",
+  "law": "Louisiana Public Records Law, La. R.S. 44:1 et seq.",
+  "clock": {
+    "kind": "conditional",
+    "condition": "In any case in which a record is requested and a question is raised by the custodian of the record as to whether it is a public record",
+    "count": 5,
+    "unit": "working",
+    "words": "five",
+    "unitWords": "days, exclusive of Saturdays, Sundays, and legal public holidays",
+    "citation": "La. R.S. 44:32(D)(1)",
+    "requires": "decide-and-notify"
+  },
+  "events": [
+    {
+      "kind": "active use: certify and fix a day",
+      "words": "three days, exclusive of Saturdays, Sundays, and legal public holidays",
+      "citation": "La. R.S. 44:33(B)(2)",
+      "rule": "activeUse"
+    }
+  ],
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "La. R.S. 44:32(D)(1)",
+    "note": "The statute counts the five days from the receipt of the request and has no after-hours or closed-day receipt rule. The five-day clock applies only when the custodian raises a question whether the record is a public record; the clock is shown with its condition and no due date is computed. When a record is in active use, the custodian must immediately present it if it is not in use; the active-use three-day period (44:33(B)(2)) is an event beside the clock."
+  },
+  "holidays": {
+    "citation": "Not used: the clock is conditional and shows no computed date",
+    "fixed": [],
+    "nth": [],
+    "easter": [],
+    "published": [],
+    "words": "Louisiana legal public holidays",
+    "note": "No due date is computed for a conditional clock, so no holiday table is built. A calendar of Louisiana legal public holidays would be needed before any date is shown."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "La. R.S. 44:32(D)(1)",
+      "quote": "In any case in which a record is requested and a question is raised by the custodian of the record as to whether it is a public record, such custodian shall within five days, exclusive of Saturdays, Sundays, and legal public holidays, of the receipt of the request, in writing for such record, notify in writing the person making such request of his determination and the reasons therefor.",
+      "urls": [
+        "https://legis.la.gov/Legis/Law.aspx?d=99691"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legis.la.gov/Legis/Law.aspx?d=99691",
+            "found": true,
+            "sha256": "cdc1152a4d2a97a889ed7a49c33b90d77f0bce9d7e2b007d6a3118ccfb543899"
+          }
+        ]
+      }
+    },
+    {
+      "id": "activeUse",
+      "citation": "La. R.S. 44:33(B)(2)",
+      "quote": "If the public record applied for is not immediately available, because of its being in active use at the time of the application, the custodian shall promptly certify this in writing to the applicant, and in his certificate shall fix a day and hour within three days, exclusive of Saturdays, Sundays, and legal public holidays, for the exercise of the right granted by this Chapter.",
+      "urls": [
+        "https://legis.la.gov/Legis/Law.aspx?d=99701"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legis.la.gov/Legis/Law.aspx?d=99701",
+            "found": true,
+            "sha256": "dd179c9d355d8b43cd920a47cd73ba17396bfb996c0928424357da5eacb73803"
+          }
+        ]
+      }
+    }
+  ]
+}

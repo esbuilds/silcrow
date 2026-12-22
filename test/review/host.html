@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Silcrow host harness</title>
+<style>body { margin: 0; } #panel { box-sizing: border-box; border: 1px solid #999; } iframe { display: block; border: 0; }</style></head>
+<body>
+<!-- Plays host.patch: the Frame gets width 100% of the panel and the height it reports (silcrow-review:height). -->
+<div id="panel"><iframe id="frame" title="Silcrow review" style="width: 100%; height: 400px"></iframe></div>
+<script>
+  const q = new URLSearchParams(location.search);
+  document.getElementById('panel').style.width = (q.get('panel') || 540) + 'px';
+  const f = document.getElementById('frame');
+  window.__heights = [];
+  addEventListener('message', e => {
+    const m = e.data;
+    if (m?.silcrow === 'silcrow-review:height' && m.p?.issueKey === 'FX-100') { window.__heights.push(m.p.px); f.style.height = m.p.px + 'px'; }
+  });
+  q.delete('panel');
+  f.src = 'index.html?' + q;
+</script>
+</body></html>

@@ -1,0 +1,13 @@
+{
+  "id": "md",
+  "rule": "Md. Code, General Provisions 4-203(a)(1): \"the custodian shall grant or deny the application promptly, but not more than 30 days after receiving the application.\" Calendar days, no roll-forward (no computation-of-time rule was found in the fetched text). Counted by hand; day of receipt is day zero.",
+  "cases": [
+    { "received": "2026-03-02", "due": "2026-04-01", "why": "Plain 30 calendar days from a Monday receipt; no holiday table applies" },
+    { "received": "2026-02-10", "due": "2026-03-12", "why": "Crosses the short February: 18 days to Feb 28, then 12 more" },
+    { "received": "2026-12-01", "due": "2026-12-31", "why": "Year-internal count; Thanksgiving and Christmas do not move a calendar-day clock" },
+    { "received": "2026-05-01", "due": "2026-05-31", "why": "Due date falls on a Sunday; without a verified roll-forward rule it stays on the 30th day" }
+  ],
+  "extended": [
+    { "received": "2026-03-02", "due": "2026-05-01", "why": "4-203(d)(1): with the applicant's consent, up to 30 more days after the 30-day limit (4/1 plus 30)" }
+  ]
+}

@@ -1,0 +1,108 @@
+[
+ {
+  "id": "7zkx-3pp7",
+  "dept": "Human Resources",
+  "received": "date_received",
+  "due": "due_date",
+  "rowsSeenInCount": 1813
+ },
+ {
+  "id": "wjkc-agnm",
+  "dept": "Police",
+  "received": "date_received",
+  "due": "date_due",
+  "rowsSeenInCount": 46967
+ },
+ {
+  "id": "7avf-ek45",
+  "dept": "Finance",
+  "received": "date_received",
+  "due": "due_date",
+  "rowsSeenInCount": 7940
+ },
+ {
+  "id": "5ztz-espx",
+  "dept": "Planning and Development",
+  "received": "date_received",
+  "due": "due_date",
+  "rowsSeenInCount": 6806
+ },
+ {
+  "id": "ybhx-inqb",
+  "dept": "Business Affairs & Consumer Protection",
+  "received": "date_received",
+  "due": "due_date",
+  "rowsSeenInCount": 2882
+ },
+ {
+  "id": "4h87-zdcp",
+  "dept": "Health",
+  "received": "date_received",
+  "due": "due_date",
+  "rowsSeenInCount": 2733
+ },
+ {
+  "id": "u9qt-tv7d",
+  "dept": "Transportation",
+  "received": "date_received",
+  "due": "due_date",
+  "rowsSeenInCount": 2439
+ },
+ {
+  "id": "p4j4-pzyn",
+  "dept": "Water",
+  "received": "date_received",
+  "due": "due_date",
+  "rowsSeenInCount": 1935
+ },
+ {
+  "id": "72qm-3bwf",
+  "dept": "City Clerk",
+  "received": "date_received",
+  "due": "due_date",
+  "rowsSeenInCount": 1255
+ },
+ {
+  "id": "bcyv-67qk",
+  "dept": "Procurement Services",
+  "received": "date_received",
+  "due": "due_date",
+  "rowsSeenInCount": 584
+ },
+ {
+  "id": "9hg4-5wbw",
+  "dept": "Housing",
+  "received": "date_received",
+  "due": "due_date",
+  "rowsSeenInCount": 355
+ },
+ {
+  "id": "ngnv-dvxx",
+  "dept": "Public Building Commission",
+  "received": "date_received",
+  "due": "due_date",
+  "rowsSeenInCount": 206
+ },
+ {
+  "id": "fhb6-wwuu",
+  "dept": "Ethics",
+  "received": "date_received",
+  "due": "due_date",
+  "rowsSeenInCount": 184
+ },
+ {
+  "id": "n379-5uzu",
+  "dept": "Chicago Public Library",
+  "received": "date_received",
+  "due": "due_date",
+  "rowsSeenInCount": 73
+ },
+ {
+  "id": "ikdf-ernx",
+  "dept": "Cultural Affairs & Special Events",
+  "received": "create_date",
+  "due": "required_completion_date",
+  "text": true,
+  "rowsSeenInCount": 492
+ }
+]

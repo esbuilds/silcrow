@@ -1,0 +1,427 @@
+{
+  "id": "pa",
+  "name": "Pennsylvania",
+  "law": "Right-to-Know Law, 65 P.S. 67.101 to 67.3104",
+  "clock": {
+    "count": 5,
+    "unit": "business",
+    "words": "five",
+    "unitWords": "business days",
+    "citation": "65 P.S. 67.901",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "65 P.S. 67.901",
+    "note": "The law counts from \"the date the written request is received by the open-records officer\" and has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. The Office of Open Records treats a request that arrives on a weekend, a holiday or after hours as received the next business day, so its deadline can be one business day later than this one."
+  },
+  "holidays": {
+    "citation": "Administrative Circulars 23-14, 24-12, 25-13 and 26-14 (Executive Board, under sections 221 and 709(e.1) of The Administrative Code of 1929)",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth National Freedom Day",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Dr. Martin Luther King, Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "note": "The Right-to-Know Law says \"business days\" and doesn't define them. Silcrow uses the days the Commonwealth's administrative offices close \"for the purpose of transacting public business\", from the Executive Board's yearly circular, less three: Presidents' Day, Columbus Day and the day after Thanksgiving. The circular closes State offices only and a city, county or school district can be open, so they are business days here. This isn't settled law: the Office of Open Records counted Presidents' Day as a business day for a township in AP 2026-0547 and skipped it for a school district in AP 2026-0643. Silcrow takes the earlier date, so this deadline can be a day earlier than the one that applies. An office that does close can enter it as a closure. An extension whose last day is Presidents' Day or Columbus Day isn't moved to the next day, so it can show a day early, never late. Good Friday, Flag Day and Election Day are legal holidays under the Act of May 31, 1893 (P.L. 188, No. 138), but state offices stay open on them, so the clock counts them as business days. That gives the earlier deadline. A local agency that closes on another day (Good Friday, Christmas Eve) has a deadline later than this one, never earlier.",
+    "words": "Pennsylvania state office holidays"
+  },
+  "extension": {
+    "count": 30,
+    "unit": "calendar",
+    "citation": "65 P.S. 67.902(b)",
+    "conditions": "One of the seven reasons in 67.902(a): redaction, remote storage, bona fide staffing limits, legal review, policy noncompliance, unpaid fees, or the extent or nature of the request.",
+    "notice": "Written notice within the five business days stating that the request is under review, the reason, a reasonable date a response is expected and an estimate of fees. A date more than 30 days after the five business days is a deemed denial unless the requester agrees in writing.",
+    "rollForward": true,
+    "rollCitation": "1 Pa.C.S. 1908",
+    "rollNote": "When the 30th day falls on a Saturday, a Sunday or a holiday, the deadline moves to the next day that is none of these (1 Pa.C.S. 1908). Silcrow skips the Commonwealth office holidays above. Good Friday, Flag Day and Election Day are legal holidays too, but offices are open on them and the clock does not skip them, so on those days its date can be one day earlier than the law allows, never later."
+  },
+  "exemptions": "pa",
+  "text": {
+    "agencyWho": "a Pennsylvania agency",
+    "recordCite": "65 P.S. 67.102",
+    "recordPhrase": "defines a record as information \"regardless of physical form or characteristics.\"",
+    "appeal": "If you disagree with this determination, you may file an appeal with the Office of Open Records, or with the appeals officer designated under 65 P.S. 67.503(d) where that section applies, within 15 business days of the mailing date of this response (65 P.S. 67.1101(a)(1)). The appeal must state the grounds on which you assert the record is a public record and address the grounds the agency stated for denying the request.",
+    "separation": "65 P.S. 67.706: \"If the information which is not subject to access is an integral part of the public record, legislative record or financial record and cannot be separated, the agency shall redact from the record the information which is not subject to access, and the response shall grant access to the information which is subject to access. The agency may not deny access to the record if the information which is not subject to access is able to be redacted.\"",
+    "draftPlace": "You draft records decisions for a clerk at a Pennsylvania agency answering a request under the Right-to-Know Law (65 P.S. 67.101 to 67.3104). You see one record at a time. The clerk reviews every draft and makes the decision. The reason and the quote are shown only to the clerk. For a withholding, the explanation is sent to the requester in the response letter if the clerk agrees.",
+    "draftPresumption": "Under the Right-to-Know Law a record in an agency's possession is presumed to be a public record unless it is exempt under section 708, protected by a privilege, or exempt under other law (65 P.S. 67.305(a)). Withhold only when the record's own text clearly fits the statute text of one exemption. If it doesn't clearly fit, release."
+  },
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "65 P.S. 67.901",
+      "quote": "The time for response shall not exceed five business days from the date the written request is received by the open-records officer for an agency.",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "65 P.S. 67.902(b)(2)",
+      "quote": "If the date that a response is expected to be provided is in excess of 30 days, following the five business days allowed for in section 901, the request for access shall be deemed denied unless the requester has agreed in writing to an extension to the date specified in the notice.",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension-roll",
+      "citation": "1 Pa.C.S. 1908",
+      "quote": "Whenever the last day of any such period shall fall on Saturday or Sunday, or on any day made a legal holiday by the laws of this Commonwealth or of the United States, such day shall be omitted from the computation.",
+      "urls": [
+        "https://www.palegis.us/statutes/consolidated/view-statute?iFrame=true&txtType=HTM&ttl=01&div=0&chapter=19&section=8&subsctn=0"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/consolidated/view-statute?iFrame=true&txtType=HTM&ttl=01&div=0&chapter=19&section=8&subsctn=0",
+            "found": true,
+            "sha256": "30e214d2991838fa72759e525d152f93f5835f32bc79e72e0afa072b23715e79"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "Administrative Circular 25-13, Holidays - 2026",
+      "quote": "the Executive Board has determined that the administrative offices of State Government shall be closed on the following 2026 holidays for the purpose of transacting public business.",
+      "urls": [
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/policies/ac/25-13.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/policies/ac/25-13.pdf",
+            "found": true,
+            "sha256": "12df71666abec2cace3b5f2adc17815f311567c5bdb934522185c20f64e5f7ca"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-2027",
+      "citation": "Administrative Circular 26-14, Holidays - 2027",
+      "quote": "has determined that the administrative offices of State Government shall be closed on the following 2027 holidays for the purpose of transacting public business.",
+      "urls": [
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/policies/ac/26-14.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/policies/ac/26-14.pdf",
+            "found": true,
+            "sha256": "0c7e9a1e001ad491cf7b84aad631c0d6292928865664db0e58a6b4e6c8d412f6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b3",
+      "citation": "65 P.S. 67.708(b)(3)",
+      "quote": "A record, the disclosure of which creates a reasonable likelihood of endangering the safety or the physical security of a building, public utility, resource, infrastructure, facility or information storage system, which may include: (i) documents or data relating to computer hardware, source files, software and system networks that could jeopardize computer security by exposing a vulnerability in preventing, protecting against, mitigating or responding to a terrorist act; (ii) lists of infrastructure, resources and significant special events, including those defined by the Federal Government in the National Infrastructure Protections, which are deemed critical due to their nature and which result from risk analysis; threat assessments; consequences assessments; antiterrorism protective measures and plans; counterterrorism measures and plans; and security and response needs assessments; and (iii) building plans or infrastructure records that expose or create vulnerability through disclosure of the location, configuration or security of critical systems, including public utility systems, structural elements, technology, communication, electrical, fire suppression, ventilation, water, wastewater, sewage and gas systems.",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b4",
+      "citation": "65 P.S. 67.708(b)(4)",
+      "quote": "A record regarding computer hardware, software and networks, including administrative or technical records, which, if disclosed, would be reasonably likely to jeopardize computer security.",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b6",
+      "citation": "65 P.S. 67.708(b)(6)",
+      "quote": "(i) The following personal identification information: (A) A record containing all or part of a person's Social Security number, driver's license number, personal financial information, home, cellular or personal telephone numbers, personal e-mail addresses, employee number or other confidential personal identification number. (B) A spouse's name, marital status or beneficiary or dependent information. (C) The home address of a law enforcement officer or judge. (ii) Nothing in this paragraph shall preclude the release of the name, position, salary, actual compensation or other payments or expenses, employment contract, employment-related contract or agreement and length of service of a public official or an agency employee. (iii) An agency may redact the name or other identifying information relating to an individual performing an undercover or covert law enforcement activity from a record.",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b10",
+      "citation": "65 P.S. 67.708(b)(10)",
+      "quote": "(i) A record that reflects: (A) The internal, predecisional deliberations of an agency, its members, employees or officials or predecisional deliberations between agency members, employees or officials and members, employees or officials of another agency, including predecisional deliberations relating to a budget recommendation, legislative proposal, legislative amendment, contemplated or proposed policy or course of action or any research, memos or other documents used in the predecisional deliberations. (B) The strategy to be used to develop or achieve the successful adoption of a budget, legislative proposal or regulation. (ii) Subparagraph (i)(A) shall apply to agencies subject to 65 Pa.C.S. Ch. 7 (relating to open meetings) in a manner consistent with 65 Pa.C.S. Ch. 7. A record which is not otherwise exempt from access under this act and which is presented to a quorum for deliberation in accordance with 65 Pa.C.S. Ch. 7 shall be a public record. (iii) This paragraph shall not apply to a written or Internet application or other document that has been submitted to request Commonwealth funds. (iv) This paragraph shall not apply to the results of public opinion surveys, polls, focus groups, marketing research or similar effort designed to measure public opinion.",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b11",
+      "citation": "65 P.S. 67.708(b)(11)",
+      "quote": "A record that constitutes or reveals a trade secret or confidential proprietary information.",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b12",
+      "citation": "65 P.S. 67.708(b)(12)",
+      "quote": "Notes and working papers prepared by or for a public official or agency employee used solely for that official's or employee's own personal use, including telephone message slips, routing slips and other materials that do not have an official purpose.",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b16",
+      "citation": "65 P.S. 67.708(b)(16)",
+      "quote": "A record of an agency relating to or resulting in a criminal investigation, including: (i) Complaints of potential criminal conduct other than a private criminal complaint. (ii) Investigative materials, notes, correspondence, videos and reports. (iii) A record that includes the identity of a confidential source or the identity of a suspect who has not been charged with an offense to whom confidentiality has been promised. (iv) A record that includes information made confidential by law or court order. (v) Victim information, including any information that would jeopardize the safety of the victim. (vi) A record that, if disclosed, would do any of the following: (A) Reveal the institution, progress or result of a criminal investigation, except the filing of criminal charges. (B) Deprive a person of the right to a fair trial or an impartial adjudication. (C) Impair the ability to locate a defendant or codefendant. (D) Hinder an agency's ability to secure an arrest, prosecution or conviction. (E) Endanger the life or physical safety of an individual. This paragraph shall not apply to information contained in a police blotter as defined in 18 Pa.C.S. § 9102 (relating to definitions) and utilized or maintained by the Pennsylvania State Police, local, campus, transit or port authority police department or other law enforcement agency or in a traffic report except as provided under 75 Pa.C.S. § 3754(b) (relating to accident prevention investigations).",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b17",
+      "citation": "65 P.S. 67.708(b)(17)",
+      "quote": "A record of an agency relating to a noncriminal investigation, including: (i) Complaints submitted to an agency. (ii) Investigative materials, notes, correspondence and reports. (iii) A record that includes the identity of a confidential source, including individuals subject to the act of December 12, 1986 (P.L.1559, No.169), known as the Whistleblower Law. (iv) A record that includes information made confidential by law. (v) Work papers underlying an audit. (vi) A record that, if disclosed, would do any of the following: (A) Reveal the institution, progress or result of an agency investigation, except the imposition of a fine or civil penalty, the suspension, modification or revocation of a license, permit, registration, certification or similar authorization issued by an agency or an executed settlement agreement unless the agreement is determined to be confidential by a court. (B) Deprive a person of the right to an impartial adjudication. (C) Constitute an unwarranted invasion of privacy. (D) Hinder an agency's ability to secure an administrative or civil sanction. (E) Endanger the life or physical safety of an individual.",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "appeal",
+      "citation": "65 P.S. 67.1101(a)(1)",
+      "quote": "If a written request for access to a record is denied or deemed denied, the requester may file an appeal with the Office of Open Records or judicial, legislative or other appeals officer designated under section 503(d) within 15 business days of the mailing date of the agency's response or within 15 business days of a deemed denial.",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "redaction",
+      "citation": "65 P.S. 67.706",
+      "quote": "If the information which is not subject to access is an integral part of the public record, legislative record or financial record and cannot be separated, the agency shall redact from the record the information which is not subject to access, and the response shall grant access to the information which is subject to access. The agency may not deny access to the record if the information which is not subject to access is able to be redacted.",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "record",
+      "citation": "65 P.S. 67.102",
+      "quote": "Information, regardless of physical form or characteristics, that documents a transaction or activity of an agency and that is created, received or retained pursuant to law or in connection with a transaction, business or activity of the agency.",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "presumption",
+      "citation": "65 P.S. 67.305(a)",
+      "quote": "A record in the possession of a Commonwealth agency or local agency shall be presumed to be a public record. The presumption shall not apply if: (1) the record is exempt under section 708; (2) the record is protected by a privilege; or (3) the record is exempt from disclosure under any other Federal or State law or regulation or judicial order or decree.",
+      "urls": [
+        "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003."
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-16T14:31:53.840Z",
+        "results": [
+          {
+            "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&SessYr=2008&SessInd=0&ActNum=0003.",
+            "found": true,
+            "sha256": "c2603f57686c27bf899cb38ee9bab2778c91aa2c9ab6c5f67c89c0fc34aaa32c"
+          }
+        ]
+      }
+    }
+  ]
+}

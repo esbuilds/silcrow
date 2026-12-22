@@ -1,0 +1,20 @@
+{
+  "id": "mo",
+  "what": "Days Missouri state offices close, as the Office of Administration's State Holidays page lists them for 2026 and 2027. Copied by hand from the page on 2026-12-15. 2024 and 2025 are not on the current page and are not included.",
+  "years": {
+    "2026": {
+      "source": "Missouri Office of Administration, State Holidays (2026)",
+      "url": "https://oa.mo.gov/commissioner/state-holidays",
+      "dates": ["2026-01-01", "2026-01-19", "2026-02-12", "2026-02-16", "2026-05-08", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-10-12", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-25"]
+    },
+    "2027": {
+      "source": "Missouri Office of Administration, State Holidays (2027)",
+      "url": "https://oa.mo.gov/commissioner/state-holidays",
+      "dates": ["2027-01-01", "2027-01-18", "2027-02-12", "2027-02-15", "2027-05-07", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-10-11", "2027-11-11", "2027-11-25", "2027-12-24"]
+    }
+  },
+  "openForLocalBodies": {
+    "dates": ["2026-11-27"],
+    "why": "The day after Thanksgiving is on the state calendar under Executive Order 26-22. RSMo 9.010 doesn't name it, and a city, county or school district can be open. The clock counts it, which gives the earlier date. Changed 2026-12-17."
+  }
+}

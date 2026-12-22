@@ -1,0 +1,262 @@
+{
+  "id": "me",
+  "name": "Maine",
+  "law": "Freedom of Access Act, 1 M.R.S. chapter 13",
+  "clock": {
+    "count": 5,
+    "unit": "working",
+    "words": "5",
+    "unitWords": "working days",
+    "citation": "1 M.R.S. 408-A(3)",
+    "kind": "fixed",
+    "requires": "acknowledge"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "1 M.R.S. 408-A(3)",
+    "note": "The statute says the date a request is received is the date a sufficient description of the record reaches the office that maintains it. It has no after-hours or closed-day rule, so the clock counts from that date. That gives the earlier deadline. The clock here is the acknowledgment only: the statute requires a written acknowledgment within 5 working days, and the requirement to fully respond has no day count (a good-faith estimate of the time frame, given within a reasonable time). The denial notice in 408-A(4) also runs 5 working days and is shown as a line beside the clock."
+  },
+  "holidays": {
+    "citation": "4 M.R.S. 1051; Maine Bureau of Human Resources, Holiday Schedule (2026 and 2027)",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1,
+        "observed": {
+          "saturday": 0,
+          "sunday": 1
+        }
+      },
+      {
+        "name": "Juneteenth",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Washington's Birthday/President's Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Patriot's Day",
+        "month": 4,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Indigenous Peoples Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "Maine state government holidays",
+    "note": "4 M.R.S. 1051 is the legal holiday statute and moves a holiday that falls on a Sunday to the Monday. It says nothing about Saturdays; the Bureau's schedule moves Saturday holidays to the Friday before, which the 2026 and 2027 schedules show for Juneteenth, Independence Day and Christmas. The Bureau's 2027 schedule does not list December 31, 2027 for New Year's Day 2028, which falls on a Saturday, so New Year's Day does not move back to Friday: its observed rule is Sunday only. Maine's Judicial Branch also closes Christmas Eve (Thursday, December 24, 2026); the executive-branch schedule does not, so it is not in the table. Good Friday and Election Day are not on the schedule, so they are business days. The Friday after Thanksgiving is on the schedule, but 4 M.R.S. 1051 doesn't name it and a city, county or school district can be open, so it is a business day here. That gives the earlier deadline. An office that does close can enter it as a closure. The Bureau's schedule for 2024 and 2025 was not found on the current page, so those years are not included."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "1 M.R.S. 408-A(3)",
+    "conditions": "The agency gives a good-faith, nonbinding estimate of the time frame within which it will comply, within a reasonable time of receiving the request, and makes a good-faith effort to meet it. No day count is set.",
+    "notice": "A good-faith, nonbinding estimate of the time frame within which the agency will comply, and a cost estimate."
+  },
+  "events": [
+    {
+      "kind": "denial notice",
+      "words": "within 5 working days of the receipt of the request for inspection or copying, written notice of the denial",
+      "citation": "1 M.R.S. 408-A(4)",
+      "rule": "denial"
+    },
+    {
+      "kind": "time estimate",
+      "words": "within a reasonable time of receiving the request, a good faith, nonbinding estimate of the time frame",
+      "citation": "1 M.R.S. 408-A(3)",
+      "rule": "estimate"
+    }
+  ],
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "1 M.R.S. 408-A(3)",
+      "quote": "The agency or official having custody or control of a public record shall acknowledge receipt of a request made according to this section within 5 working days of receiving the request and may request clarification concerning which public record or public records are being requested.",
+      "urls": [
+        "https://legislature.maine.gov/statutes/1/title1sec408-A.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.maine.gov/statutes/1/title1sec408-A.html",
+            "found": true,
+            "sha256": "006f28ac683cef4103b996d532320b2f9b03083bed8ea416d06d351d9c4bd87f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "receipt",
+      "citation": "1 M.R.S. 408-A(3)",
+      "quote": "For purposes of this subsection, the date a request is received is the date a sufficient description of the public record is received by the agency or official at the office responsible for maintaining the public record.",
+      "urls": [
+        "https://legislature.maine.gov/statutes/1/title1sec408-A.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.maine.gov/statutes/1/title1sec408-A.html",
+            "found": true,
+            "sha256": "006f28ac683cef4103b996d532320b2f9b03083bed8ea416d06d351d9c4bd87f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "denial",
+      "citation": "1 M.R.S. 408-A(4)",
+      "quote": "If a body or an agency or official having custody or control of any public record refuses permission to inspect or copy or abstract a public record, the body or agency or official shall provide, within 5 working days of the receipt of the request for inspection or copying, written notice of the denial, stating the reason for the denial or the expectation that the request will be denied in full or in part following a review.",
+      "urls": [
+        "https://legislature.maine.gov/statutes/1/title1sec408-A.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.maine.gov/statutes/1/title1sec408-A.html",
+            "found": true,
+            "sha256": "006f28ac683cef4103b996d532320b2f9b03083bed8ea416d06d351d9c4bd87f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "estimate",
+      "citation": "1 M.R.S. 408-A(3)",
+      "quote": "Within a reasonable time of receiving the request, the agency or official shall provide a good faith, nonbinding estimate of the time frame within which the agency or official will comply with the request and a cost estimate as provided in subsection 9.",
+      "urls": [
+        "https://legislature.maine.gov/statutes/1/title1sec408-A.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.maine.gov/statutes/1/title1sec408-A.html",
+            "found": true,
+            "sha256": "006f28ac683cef4103b996d532320b2f9b03083bed8ea416d06d351d9c4bd87f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "4 M.R.S. 1051",
+      "quote": "When any one of the holidays named in this section falls on Sunday, the Monday following must be observed as a holiday, with all the privileges applying to any of the days named in this section.",
+      "urls": [
+        "https://legislature.maine.gov/statutes/4/title4sec1051-1.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.maine.gov/statutes/4/title4sec1051-1.html",
+            "found": true,
+            "sha256": "2deeef9543fef5e6da703f19cad67d3a614eefff81397d048271770ee0246e3b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-list",
+      "citation": "4 M.R.S. 1051",
+      "quote": "New Year's Day, January 1st; Martin Luther King, Jr., Day, the 3rd Monday in January; Washington's Birthday, the 3rd Monday in February; Patriot's Day, the 3rd Monday in April; Memorial Day, the last Monday in May, but if the Federal Government designates May 30th as the date for observance of Memorial Day, the 30th of May; Juneteenth, June 19th; the 4th of July; Labor Day, the first Monday of September; Indigenous Peoples Day, the 2nd Monday in October; Veterans Day, November 11th; or on Christmas Day.",
+      "urls": [
+        "https://legislature.maine.gov/statutes/4/title4sec1051-1.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.maine.gov/statutes/4/title4sec1051-1.html",
+            "found": true,
+            "sha256": "2deeef9543fef5e6da703f19cad67d3a614eefff81397d048271770ee0246e3b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "Maine Bureau of Human Resources, Holiday Schedule, 2026 and 2027",
+      "quote": "HOLIDAY DAY, DATE OBSERVED New Year's Day Thursday, January 1, 2026 Friday, January 1, 2027 Martin Luther King, Jr. Day Monday, January 19, 2026 Monday, January 18, 2027 Washington's Birthday/President's Day Monday, February 16, 2026 Monday, February 15, 2027 Patriot's Day Monday, April 20, 2026 Monday, April 19, 2027 Memorial Day Monday, May 25, 2026 Monday, May 31, 2027 Juneteenth Friday, June 19, 2026 Friday, June 18, 2027 Independence Day Friday, July 3, 2026 Monday, July 5, 2027 Labor Day Monday, September 7, 2026 Monday, September 6, 2027 Indigenous Peoples Day Monday, October 12, 2026 Monday, October 11, 2027 Veterans Day Wednesday, November 11, 2026 Thursday, November 11, 2027 Thanksgiving Day Thursday, November 26, 2026 Thursday, November 25, 2027 Thanksgiving Friday Friday, November 27, 2026 Friday, November 26, 2027 Christmas Day Friday, December 25, 2026 Friday, December 24, 2027",
+      "urls": [
+        "https://www.maine.gov/bhr/state-employees/holiday-schedule"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.maine.gov/bhr/state-employees/holiday-schedule",
+            "found": true,
+            "sha256": "ec5eddc0a0777139bef6dba2ac8bdea863dd4469d4f6ebc3afdbdf01106504ad"
+          }
+        ]
+      }
+    }
+  ]
+}

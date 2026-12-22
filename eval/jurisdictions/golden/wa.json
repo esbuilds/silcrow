@@ -1,0 +1,12 @@
+{
+  "id": "wa",
+  "rule": "RCW 42.56.520(1): \"Within five business days of receiving a public record request\". Counted by hand from the Department of Revenue state holiday schedule (eval/jurisdictions/calendars/wa.json); the day of receipt is day zero.",
+  "cases": [
+    { "received": "2026-11-20", "due": "2026-12-01", "why": "Fri receipt; Thanksgiving (Thu Nov 26) and Native American Heritage Day (Fri Nov 27) skipped" },
+    { "received": "2026-03-07", "due": "2026-03-13", "why": "Saturday receipt counts from the date received: Monday Mar 9 is day one" },
+    { "received": "2026-12-23", "due": "2026-12-31", "why": "Christmas (Fri Dec 25) skipped; the weekend days are not counted" },
+    { "received": "2026-06-15", "due": "2026-06-23", "why": "Juneteenth (Fri Jun 19) skipped" },
+    { "received": "2026-07-02", "due": "2026-07-10", "why": "Independence Day falls on Saturday, observed Fri Jul 3, skipped" },
+    { "received": "2027-12-22", "due": "2027-12-30", "why": "Christmas falls on Saturday, observed Fri Dec 24, skipped" }
+  ]
+}

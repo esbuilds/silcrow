@@ -1,0 +1,110 @@
+{
+  "id": "ky",
+  "name": "Kentucky",
+  "law": "Kentucky Open Records Act, KRS 61.870 to 61.884",
+  "delegate": "ky",
+  "clock": {
+    "count": 5,
+    "unit": "business",
+    "words": "five",
+    "unitWords": "business days",
+    "citation": "KRS 61.880(1)",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": true,
+    "closedDayMovesDayZero": true,
+    "citation": "26-ORD-370",
+    "note": "A request that arrives after business hours, on a weekend or on a holiday is received the next business day, and that day is day zero."
+  },
+  "holidays": {
+    "citation": "KRS 18A.190",
+    "note": "The days state offices close, with the observed shift and the Governor's published extra days (src/clock/ky-holidays.js)."
+  },
+  "extension": {
+    "count": null,
+    "citation": "KRS 61.872(5)",
+    "conditions": "The record is in active use, in storage or not otherwise available.",
+    "notice": "A detailed explanation of the cause for further delay and the place, time, and earliest date on which the record will be available."
+  },
+  "exemptions": "ky",
+  "kentuckyOnly": true,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "KRS 61.880(1)",
+      "quote": "shall determine within five (5) days, excepting Saturdays, Sundays, and legal holidays, after the receipt of any such request whether to comply with the request and shall notify in writing the person making the request, within the five (5) day period, of its decision.",
+      "urls": [
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51394"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T21:55:42.064Z",
+        "results": [
+          {
+            "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51394",
+            "found": true,
+            "sha256": "4bcbcc4758b265d030fdac6d72681e94323b2a39ad34f269a20628517ba58fd2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "receipt",
+      "citation": "26-ORD-370",
+      "quote": "it is deemed to have been received on the next business day",
+      "urls": [
+        "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-370.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T21:55:42.064Z",
+        "results": [
+          {
+            "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-370.pdf",
+            "found": true,
+            "sha256": "3636cc83a21378f181b1833f10804452a0008b5ac2750ff2f94d71aefd8c32b8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "KRS 18A.190(2)",
+      "quote": "When any of the days enumerated in subsection (1) falls on a Saturday, the preceding Friday shall be observed as the holiday, and when any of the days enumerated in subsection (1) falls on a Sunday, the following Monday shall be observed as the holiday.",
+      "urls": [
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=1386"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T21:55:42.064Z",
+        "results": [
+          {
+            "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=1386",
+            "found": true,
+            "sha256": "08980c1e4359b4542f875f9ec301e4e70f615a16479f45e4c7e421bf53d89b7a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "KRS 61.872(5)",
+      "quote": "unless a detailed explanation of the cause is given for further delay and the place, time, and earliest date on which the public record will be available for inspection.",
+      "urls": [
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51391"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T21:55:42.064Z",
+        "results": [
+          {
+            "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51391",
+            "found": true,
+            "sha256": "54106dd495fddd457ef8271987740d9d5b32bec8ab40d99baea9b0a89001de0e"
+          }
+        ]
+      }
+    }
+  ]
+}

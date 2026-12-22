@@ -1,0 +1,77 @@
+{
+  "id": "co",
+  "name": "Colorado",
+  "law": "Colorado Open Records Act, C.R.S. 24-72-201 to 24-72-206",
+  "clock": {
+    "count": 3,
+    "unit": "working",
+    "words": "three",
+    "unitWords": "working days",
+    "citation": "C.R.S. 24-72-203(3)(b)",
+    "requires": "produce",
+    "kind": "presumptive",
+    "condition": "are in active use, in storage, or otherwise not readily available at the time an applicant asks to examine them"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "C.R.S. 24-72-203(3)(b)",
+    "note": "The presumption runs from the request. The statute sets no after-hours or closed-day rule, so the count would start from the date received. The three-day period is a presumption for records not readily available, not a flat deadline, and Silcrow shows no due date for Colorado. For records that are readily available the statute sets no day count."
+  },
+  "holidays": {
+    "citation": "None needed: no counted due date is shown.",
+    "fixed": [],
+    "nth": [],
+    "published": [],
+    "words": "Colorado state holidays",
+    "note": "The presumptive clock shows no date, so no holiday table is used."
+  },
+  "extension": {
+    "count": 7,
+    "unit": "working",
+    "citation": "C.R.S. 24-72-203(3)(b)",
+    "conditions": "Extenuating circumstances, found in writing by the custodian and given to the requester within the three-day period.",
+    "notice": "A written finding that extenuating circumstances exist, given to the requester within the three-day period."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "C.R.S. 24-72-203(3)(b)",
+      "quote": "As used in this subsection (3), a \"reasonable time\" shall be presumed to be three working days or less.",
+      "urls": [
+        "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
+            "found": true,
+            "sha256": "e4d2ee11b9b9092b80b6d04c83247a9806a5e67e737eadf38329dfbd1a86ee10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "C.R.S. 24-72-203(3)(b)",
+      "quote": "However, such period of extension shall not exceed seven working days.",
+      "urls": [
+        "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
+            "found": true,
+            "sha256": "e4d2ee11b9b9092b80b6d04c83247a9806a5e67e737eadf38329dfbd1a86ee10"
+          }
+        ]
+      }
+    }
+  ]
+}

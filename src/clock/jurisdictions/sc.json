@@ -1,0 +1,244 @@
+{
+  "id": "sc",
+  "name": "South Carolina",
+  "law": "Freedom of Information Act, S.C. Code 30-4-10 et seq.",
+  "clock": {
+    "count": 10,
+    "unit": "business",
+    "words": "ten",
+    "unitWords": "days (excepting Saturdays, Sundays, and legal public holidays)",
+    "citation": "S.C. Code 30-4-30(C)",
+    "requires": "decide-and-notify"
+  },
+  "events": [
+    {
+      "kind": "older-record",
+      "words": "twenty days (excepting Saturdays, Sundays, and legal public holidays)",
+      "citation": "S.C. Code 30-4-30(C)",
+      "rule": "clock"
+    }
+  ],
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "S.C. Code 30-4-30(C)",
+    "note": "The statute counts from the receipt of the request and has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. Saturdays, Sundays and legal public holidays are excluded from the count, as the statute says. The ten-day period is for the determination and its reasons; the statute's separate provisions on producing the records after a determination are not counted here."
+  },
+  "holidays": {
+    "citation": "S.C. Code 53-5-10; S.C. State Human Resources, Holiday Schedule (2025 to 2027)",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Confederate Memorial Day",
+        "month": 5,
+        "day": 10
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Christmas Eve",
+        "month": 12,
+        "day": 24
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25,
+        "observed": {
+          "saturday": 0,
+          "sunday": 1
+        }
+      },
+      {
+        "name": "Day after Christmas",
+        "month": 12,
+        "day": 26
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "George Washington's Birthday / President's Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "National Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      },
+      {
+        "name": "Day after Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4,
+        "offset": 1
+      }
+    ],
+    "easter": [],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [
+      "2027-12-27"
+    ],
+    "note": "The statute (53-5-10) lists New Year's Day through Christmas, with Christmas Eve and the days after Thanksgiving and Christmas. The state HR schedule, which governs state offices, also lists Christmas Eve and the day after Christmas and does not list Juneteenth; the table follows the HR schedule. Section 53-5-30 moves a Saturday holiday to the preceding Friday and a Sunday holiday to the following Monday, which the fixed entries apply. HR's schedule also closes state offices on December 28, 2026 and December 28, 2027 for the day after Christmas. The statute doesn't make either date a holiday and a city or county can be open, so both are business days here, which gives the earlier deadline. An office that does close can enter it as a closure. December 27, 2027 is skipped: it's the Monday after Sunday, December 26. The 2024 official schedule was not found, so 2024 is not in the calendar file. Juneteenth is not a South Carolina state holiday in this table; bill H. 3444 (2025-2026) would add it and was not enacted as far as the search showed.",
+    "words": "South Carolina state holidays"
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "S.C. Code 30-4-30(C)",
+    "conditions": "The statute sets no extension of the ten-day period for the determination; a record more than twenty-four months old has twenty days instead.",
+    "notice": ""
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "S.C. Code 30-4-30(C)",
+      "quote": "Each public body, upon written request for records made under this chapter, shall within ten days (excepting Saturdays, Sundays, and legal public holidays) of the receipt of the request, notify the person making the request of its determination and the reasons for it; provided, however, that if the record is more than twenty-four months old at the date the request is made, the public body has twenty days (excepting Saturdays, Sundays, and legal public holidays) of the receipt to make this notification.",
+      "urls": [
+        "https://www.scstatehouse.gov/code/t30c004.php"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.scstatehouse.gov/code/t30c004.php",
+            "found": true,
+            "sha256": "a7f92002cc5011ee9910b45ed69ae47ce2665c5e576270e0c225805280527dbd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "S.C. Code 53-5-10",
+      "quote": "The first day of January—New Year's Day, the third Monday of January—Martin Luther King, Jr. Day, the third Monday in February—George Washington's birthday/President's Day, the tenth day of May—Confederate Memorial Day, the last Monday of May—National Memorial Day, the fourth day of July—Independence Day, the first Monday in September—Labor Day, the eleventh day of November—Veterans Day, National Thanksgiving Day and the day after, and the twenty-fourth, twenty-fifth, and twenty-sixth days of December in each year are legal holidays.",
+      "urls": [
+        "https://www.scstatehouse.gov/code/t53c005.php"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.scstatehouse.gov/code/t53c005.php",
+            "found": true,
+            "sha256": "cb5a68b099b3692e8540b25196ae7e926f8895c0a873928cd5d00f1085ef1013"
+          }
+        ]
+      }
+    },
+    {
+      "id": "observed",
+      "citation": "S.C. Code 53-5-10",
+      "quote": "Whenever any of the legal holidays mentioned in Section 53-5-10 shall fall upon Sunday the Monday next following shall be deemed a public holiday and whenever any of the holidays mentioned in such section shall fall upon Saturday the Friday next preceding shall be deemed a public holiday for all of the purposes aforesaid.",
+      "urls": [
+        "https://www.scstatehouse.gov/code/t53c005.php"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.scstatehouse.gov/code/t53c005.php",
+            "found": true,
+            "sha256": "cb5a68b099b3692e8540b25196ae7e926f8895c0a873928cd5d00f1085ef1013"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "S.C. State Human Resources, 2026 Holiday Schedule",
+      "quote": "2026 Holiday Schedule",
+      "urls": [
+        "https://admin.sc.gov/services/state-human-resources/benefits-and-leave/holiday-leave"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://admin.sc.gov/services/state-human-resources/benefits-and-leave/holiday-leave",
+            "found": true,
+            "sha256": "99035a1c882d9caa13d92da22b192c20f6840c812fdfc9a5964fd65bbf83d2ce"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2027",
+      "citation": "S.C. State Human Resources, 2027 Holiday Schedule",
+      "quote": "2027 Holiday Schedule",
+      "urls": [
+        "https://admin.sc.gov/services/state-human-resources/benefits-and-leave/holiday-leave"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://admin.sc.gov/services/state-human-resources/benefits-and-leave/holiday-leave",
+            "found": true,
+            "sha256": "99035a1c882d9caa13d92da22b192c20f6840c812fdfc9a5964fd65bbf83d2ce"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2025",
+      "citation": "South Carolina Holiday Schedule 2025-2026 (BHDD copy of the state schedule)",
+      "quote": "2025 Holiday Schedule",
+      "urls": [
+        "https://bhdd.sc.gov/news/holiday-schedule-2025-2026"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://bhdd.sc.gov/news/holiday-schedule-2025-2026",
+            "found": true,
+            "sha256": "7c15249007a2c78bc316a3c5cbb6b53280b66ba510dc5dd0bf1155cd2c47e394"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "az",
+  "name": "Arizona",
+  "law": "Arizona Public Records Law, A.R.S. 39-121 to 39-128",
+  "clock": {
+    "count": null,
+    "unit": "none",
+    "words": "promptly",
+    "unitWords": "",
+    "citation": "A.R.S. 39-121.01(D)(1)",
+    "requires": "produce"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "A.R.S. 39-121.01(D)(1)",
+    "note": "The statute says the custodian shall promptly furnish copies. It sets no number of days and no after-hours or closed-day rule, so Silcrow shows no due date for Arizona. A request can still be overdue in practice; the clerk decides what promptly means for the request."
+  },
+  "holidays": {
+    "citation": "None needed: Arizona's clock has no day count.",
+    "fixed": [],
+    "nth": [],
+    "published": [],
+    "words": "Arizona state holidays",
+    "note": "No day count, so no holiday table is used."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "A.R.S. 39-121.01(D)(1)",
+    "conditions": "None stated in the statute.",
+    "notice": "None stated in the statute."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "A.R.S. 39-121.01(D)(1)",
+      "quote": "The custodian of such records shall promptly furnish such copies, printouts or photographs and may charge a fee if the facilities are available, except that public records for purposes listed in section 39-122 or 39-127 shall be furnished without charge.",
+      "urls": [
+        "https://www.azleg.gov/ars/39/00121-01.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.azleg.gov/ars/39/00121-01.htm",
+            "found": true,
+            "sha256": "bbba04d9ee6a468fe0e444b2681ddb3c0b25e4c95c3b81c4f824035221ed0715"
+          }
+        ]
+      }
+    }
+  ]
+}

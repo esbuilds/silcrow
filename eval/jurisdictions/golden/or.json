@@ -1,0 +1,11 @@
+{
+  "id": "or",
+  "rule": "ORS 192.324(2): \"the public body shall within five business days after receiving the request acknowledge receipt of the request or complete the public body's response to the request.\" Counted by hand from the Oregon state holidays (eval/jurisdictions/calendars/or.json), less the days in its openForLocalBodies; day of receipt is day zero.",
+  "cases": [
+    { "received": "2026-11-20", "due": "2026-11-30", "why": "Fri receipt; Thanksgiving (Thu Nov 26) skipped; the Friday after (Nov 27) is a State closure that a local body can work through, so it counts as day four; Mon Nov 30 is day five" },
+    { "received": "2026-06-17", "due": "2026-06-25", "why": "Juneteenth (Fri Jun 19) skipped" },
+    { "received": "2026-03-07", "due": "2026-03-13", "why": "Saturday receipt counts from the date received: Monday March 9 is day one" },
+    { "received": "2027-06-30", "due": "2027-07-08", "why": "Independence Day falls on Sunday July 4, 2027; the observed Monday July 5 is skipped" }
+  ],
+  "extended": []
+}

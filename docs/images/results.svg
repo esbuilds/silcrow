@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">Responsive records found, by search method</title>
+  <desc id="d">Labeled requests: keyword search found 8 of 25 responsive records, the Teamwork Graph found 23 of 25, either search found 25 of 25: 17 only the graph found, 6 both found, 2 only keyword found. Held-out requests: keyword 3 of 7, graph 6 of 7, either search 7 of 7: 4 graph only, 2 both, 1 keyword only. Seeded corpus for a fictional agency.</desc>
+  <rect width="760" height="372" fill="#ffffff"/>
+  <text x="24" y="34" font-size="18" font-weight="600" fill="#172b4d">Responsive records found, by search method</text>
+  <text x="24" y="56" font-size="13" fill="#44546f">Seeded corpus for a fictional agency. We wrote the corpus, the requests and the labels.</text>
+
+  <text x="24" y="92" font-size="13" font-weight="600" fill="#172b4d">Labeled: 6 requests, 25 responsive records</text>
+  <text x="200" y="118" font-size="13" fill="#172b4d" text-anchor="end">Keyword (requester's phrase)</text>
+  <rect x="212" y="104" width="400" height="20" fill="#f1f2f4"/>
+  <rect x="212" y="104" width="128" height="20" fill="#8590a2"/>
+  <text x="624" y="119" font-size="13" fill="#172b4d">8 of 25</text>
+  <text x="200" y="146" font-size="13" fill="#172b4d" text-anchor="end">Teamwork Graph</text>
+  <rect x="212" y="132" width="400" height="20" fill="#f1f2f4"/>
+  <rect x="212" y="132" width="368" height="20" fill="#0c66e4"/>
+  <text x="624" y="147" font-size="13" fill="#172b4d">23 of 25</text>
+  <text x="200" y="174" font-size="13" fill="#172b4d" text-anchor="end">Either search</text>
+  <rect x="212" y="160" width="272" height="20" fill="#0c66e4"/>
+  <rect x="484" y="160" width="96" height="20" fill="#09326c"/>
+  <rect x="580" y="160" width="32" height="20" fill="#8590a2"/>
+  <text x="624" y="175" font-size="13" fill="#172b4d">25 of 25</text>
+  <text x="212" y="198" font-size="12" fill="#44546f">Only the graph 17, both 6, only keyword 2</text>
+
+  <text x="24" y="236" font-size="13" font-weight="600" fill="#172b4d">Held-out: 2 requests, 7 responsive records</text>
+  <text x="200" y="262" font-size="13" fill="#172b4d" text-anchor="end">Keyword (requester's phrase)</text>
+  <rect x="212" y="248" width="400" height="20" fill="#f1f2f4"/>
+  <rect x="212" y="248" width="171" height="20" fill="#8590a2"/>
+  <text x="624" y="263" font-size="13" fill="#172b4d">3 of 7</text>
+  <text x="200" y="290" font-size="13" fill="#172b4d" text-anchor="end">Teamwork Graph</text>
+  <rect x="212" y="276" width="400" height="20" fill="#f1f2f4"/>
+  <rect x="212" y="276" width="343" height="20" fill="#0c66e4"/>
+  <text x="624" y="291" font-size="13" fill="#172b4d">6 of 7</text>
+  <text x="200" y="318" font-size="13" fill="#172b4d" text-anchor="end">Either search</text>
+  <rect x="212" y="304" width="229" height="20" fill="#0c66e4"/>
+  <rect x="441" y="304" width="114" height="20" fill="#09326c"/>
+  <rect x="555" y="304" width="57" height="20" fill="#8590a2"/>
+  <text x="624" y="319" font-size="13" fill="#172b4d">7 of 7</text>
+  <text x="212" y="342" font-size="12" fill="#44546f">Only the graph 4, both 2, only keyword 1</text>
+
+  <text x="24" y="364" font-size="11" fill="#44546f">Source: eval/results/2026-11-14-labels.md and 2026-11-14-heldout.md. The graph returned 151 records to find the 23; the clerk decides each one.</text>
+</svg>

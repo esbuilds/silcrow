@@ -1,0 +1,205 @@
+{
+  "id": "dc",
+  "name": "District of Columbia",
+  "law": "District of Columbia Freedom of Information Act, D.C. Code 2-531 to 2-540",
+  "clock": {
+    "count": 15,
+    "unit": "business",
+    "words": "15",
+    "unitWords": "days (except Saturdays, Sundays, and legal public holidays)",
+    "citation": "D.C. Code 2-532(c)(1)",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "D.C. Code 2-532(c)(1)",
+    "note": "The statute counts from \"the receipt of any such request\" and sets no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. Weekends and legal public holidays are skipped in the count, which the unit already does."
+  },
+  "holidays": {
+    "citation": "D.C. Code 1-612.02(a) and (b)(1); the District Office of Human Resources (DCHR) and E-DPM issuance for each year",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1,
+        "to": 2027
+      },
+      {
+        "name": "D.C. Emancipation Day",
+        "month": 4,
+        "day": 16
+      },
+      {
+        "name": "Juneteenth National Independence Day",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Dr. Martin Luther King, Jr.'s Birthday",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Washington's Birthday",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Indigenous Peoples' Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "District of Columbia legal public holidays",
+    "note": "D.C. Code 1-612.02(a) lists the legal public holidays. (b)(1) moves a holiday that falls on Saturday to the Friday before and one that falls on Sunday to the Monday after, for full-time Monday-through-Friday employees, and the DCHR and E-DPM lists for 2026 and 2027 use that shift. Inauguration Day (1-612.02(c)) is a legal public holiday on January 20 of each fourth year from 1981, which includes 2025; it is not in the 2026 or 2027 tables and is not encoded, because no 2025 official list was checked. The New Year's Day entry stops at 2027 because the 2027 issuance does not list the 2028 observance on December 31, 2027; the clock therefore counts December 31, 2027 as a business day, which gives the earlier deadline. Indigenous Peoples' Day is listed as (a)(7) of 1-612.02 and on the 2026 and 2027 official lists."
+  },
+  "extension": {
+    "count": 10,
+    "unit": "business",
+    "citation": "D.C. Code 2-532(c)(1)",
+    "conditions": "A request for records under subsection (c)(1) that needs more time, with the reasons for the extension given in the notice.",
+    "notice": "Written notice to the requester setting forth the reasons for extension and the expected date for determination."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "D.C. Code 2-532(c)(1)",
+      "quote": "a public body, upon request reasonably describing any public record, shall within 15 days (except Saturdays, Sundays, and legal public holidays) of the receipt of any such request either make the requested public record accessible or notify the person making such request of its determination not to make the requested public record or any part thereof accessible and the reasons therefor.",
+      "urls": [
+        "https://code.dccouncil.gov/us/dc/council/code/sections/2-532"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-532",
+            "found": true,
+            "sha256": "f1cf0ff195e7118c6bd8078d3c49516ce19319c0f38f22e62d6b87b58bee52c5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "D.C. Code 2-532(c)(1)",
+      "quote": "Such extension shall not exceed 10 days (except Saturdays, Sundays, and legal public holidays) for records requested under subsection (c)(1) of this section",
+      "urls": [
+        "https://code.dccouncil.gov/us/dc/council/code/sections/2-532"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://code.dccouncil.gov/us/dc/council/code/sections/2-532",
+            "found": true,
+            "sha256": "f1cf0ff195e7118c6bd8078d3c49516ce19319c0f38f22e62d6b87b58bee52c5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "D.C. Code 1-612.02(a)",
+      "quote": "Legal public holidays are as follows:",
+      "urls": [
+        "https://code.dccouncil.gov/us/dc/council/code/sections/1-612.02"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://code.dccouncil.gov/us/dc/council/code/sections/1-612.02",
+            "found": true,
+            "sha256": "6fb141507433a64f78deb7d253d1c0cb828db6d61a36873362fe6a8a98416385"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "DCHR Holiday Schedules, 2026",
+      "quote": "Christmas Day: Friday, December 25, 2026",
+      "urls": [
+        "https://dchr.dc.gov/page/holiday-schedules"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://dchr.dc.gov/page/holiday-schedules",
+            "found": true,
+            "sha256": "ad0bd171fb244b1aaca579a90e23f2a034e0f16cb2ea289bfce82c7c1bfe0ad7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2027",
+      "citation": "E-DPM Issuance I-2026-17, Legal Public Holidays 2027",
+      "quote": "This issuance provides the list of all legal public holidays for calendar year 2027.",
+      "urls": [
+        "https://edpm.dc.gov/issuances/legal-public-holidays/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://edpm.dc.gov/issuances/legal-public-holidays/",
+            "found": true,
+            "sha256": "726c56c74cd69fd7d4b34ed3dd2d2386b1e487715a6252b541261a5e4cbbe3e4"
+          }
+        ]
+      }
+    }
+  ]
+}

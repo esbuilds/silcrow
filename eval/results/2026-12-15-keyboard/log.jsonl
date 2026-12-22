@@ -1,0 +1,52 @@
+{"t":"2026-12-15T23:04:49.365Z","step":"Silcrow panel button","presses":11,"at":{"frame":"main","id":"","ph":"","inPanel":false,"tag":"button","role":"","name":"Silcrow","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-15T23:05:46.394Z","step":"phrase field","presses":27,"at":{"frame":"main","ring":true,"id":"forge-app-bd696-phrase","ph":"","inPanel":true,"tag":"input","role":"","name":"forge-app-bd696-phrase","disabled":false,"visible":true,"outline":false}}
+{"t":"2026-12-15T23:05:46.453Z","step":"Start search record","presses":1,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Start search record","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-15T23:05:58.464Z","step":"Start search record: focus after the action","at":null,"lost":true}
+{"t":"2026-12-15T23:05:58.552Z","step":"Run keyword search","presses":11,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Run keyword search","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-15T23:06:28.562Z","step":"Run keyword search: focus after the action","at":null,"lost":true}
+{"t":"2026-12-15T23:06:28.688Z","step":"record 1 reason","presses":3,"at":{"frame":"main","ring":true,"id":"","ph":"Reason (required)","inPanel":true,"tag":"input","role":"","name":"Reason (required)","disabled":false,"visible":true,"outline":false}}
+{"t":"2026-12-15T23:06:28.811Z","step":"record 1 Responsive","failed":true}
+{"t":"2026-12-15T23:07:11.995Z","step":"record 1 reason","presses":34,"at":{"frame":"main","ring":true,"id":"","ph":"Reason (required)","inPanel":true,"tag":"input","role":"","name":"Reason (required)","disabled":false,"visible":true,"outline":false}}
+{"t":"2026-12-15T23:07:13.697Z","step":"record 1 Responsive","presses":1,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Responsive","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-15T23:07:22.706Z","step":"record 1 relevance: focus after the action","at":null,"lost":true}
+{"t":"2026-12-15T23:07:22.719Z","step":"record 1 Release","presses":2,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Release","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-15T23:07:31.726Z","step":"record 1 Release: focus after the action","at":null,"lost":true}
+{"t":"2026-12-15T23:07:32.523Z","step":"reason for the rest","presses":123,"at":{"frame":"main","ring":true,"id":"forge-app-c1a27-mark-rest","ph":"","inPanel":true,"tag":"input","role":"","name":"forge-app-c1a27-mark-rest","disabled":false,"visible":true,"outline":false}}
+{"t":"2026-12-15T23:07:34.147Z","step":"Mark the rest (arm)","presses":1,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Mark the 46 undecided not responsive","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-15T23:07:35.658Z","step":"Mark the rest (armed): focus after the action","at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Press again to mark 46 records not responsive","disabled":false,"visible":true,"outline":true},"lost":false}
+{"t":"2026-12-15T23:07:55.665Z","step":"Mark the rest (decided): focus after the action","at":null,"lost":true}
+{"t":"2026-12-15T23:07:57.910Z","step":"Send response and resolve (not pressed)","failed":true}
+{"t":"2026-12-15T23:07:58.136Z","step":"summary","ready":true,"sendReachable":false,"sendEnabled":null}
+{"t":"2026-12-15T23:08:31.330Z","step":"Send response and resolve (not pressed)","failed":true}
+{"t":"2026-12-15T23:09:27.467Z","step":"Your role, for the search declaration","presses":136,"at":{"frame":"main","ring":true,"id":"forge-app-ed424-attest-role","ph":"","inPanel":true,"tag":"input","role":"","name":"Records officer","disabled":false,"visible":true,"outline":false}}
+{"t":"2026-12-15T23:09:29.038Z","step":"declaration checkbox","failed":true}
+{"t":"2026-12-15T23:09:29.041Z","step":"declaration checkbox: focused instead","at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":false,"tag":"button","role":"","name":"Start work","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-15T23:09:57.447Z","step":"role field (E2)","presses":136,"at":{"frame":"main","ring":true,"id":"forge-app-cc846-attest-role","ph":"","inPanel":true,"tag":"input","role":"","name":"Records officer","disabled":false,"visible":true,"outline":false}}
+{"t":"2026-12-15T23:10:22.572Z","step":"Your role, for the search declaration","presses":136,"at":{"frame":"main","ring":true,"id":"forge-app-24588-attest-role","ph":"","inPanel":true,"tag":"input","role":"","name":"Records officer","disabled":false,"visible":true,"outline":false}}
+{"t":"2026-12-15T23:10:24.119Z","step":"declaration checkbox","presses":1,"at":{"frame":"main","ring":false,"id":"","ph":"","inPanel":true,"tag":"input","role":"","name":"","disabled":false,"visible":true,"outline":false}}
+{"t":"2026-12-15T23:10:24.130Z","step":"declaration checkbox checked by Space","checked":false}
+{"t":"2026-12-15T23:10:26.142Z","step":"Send response and resolve, enabled (not pressed)","presses":1,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Send response and resolve","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-15T23:10:26.219Z","step":"summary E","sendReachable":true,"sendEnabled":true,"ring":true}
+{"t":"2026-12-16T02:31:18.037Z","step":"Silcrow panel button","presses":11,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":false,"tag":"button","role":"","name":"Silcrow","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-16T02:31:32.136Z","step":"phrase field","presses":10,"at":{"frame":"main","ring":true,"id":"forge-app-fc365-phrase","ph":"","inPanel":true,"tag":"input","role":"","name":"forge-app-fc365-phrase","disabled":false,"visible":true,"outline":false}}
+{"t":"2026-12-16T02:31:33.681Z","step":"Start search record","presses":1,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Start search record","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-16T02:31:45.687Z","step":"Start search record: focus after the action","at":null,"lost":true}
+{"t":"2026-12-16T02:31:45.789Z","step":"Run keyword search","presses":11,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Run keyword search","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-16T02:32:15.805Z","step":"Run keyword search: focus after the action","at":null,"lost":true}
+{"t":"2026-12-16T02:32:16.369Z","step":"record 1 reason","presses":11,"at":{"frame":"main","ring":true,"id":"","ph":"Reason (required)","inPanel":true,"tag":"input","role":"","name":"Reason (required)","disabled":false,"visible":true,"outline":false}}
+{"t":"2026-12-16T02:32:18.639Z","step":"record 1 Responsive","presses":1,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Responsive","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-16T02:32:27.652Z","step":"record 1 relevance: focus after the action","at":null,"lost":true}
+{"t":"2026-12-16T02:32:27.684Z","step":"record 1 Release","presses":1,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Release","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-16T02:32:36.745Z","step":"record 1 Release: focus after the action","at":null,"lost":true}
+{"t":"2026-12-16T02:32:36.810Z","step":"reason for the rest","presses":9,"at":{"frame":"main","ring":true,"id":"forge-app-fc365-mark-rest","ph":"","inPanel":true,"tag":"input","role":"","name":"forge-app-fc365-mark-rest","disabled":false,"visible":true,"outline":false}}
+{"t":"2026-12-16T02:32:38.404Z","step":"Mark the rest (arm)","presses":1,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Mark the 2 undecided not responsive","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-16T02:32:39.923Z","step":"Mark the rest (armed): focus after the action","at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Press again to mark 2 records not responsive","disabled":false,"visible":true,"outline":true},"lost":false}
+{"t":"2026-12-16T02:32:59.947Z","step":"Mark the rest (decided): focus after the action","at":null,"lost":true}
+{"t":"2026-12-16T02:33:28.872Z","step":"Your role, for the search declaration","failed":true}
+{"t":"2026-12-16T02:33:29.813Z","step":"summary full","key":"REC-51","steps":[],"readyText":"Not ready to respond\n","error":"not reached by keyboard: Your role, for the search declaration"}
+{"t":"2026-12-16T02:36:34.388Z","step":"lead: Searched","presses":34,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Searched","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-16T02:36:44.403Z","step":"lead Searched: focus after the action","at":null,"lost":true}
+{"t":"2026-12-16T02:36:44.967Z","step":"Your role, for the search declaration","presses":18,"at":{"frame":"main","ring":true,"id":"forge-app-0d9aa-attest-role","ph":"","inPanel":true,"tag":"input","role":"","name":"Records officer","disabled":false,"visible":true,"outline":false}}
+{"t":"2026-12-16T02:36:46.699Z","step":"declaration checkbox","presses":1,"at":{"frame":"main","ring":false,"id":"","ph":"","inPanel":true,"tag":"input","role":"","name":"","disabled":false,"visible":true,"outline":false}}
+{"t":"2026-12-16T02:36:48.714Z","step":"Send response and resolve, enabled (not pressed)","presses":1,"at":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Send response and resolve","disabled":false,"visible":true,"outline":true}}
+{"t":"2026-12-16T02:36:49.190Z","step":"summary F","key":"REC-51","readyText":"Ready to respond","send":{"frame":"main","ring":true,"id":"","ph":"","inPanel":true,"tag":"button","role":"","name":"Send response and resolve","disabled":false,"visible":true,"outline":true},"ok":true}

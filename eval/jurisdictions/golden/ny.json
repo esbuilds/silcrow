@@ -1,0 +1,17 @@
+{
+  "id": "ny",
+  "rule": "Public Officers Law 89(3)(a): \"within five business days of the receipt of a written request for a record reasonably described\". Counted by hand before the engine was run. The day of receipt is day one when the request arrives in business hours on an open day; after hours or on a closed day, the next open day is day one (Committee on Open Government, FOIL-AO-17063 and FOIL-AO-19879). Holidays from the Civil Service calendars (eval/jurisdictions/calendars/ny.json), with Martin Luther King, Jr. Day, Lincoln's Birthday and Election Day counted as business days.",
+  "cases": [
+    { "received": "2025-01-17", "due": "2025-01-23", "why": "FOIL-AO-19879's own count: received Fri at 9:01 AM, so Fri Jan 17 is day one; Mon Jan 20 (Martin Luther King, Jr. Day) is day two; Thu Jan 23 is day five" },
+    { "received": "2025-01-17", "afterHours": true, "due": "2025-01-24", "why": "Fri after hours, so Mon Jan 20 is day one and Fri Jan 24 is day five" },
+    { "received": "2025-09-16", "due": "2025-09-22", "why": "Tue receipt is day one; Wed 17, Thu 18, Fri 19, then Mon Sep 22 is day five" },
+    { "received": "2026-12-19", "due": "2026-12-28", "why": "Sat receipt, so Mon Dec 21 is day one; Thu Dec 24 is day four; Christmas (Fri Dec 25) is closed; Mon Dec 28 is day five" },
+    { "received": "2026-11-23", "due": "2026-11-30", "why": "Mon receipt is day one; Wed Nov 25 is day three; Thanksgiving (Thu Nov 26) is closed; Fri Nov 27 is day four, since the calendar doesn't list it; Mon Nov 30 is day five" },
+    { "received": "2026-12-30", "due": "2027-01-06", "why": "Wed receipt is day one; Thu Dec 31 is day two; New Year's Day (Fri Jan 1) is closed; Mon Jan 4, Tue Jan 5, Wed Jan 6 is day five" },
+    { "received": "2027-07-01", "due": "2027-07-08", "why": "Thu receipt is day one; Fri Jul 2 is day two; July 4 is a Sunday, so Mon Jul 5 is closed; Tue, Wed, Thu Jul 8 is day five" },
+    { "received": "2026-07-01", "due": "2026-07-07", "why": "Wed receipt is day one; July 4 is a Saturday with no day off in its place, so Fri Jul 3 is day three; Tue Jul 7 is day five" },
+    { "received": "2026-02-10", "due": "2026-02-17", "why": "Tue receipt is day one; Wed is day two; Lincoln's Birthday (Thu Feb 12) counts, day three; Fri Feb 13 is day four; Washington's Birthday (Mon Feb 16) is closed; Tue Feb 17 is day five" },
+    { "received": "2026-10-30", "due": "2026-11-05", "why": "Fri receipt is day one; Mon Nov 2 is day two; Election Day (Tue Nov 3) counts, day three; Thu Nov 5 is day five" },
+    { "received": "2026-10-30", "afterHours": true, "due": "2026-11-06", "why": "Fri after hours, so Mon Nov 2 is day one; Election Day counts, day two; Fri Nov 6 is day five" }
+  ]
+}

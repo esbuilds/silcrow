@@ -1,0 +1,3241 @@
+{
+ "fetchedAt": "2026-12-15T17:41:42.106Z",
+ "list": "https://www.ag.ky.gov/Resources/orom/Pages/2026-OROM.aspx",
+ "count": 539,
+ "inventory": [
+  {
+   "id": "26-OMD-009",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-009.pdf",
+   "status": 200,
+   "sha256": "7cb87222aea9ff8a053c5cbf9587a9f188f97aba1a59f4e6e93efa876f68e49e"
+  },
+  {
+   "id": "26-OMD-028",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-028.pdf",
+   "status": 200,
+   "sha256": "10f3a8f51dd135449241b2f790611d865e20fba79ba3434f831d4a59489dd91c"
+  },
+  {
+   "id": "26-OMD-029",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-029.pdf",
+   "status": 200,
+   "sha256": "40f9b05c30e8efebe50e05b5bcc2096674066bcfd86577087b1d6db51f66976f"
+  },
+  {
+   "id": "26-OMD-057",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-057.pdf",
+   "status": 200,
+   "sha256": "c46d42e2098c2f32b6817c432f8c132bb9031c5ee84fd175488d2f53a4bee266"
+  },
+  {
+   "id": "26-OMD-106",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-106.pdf",
+   "status": 200,
+   "sha256": "8fbf056a1c3c118bd66a769c67ddcdd16fa225e7ff10c19130126bc7ddcb4b53"
+  },
+  {
+   "id": "26-OMD-169",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-169.pdf",
+   "status": 200,
+   "sha256": "0b3c4d5a4a7784503b5839aa12767ac8d30357956ceb3669f9fad0f54f56154f"
+  },
+  {
+   "id": "26-OMD-187",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-187.pdf",
+   "status": 200,
+   "sha256": "2e8f3af9ecd18e40dd6d67175b345b712c47f3a85430483abf729aede9f5fe16"
+  },
+  {
+   "id": "26-OMD-199",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-199.pdf",
+   "status": 200,
+   "sha256": "38cbaa28ad874cc01b834b7ee25299a473388c8c5e4be8dc160f7e5c3ecb2abc"
+  },
+  {
+   "id": "26-OMD-219",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-219.pdf",
+   "status": 200,
+   "sha256": "b611fc0ab30921b948ed2ec7b139ddd2bbf05b752c8083456440ceec24fed766"
+  },
+  {
+   "id": "26-OMD-264",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-264.pdf",
+   "status": 200,
+   "sha256": "ba74db88abd5b660a8c72b7a1c4c954200841d89d4439f8118720972c0523d13"
+  },
+  {
+   "id": "26-OMD-298",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-298.pdf",
+   "status": 200,
+   "sha256": "be0c3ae8f483ea30009067694f2f60b26026aec76a3f4337802a22606f11fcbc"
+  },
+  {
+   "id": "26-OMD-320",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-320.pdf",
+   "status": 200,
+   "sha256": "ecd4e3a3874f0b3e1dd4689c6835c2c7d29e31b7a7e8f83ebc09fe57d82fde08"
+  },
+  {
+   "id": "26-OMD-334",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-334.pdf",
+   "status": 200,
+   "sha256": "469daffc2fc0e879fa66d2cdb9d1b07ac6e8bdc4d64742e65c21ec02f91c8ed2"
+  },
+  {
+   "id": "26-OMD-369",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-369.pdf",
+   "status": 200,
+   "sha256": "05d3a7921146e03b90cdc1bfd561ff72f27712312955ebf8facac56def228da9"
+  },
+  {
+   "id": "26-OMD-385",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-385.pdf",
+   "status": 200,
+   "sha256": "be2ab6a4b0ee5efa38243854e4f0fed5d82580a2483a404ff8d35fae962ec0d8"
+  },
+  {
+   "id": "26-OMD-420",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-420.pdf",
+   "status": 200,
+   "sha256": "d13668b7ac42d4c0fc2145db9e4447444832bc89b501e8bdeeada67b8bdc5ab4"
+  },
+  {
+   "id": "26-OMD-425",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-425.pdf",
+   "status": 200,
+   "sha256": "078e979cf64597f71849325bfc5c4365331b4d64f7e772f5ec55a8f01a7ed9fd"
+  },
+  {
+   "id": "26-OMD-427",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-427.pdf",
+   "status": 200,
+   "sha256": "9d6fa4dd348f40c9b2bdea74340c117abdf8b2c63a6f290ff7ba389d64c2772b"
+  },
+  {
+   "id": "26-OMD-433",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-433.pdf",
+   "status": 200,
+   "sha256": "5b00bc392fd1ba3809aaf3e90df6fa08d42d6234c8770633b9e67e7e54702698"
+  },
+  {
+   "id": "26-OMD-475",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-475.pdf",
+   "status": 200,
+   "sha256": "77f2ff9736fa185613efd78a877be50439992bd4eee1b4611c477f5807da0fd0"
+  },
+  {
+   "id": "26-OMD-511",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-511.pdf",
+   "status": 200,
+   "sha256": "c5ba4befd3290c84bd6009ce0f0e47b1412f0263b6d3a8e9ec6397c9407b5cb3"
+  },
+  {
+   "id": "26-OMD-513",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-OMD-513.pdf",
+   "status": 200,
+   "sha256": "c78b346e007c2b457092079c69850f4da503563846ac1b9cb751b671c99de210"
+  },
+  {
+   "id": "26-ORD-001",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-001.pdf",
+   "status": 200,
+   "sha256": "32f5875738518e5a53bd90804d6aa17cb933cd1f3c1f5e29fec19070dda41621"
+  },
+  {
+   "id": "26-ORD-002",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-002.pdf",
+   "status": 200,
+   "sha256": "ca36d9edcbf84179d2b9d39266dbdbf4bf1a285954894cdfb9e34c7be56ac155"
+  },
+  {
+   "id": "26-ORD-003",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-003.pdf",
+   "status": 200,
+   "sha256": "d2df5537f82520b1aa762a2a53c92667fea5b329cf6e28ef772631a790eb6024"
+  },
+  {
+   "id": "26-ORD-004",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-004.pdf",
+   "status": 200,
+   "sha256": "9e6772ef57db86ad7bfd4ed181f0ee31762d1c782a06571ca9060f5be134327e"
+  },
+  {
+   "id": "26-ORD-005",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-005.pdf",
+   "status": 200,
+   "sha256": "953d5292d552e2ecdd4793a2b6b8d054841a8351d135d45a30a9dccc57fad567"
+  },
+  {
+   "id": "26-ORD-006",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-006.pdf",
+   "status": 200,
+   "sha256": "1ef00dc79e28f635715b878d34939b42edc7f250ff36462858709dbfd199af66"
+  },
+  {
+   "id": "26-ORD-007",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-007.pdf",
+   "status": 200,
+   "sha256": "9825c8fcd3d93b2922455bda973e3d5b92a24a8e94e0fd9e9e91a5395a675967"
+  },
+  {
+   "id": "26-ORD-008",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-008.pdf",
+   "status": 200,
+   "sha256": "78c50e438f01e7a325ce0ca68ee9423739ef752555e795e3590a8bee65e5e987"
+  },
+  {
+   "id": "26-ORD-010",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-010.pdf",
+   "status": 200,
+   "sha256": "1a9d6574f5702c8b129f7c82721239fc9d29e111444150f29dc953b9cb279777"
+  },
+  {
+   "id": "26-ORD-011",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-011.pdf",
+   "status": 200,
+   "sha256": "fbf8499f4242ae70824a120ee01c516f3edfcadac17531f1d4dd9edfc657591d"
+  },
+  {
+   "id": "26-ORD-012",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-012.pdf",
+   "status": 200,
+   "sha256": "448ef135fbcbea184aed099e09bd732c8949a5a8b787cdce59a5e076e6e56faf"
+  },
+  {
+   "id": "26-ORD-013",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-013.pdf",
+   "status": 200,
+   "sha256": "4803842628eeefe339e2a24795b6f14d327c85313b1d21dc1f4c4e4147e79cda"
+  },
+  {
+   "id": "26-ORD-014",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-014.pdf",
+   "status": 200,
+   "sha256": "9570993e73386e5e96ce960f745cf3b69e677b84d301fff09b6d19cfb8406576"
+  },
+  {
+   "id": "26-ORD-015",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-015.pdf",
+   "status": 200,
+   "sha256": "384c3e2e1aae5b8e07024f5aa9adf3d908b2a540a36b5532f4c32ed58ab82c86"
+  },
+  {
+   "id": "26-ORD-016",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-016.pdf",
+   "status": 200,
+   "sha256": "2a4347045a81f8c90861b8a6d4e2f69a75b7746e477ab8f594d572f394c8eb9a"
+  },
+  {
+   "id": "26-ORD-017",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-017.pdf",
+   "status": 200,
+   "sha256": "712b4e594d46f0f87f4a337b2fd680e65c0b3109ef6e9eb148173d09c1e2fab4"
+  },
+  {
+   "id": "26-ORD-018",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-018.pdf",
+   "status": 200,
+   "sha256": "4f87c9bbb14e64c08135d8725a4d14d06b46937acca38134c234183cdfa8f622"
+  },
+  {
+   "id": "26-ORD-019",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-019.pdf",
+   "status": 200,
+   "sha256": "7248a81646d459820e9060acef5ce4209b8f729651999a9e4ef2e91544042ef2"
+  },
+  {
+   "id": "26-ORD-020",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-020.pdf",
+   "status": 200,
+   "sha256": "16d4b82cbe2274afc4dbc2e649ff8d912f63701acf6244f7a7c4dc58f20ce400"
+  },
+  {
+   "id": "26-ORD-021",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-021.pdf",
+   "status": 200,
+   "sha256": "c5b5b7f43f8f0f88770623703d7f0b9e5b54752abd4f27e9e40766d4d16a4119"
+  },
+  {
+   "id": "26-ORD-022",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-022.pdf",
+   "status": 200,
+   "sha256": "677bc62cf4717e2acc998b629e1942b6d95fd37fbafffef53ddc1dad5d8798c4"
+  },
+  {
+   "id": "26-ORD-023",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-023.pdf",
+   "status": 200,
+   "sha256": "9d2e5b5517498537bcf6a5b9079c44254a3ea7e4ae2a9e4cc6eb4ca21c532934"
+  },
+  {
+   "id": "26-ORD-024",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-024.pdf",
+   "status": 200,
+   "sha256": "bb8902800ccf3c8f2301a81cfccf638732600075fd0ad60ed137f3df03b887c5"
+  },
+  {
+   "id": "26-ORD-025",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-025.pdf",
+   "status": 200,
+   "sha256": "c3fd599ef5bc97d0593ee64c7510efcd00626eb0816a50e64d582def52ec511a"
+  },
+  {
+   "id": "26-ORD-026",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-026.pdf",
+   "status": 200,
+   "sha256": "0252bdbf6f76d34e66932014cf99e1f5186954ad4776ff15390669040d1e679a"
+  },
+  {
+   "id": "26-ORD-027",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-027.pdf",
+   "status": 200,
+   "sha256": "f7e72d6a62099d5d80d72af4dd5426e37963a52b9807b2a7c39171887aa47c3f"
+  },
+  {
+   "id": "26-ORD-030",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-030.pdf",
+   "status": 200,
+   "sha256": "17c05db88512452e1539e458b3f7f4a96b71e4d5a75db092abc04ff017873912"
+  },
+  {
+   "id": "26-ORD-031",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-031.pdf",
+   "status": 200,
+   "sha256": "17f8a2d1c3a7367bf0e03393dbbffe6ae409c3b1b96ebfb766c343e69d925fce"
+  },
+  {
+   "id": "26-ORD-032",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-032.pdf",
+   "status": 200,
+   "sha256": "3fe0fdf492354b70f4411773d44722f15e72e08e174c0f1a99e79d1791727ad1"
+  },
+  {
+   "id": "26-ORD-033",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-033.pdf",
+   "status": 200,
+   "sha256": "8b343afd0883c6942d93d8a022cbc72f2e2ccb4d97c1acc78d0d835c1e035509"
+  },
+  {
+   "id": "26-ORD-034",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-034.pdf",
+   "status": 200,
+   "sha256": "8b127f09bacf56fe3c9bdedf6a11dbe04da254cfed1c3102f5b28ef63d15baaa"
+  },
+  {
+   "id": "26-ORD-035",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-035.pdf",
+   "status": 200,
+   "sha256": "76b6a5dbe9e6bf4387becf66722dddd2da9817e2b8f2846fef365e07759cdc09"
+  },
+  {
+   "id": "26-ORD-036",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-036.pdf",
+   "status": 200,
+   "sha256": "1e8b4a391e599d60c5155d965d3a0849028edc086b01b3f1599f85436984061b"
+  },
+  {
+   "id": "26-ORD-037",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-037.pdf",
+   "status": 200,
+   "sha256": "4ec144c3981139d43351f94231f43d097d8d8bbd01e415c2e9dd5d0f6769c9cf"
+  },
+  {
+   "id": "26-ORD-038",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-038.pdf",
+   "status": 200,
+   "sha256": "6775f1be4e5239d2cc9a6826930aae50075427491cee5699ca1b76dd064c3c5d"
+  },
+  {
+   "id": "26-ORD-039",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-039.pdf",
+   "status": 200,
+   "sha256": "3f9f3506233c222cd4c7e6cc7edc4413de4a75f18415406c3db779fddcf0e0af"
+  },
+  {
+   "id": "26-ORD-040",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-040.pdf",
+   "status": 200,
+   "sha256": "b2f0682ae93171f2735408258e09757f8ad7ff709c5b90f751de44487034fa14"
+  },
+  {
+   "id": "26-ORD-041",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-041.pdf",
+   "status": 200,
+   "sha256": "f258339e9be5d2f4cdbd413b192e794356067d93134c48167a31987998f12b7d"
+  },
+  {
+   "id": "26-ORD-042",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-042.pdf",
+   "status": 200,
+   "sha256": "39ab830945ec42ae49b4af9d41eb150d734c326c48072be9ad6a0f9536f8c003"
+  },
+  {
+   "id": "26-ORD-043",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-043.pdf",
+   "status": 200,
+   "sha256": "2f8dff8f0f35b0830e1b2c29df1e12aae0f49b3ced6b76eb639beefa8f0ec442"
+  },
+  {
+   "id": "26-ORD-044",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-044.pdf",
+   "status": 200,
+   "sha256": "d1ff7808ac150ec903a07fc0efc9d0fae893939509f2b9d6ec0c88aa2364656a"
+  },
+  {
+   "id": "26-ORD-045",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-045.pdf",
+   "status": 200,
+   "sha256": "9bc65649b681b6971d2e5b41501195f3284083ef3ff61a53310d9d8ee9ff2dab"
+  },
+  {
+   "id": "26-ORD-046",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-046.pdf",
+   "status": 200,
+   "sha256": "864f232cb07a694fc48a1f57fb7882f701a2861f43a9940944cdc3946d539a93"
+  },
+  {
+   "id": "26-ORD-047",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-047.pdf",
+   "status": 200,
+   "sha256": "44707d7b589ac1f3e0213a56e5adf50e4c4a66bfd871ff6efad5d7e0f07350da"
+  },
+  {
+   "id": "26-ORD-048",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-048.pdf",
+   "status": 200,
+   "sha256": "0fd890c4e7e595b30ca2c891f3127577065378cc1e96a2964ac5c3f9a817ab49"
+  },
+  {
+   "id": "26-ORD-049",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-049.pdf",
+   "status": 200,
+   "sha256": "c0248f6a8820224d3725501734e09fe70658d4a6b8927b995b130460d8dc9c24"
+  },
+  {
+   "id": "26-ORD-050",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-050.pdf",
+   "status": 200,
+   "sha256": "cde74e30490b0123ff1b38e4fdff6ccdbd1041d986b478071963d08d691f71b3"
+  },
+  {
+   "id": "26-ORD-051",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-051.pdf",
+   "status": 200,
+   "sha256": "f3cf57c45f6ea0637fce02073ed7f072880820d9b76f9316ed83aa41be735f59"
+  },
+  {
+   "id": "26-ORD-052",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-052.pdf",
+   "status": 200,
+   "sha256": "717d2813e57f92b5c228fc3f6376e64cc0aadf0582d2102e235210d1de23965f"
+  },
+  {
+   "id": "26-ORD-053",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-053.pdf",
+   "status": 200,
+   "sha256": "cffde100c9d09b750dd21891a5d5f080dc9931c348f797112cb466dcd3717197"
+  },
+  {
+   "id": "26-ORD-054",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-054.pdf",
+   "status": 200,
+   "sha256": "d6c3b37d8d9b1db406c1cf0a7860e89fc1726becf216421fa81c8c67d0397ca3"
+  },
+  {
+   "id": "26-ORD-055",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-055.pdf",
+   "status": 200,
+   "sha256": "3f2409bc00a8774ba46d01b7d71627f71d9a90547770f086754996b5feeb0e01"
+  },
+  {
+   "id": "26-ORD-056",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-056.pdf",
+   "status": 200,
+   "sha256": "4c1693549c665821a3284b2efc6b217f879a5bdf01a35957028e80e01ca3616c"
+  },
+  {
+   "id": "26-ORD-058",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-058.pdf",
+   "status": 200,
+   "sha256": "1253269fa8c5ba34626c9ec090a5b9f5da48cf9c176256bc0c08505f22fe9795"
+  },
+  {
+   "id": "26-ORD-059",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-059.pdf",
+   "status": 200,
+   "sha256": "1c0b3e107ffa0a8a17b7095caf9f515e267324f15d5505e5c7bbac71d1b6eb2a"
+  },
+  {
+   "id": "26-ORD-060",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-060.pdf",
+   "status": 200,
+   "sha256": "8052e25eff1fa0330164bfe2ded7c8dbc7bd22929eb7891f60b8dddfe0a6a472"
+  },
+  {
+   "id": "26-ORD-061",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-061.pdf",
+   "status": 200,
+   "sha256": "d75400193b3ee2e834927b77ac485ca931497c9e0791fb56e6db27abdbd4f479"
+  },
+  {
+   "id": "26-ORD-062",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-062.pdf",
+   "status": 200,
+   "sha256": "fde9615682f7ae2a1a63a7f0ba7ff1c9e2b836c34a0aad58146e15b03f6ed418"
+  },
+  {
+   "id": "26-ORD-063",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-063.pdf",
+   "status": 200,
+   "sha256": "b9e4972456eba7904a824beabbc6c803a5d9d6fdca2ab86cd27bb6928370b68a"
+  },
+  {
+   "id": "26-ORD-064",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-064.pdf",
+   "status": 200,
+   "sha256": "b78ffff803919a625c94da54b8534f9190a51847e32a8e242be53a6020285d96"
+  },
+  {
+   "id": "26-ORD-065",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-065.pdf",
+   "status": 200,
+   "sha256": "f0793e4d477ef2010be863ef68875233dd7c8b38acee6b7c1c0f2a9bf30388f0"
+  },
+  {
+   "id": "26-ORD-066",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-066.pdf",
+   "status": 200,
+   "sha256": "3b5478debd9a3424758ffa2eb1efc48b3d3ccba17a923b90bcad32570b1d6289"
+  },
+  {
+   "id": "26-ORD-067",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-067.pdf",
+   "status": 200,
+   "sha256": "e63228aa3f0df1e9c15bf884ad86ba747ebd8d477b20cb5c8ab7bddf85db68fc"
+  },
+  {
+   "id": "26-ORD-068",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-068.pdf",
+   "status": 200,
+   "sha256": "bb38d070d2a0ea7b812ea32fc6f23ab6b3228aa1d96f57bf0235afef6935416d"
+  },
+  {
+   "id": "26-ORD-069",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-069.pdf",
+   "status": 200,
+   "sha256": "9894ff1e773edee3be9fc251c10319156e51b8271fe43f7677340d524f744c22"
+  },
+  {
+   "id": "26-ORD-070",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-070.pdf",
+   "status": 200,
+   "sha256": "bca74fc28c6fe3f3314761386c712de768e56bf318ca3ff31cb4517be3402812"
+  },
+  {
+   "id": "26-ORD-071",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-071.pdf",
+   "status": 200,
+   "sha256": "baf340929ebd63f4a0b9c66f4a8501c962cfadbc79c04120e000803a2ad16ba1"
+  },
+  {
+   "id": "26-ORD-072",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-072.pdf",
+   "status": 200,
+   "sha256": "636d38e9be13719de4df9eed6a999e0c170d8384c7a0ed53f589023b37af7756"
+  },
+  {
+   "id": "26-ORD-073",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-073.pdf",
+   "status": 200,
+   "sha256": "ba3ca9a3d1ff91d5365b89b2fcdc2da229556666bbf417a39ffbb2510447a99e"
+  },
+  {
+   "id": "26-ORD-074",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-074.pdf",
+   "status": 200,
+   "sha256": "2ce23214adca46a684921777333e5d27a78690d2687d3e6c5b9263ae9ca1d27f"
+  },
+  {
+   "id": "26-ORD-075",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-075.pdf",
+   "status": 200,
+   "sha256": "03abde15111e0adfa36cf2abf074001ff8117912b4e6f3b0d97a9c8e94886993"
+  },
+  {
+   "id": "26-ORD-076",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-076.pdf",
+   "status": 200,
+   "sha256": "d9aa0b1652c2f05cc210bc86298997d68c40c166630937b18d66606b09702529"
+  },
+  {
+   "id": "26-ORD-077",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-077.pdf",
+   "status": 200,
+   "sha256": "c8de779d900285ba9c091024df75b0aaf2dec08037ca1a12e07615e2ae430a8e"
+  },
+  {
+   "id": "26-ORD-078",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-078.pdf",
+   "status": 200,
+   "sha256": "718778e57ff08360faa6c8501718fbae8d37dac3038bceecca594c6a05a3d6de"
+  },
+  {
+   "id": "26-ORD-079",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-079.pdf",
+   "status": 200,
+   "sha256": "b97a8c2f7ce9fbd4476f9a0e49030ecebdec6dccb1f28da415fd550eda020788"
+  },
+  {
+   "id": "26-ORD-080",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-080.pdf",
+   "status": 200,
+   "sha256": "dd2c19a9c1f269c11d4e6db7426e6b9eda57d8d069299d0766ddad22884bb1bf"
+  },
+  {
+   "id": "26-ORD-081",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-081.pdf",
+   "status": 200,
+   "sha256": "086dbf09ff72e4e7b6a795b027cc5ac5fbacb761f4ab086c6fcb288b8872f46a"
+  },
+  {
+   "id": "26-ORD-082",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-082.pdf",
+   "status": 200,
+   "sha256": "59b9919f80af5fbe92228380f900b6cc6c2f37edf1ae90620e18844df1f9211a"
+  },
+  {
+   "id": "26-ORD-083",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-083.pdf",
+   "status": 200,
+   "sha256": "f013a99264aed5c0c8c4de8f7cfe1f3c4f4cad49959238f1299909a7cfdbd0b3"
+  },
+  {
+   "id": "26-ORD-084",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-084.pdf",
+   "status": 200,
+   "sha256": "0267a1e0510857ca399ffe34281a91705bec6d53ac168ac7e75876961b44e486"
+  },
+  {
+   "id": "26-ORD-085",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-085.pdf",
+   "status": 200,
+   "sha256": "5f14cbd56b60e52091241111fa4d16125b7cbd27b954d1fc835bef9b89091371"
+  },
+  {
+   "id": "26-ORD-086",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-086.pdf",
+   "status": 200,
+   "sha256": "9f7e7c97a36f260c15c2edfbcd2c1c587443b409e84b3fc735b0b28ab3db2f1c"
+  },
+  {
+   "id": "26-ORD-087",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-087.pdf",
+   "status": 200,
+   "sha256": "b5fd8dcdd2dcd5900c4a28197545feccd6b99072bcf7e89f5ef1ec48ea61b426"
+  },
+  {
+   "id": "26-ORD-088",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-088.pdf",
+   "status": 200,
+   "sha256": "879b3d80b19d3ebd81c960c55e9fd361bdecc5ff6496340518036c3992c1a7fe"
+  },
+  {
+   "id": "26-ORD-089",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-089.pdf",
+   "status": 200,
+   "sha256": "dc80da6c8afb3eb7f0e90c20b65efe4d659ae359e295ed1fa8aa698fd5dc53fd"
+  },
+  {
+   "id": "26-ORD-090",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-090.pdf",
+   "status": 200,
+   "sha256": "b4ed683dddc71518b50debeedb1353007e702621d4e4c463c958fe6bb0e49bea"
+  },
+  {
+   "id": "26-ORD-091",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-091.pdf",
+   "status": 200,
+   "sha256": "503237de8f2cd5ee2283e4c1731360c4d3b206106975bef5b407b545afacad99"
+  },
+  {
+   "id": "26-ORD-092",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-092.pdf",
+   "status": 200,
+   "sha256": "c4274549c7c7e54a17f493d12d39d73ed70342963f5169e244dbc01756902099"
+  },
+  {
+   "id": "26-ORD-093",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-093.pdf",
+   "status": 200,
+   "sha256": "a697db9fe77fab2e23ade7a71a8c3f0a6e8941b625b768ebef22be6320f25d90"
+  },
+  {
+   "id": "26-ORD-094",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-094.pdf",
+   "status": 200,
+   "sha256": "ece5847645508f5e96159ee2f4586842692694b101fbf1aadac6f8cf7d65d833"
+  },
+  {
+   "id": "26-ORD-095",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-095.pdf",
+   "status": 200,
+   "sha256": "d6cbb2632897fa542d3c1641b398216e26bac9b18de69e4f7b830f972d99ffd5"
+  },
+  {
+   "id": "26-ORD-096",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-096.pdf",
+   "status": 200,
+   "sha256": "27299e2fed6e0d2e71d704ac91e4e3899071f03f948ad65472db5636f2ab2353"
+  },
+  {
+   "id": "26-ORD-097",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-097.pdf",
+   "status": 200,
+   "sha256": "379a33a008199340bf51e475cd5287a22c2335b17300c291e8e0b09bcf0641e6"
+  },
+  {
+   "id": "26-ORD-098",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-098.pdf",
+   "status": 200,
+   "sha256": "6bed6026fd4378bce1c43a3bf3242da28ddcaa7ef2a407fdade11a8bcae4cf12"
+  },
+  {
+   "id": "26-ORD-099",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-099.pdf",
+   "status": 200,
+   "sha256": "b93d8a0d8fd9ce8a84c3abf74574e555829ac6da25e5fa2a080304765fccead8"
+  },
+  {
+   "id": "26-ORD-100",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-100.pdf",
+   "status": 200,
+   "sha256": "f0e81ecad6e17ee50107b1cfb43d05d3b0b51d7c029ce9f1dad91476965d4e05"
+  },
+  {
+   "id": "26-ORD-101",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-101.pdf",
+   "status": 200,
+   "sha256": "9e7a29395309e78f6c53dfd8dd079f2b4e024eef008df5b4804ebe411fcac67d"
+  },
+  {
+   "id": "26-ORD-102",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-102.pdf",
+   "status": 200,
+   "sha256": "eae7c3cd0f43f10db4e7467d516aade9fdd92202f17dba68b347ce59e1966e6c"
+  },
+  {
+   "id": "26-ORD-103",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-103.pdf",
+   "status": 200,
+   "sha256": "d77f349104558d5d3acd7f26fc54f911d1e50fc429e0da20eeea2ef83b9f5e51"
+  },
+  {
+   "id": "26-ORD-104",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-104.pdf",
+   "status": 200,
+   "sha256": "64dc53e8648ee65ff8ac40d67f5e3f33977f06f6a1a22115187d0b53f90f49d2"
+  },
+  {
+   "id": "26-ORD-105",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-105.pdf",
+   "status": 200,
+   "sha256": "0c0dd3babacda5a437a8068d481d5a83f302060c5326ad854914cc0fa4868a5b"
+  },
+  {
+   "id": "26-ORD-107",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-107.pdf",
+   "status": 200,
+   "sha256": "5b736837ba145aca95dd9454535d7cbe3c6c975a17365be67f68397d9540c6ff"
+  },
+  {
+   "id": "26-ORD-108",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-108.pdf",
+   "status": 200,
+   "sha256": "b7a543d8edf660ea0e44e749d005a65b32f617bbf7d061ca03ad12d7910a5a42"
+  },
+  {
+   "id": "26-ORD-109",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-109.pdf",
+   "status": 200,
+   "sha256": "9d7cbe00d883e9f67964f76fd3f37349399adb4c1a7f97711621b6cc669a9d51"
+  },
+  {
+   "id": "26-ORD-110",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-110.pdf",
+   "status": 200,
+   "sha256": "3e6f9738ec54eb010388c6d131e8fde8cf3e55c93b6ba2b4ef1dc31248cc24ca"
+  },
+  {
+   "id": "26-ORD-111",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-111.pdf",
+   "status": 200,
+   "sha256": "09e7038fc0d3b189f64733d6ffa260214d15c0f9634e052b5f81efb8ffc75535"
+  },
+  {
+   "id": "26-ORD-112",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-112.pdf",
+   "status": 200,
+   "sha256": "51d1088d295e4bbe82ce8bf679ee76d56253f205281b1c371100a8a3b9e2be3b"
+  },
+  {
+   "id": "26-ORD-113",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-113.pdf",
+   "status": 200,
+   "sha256": "05e702bab3401b8357643e4d9749d813338169843a52dbeb8afd08e8fc0eabe1"
+  },
+  {
+   "id": "26-ORD-114",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-114.pdf",
+   "status": 200,
+   "sha256": "eb10a5db0b0fbb4233d07fe13b616a7e39308d15b41936091e485ca19a739218"
+  },
+  {
+   "id": "26-ORD-115",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-115.pdf",
+   "status": 200,
+   "sha256": "ce5976b7a89650cb1b7efc400a15927ba098ae6cfa088e97e42790a03fb4b9ae"
+  },
+  {
+   "id": "26-ORD-116",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-116.pdf",
+   "status": 200,
+   "sha256": "44633cd05985a6ffdfa6eb9bfc5df6204cd4705af390745f3a2f8f90a743b7bc"
+  },
+  {
+   "id": "26-ORD-117",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-117.pdf",
+   "status": 200,
+   "sha256": "222c8c49e85ce1c13fa457409bb8a283c42b706b940eaa01feb15b667a21bcbe"
+  },
+  {
+   "id": "26-ORD-118",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-118.pdf",
+   "status": 200,
+   "sha256": "6e83c4be954f858f9c02e602e7d2ad2ea8490e4117a7d0bcd27af4d59c04a38f"
+  },
+  {
+   "id": "26-ORD-119",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-119.pdf",
+   "status": 200,
+   "sha256": "649b758c01dd1602cbb342456f257766a615fb7abc873d787b31beb8707933f7"
+  },
+  {
+   "id": "26-ORD-120",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-120.pdf",
+   "status": 200,
+   "sha256": "41ee8746d66486fca0b0e3aa8820b97f2f62a38b90fb018eeb83bf61ec39e0fc"
+  },
+  {
+   "id": "26-ORD-121",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-121.pdf",
+   "status": 200,
+   "sha256": "a8f8179ca97626949e3983179ff1e71b67eb5ecf3a10cf12cc04b64f5defe432"
+  },
+  {
+   "id": "26-ORD-122",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-122.pdf",
+   "status": 200,
+   "sha256": "bbb9241412ce93d97d376580d3d36bc14cc16c4dac7f43e20533fdd5aa5d3a5c"
+  },
+  {
+   "id": "26-ORD-123",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-123.pdf",
+   "status": 200,
+   "sha256": "6912b782c65e65723951d833b51c1f32bbc917eb7fde3414be5f82328c203d7e"
+  },
+  {
+   "id": "26-ORD-124",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-124.pdf",
+   "status": 200,
+   "sha256": "70f42ad5966d20427e5c2fcfe709b71af9dab88e709105344f484364f602deae"
+  },
+  {
+   "id": "26-ORD-125",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-125.pdf",
+   "status": 200,
+   "sha256": "90a41bd5e4e90ed3a15d3fce11a7ec13d3a1b6bbfdd4ca06214b2a3301f257e5"
+  },
+  {
+   "id": "26-ORD-126",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-126.pdf",
+   "status": 200,
+   "sha256": "0f0694188a073645410c1a6ad474671336c16075a406b75847498adbf3d430b1"
+  },
+  {
+   "id": "26-ORD-127",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-127.pdf",
+   "status": 200,
+   "sha256": "03dffb833531adc02d65f79507aeffa7ff1e743aa9fed2948b3c77313a014bc3"
+  },
+  {
+   "id": "26-ORD-128",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-128.pdf",
+   "status": 200,
+   "sha256": "86828b7698ac867c61faa48fd95f922695395ff58e3145959b859e2822a2ef1b"
+  },
+  {
+   "id": "26-ORD-129",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-129.pdf",
+   "status": 200,
+   "sha256": "75e80371df7fcbd199a60058429d84216c063c30954ce56cfe70cb74591f40ed"
+  },
+  {
+   "id": "26-ORD-130",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-130.pdf",
+   "status": 200,
+   "sha256": "2e9b6bbc7b4a93be5d2823ba4496007f26ebfb9595a374db8b071a3014beaebb"
+  },
+  {
+   "id": "26-ORD-131",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-131.pdf",
+   "status": 200,
+   "sha256": "296f3fc5a0938ef827cdc06a1b5041bc2eb0e93d800c8b7d8fd8f517e8315a3e"
+  },
+  {
+   "id": "26-ORD-132",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-132.pdf",
+   "status": 200,
+   "sha256": "0138ab3bde603a6acfc5b2da34e7bca227e74dce972d7d686a30bf9a377a0027"
+  },
+  {
+   "id": "26-ORD-133",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-133.pdf",
+   "status": 200,
+   "sha256": "c9d13b2ea069f48b49d305244a3bc4027e5334b1243207dc28a03695c0c04b2e"
+  },
+  {
+   "id": "26-ORD-134",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-134.pdf",
+   "status": 200,
+   "sha256": "0998bd7ade80a031ff48d42369833389db6267828418a2233f8902920299d7eb"
+  },
+  {
+   "id": "26-ORD-135",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-135.pdf",
+   "status": 200,
+   "sha256": "ada08692200afa70c8d7b269e7a79cc8fc33bb37a805fece3a8e9a79d7c5631d"
+  },
+  {
+   "id": "26-ORD-136",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-136.pdf",
+   "status": 200,
+   "sha256": "71187099332aadb52654a4c2a643593725fba182b0371ddd16462cdcdc96ca90"
+  },
+  {
+   "id": "26-ORD-137",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-137.pdf",
+   "status": 200,
+   "sha256": "568f305f4d062dd920c5269403e17f94ff38c60b223bb117c20dac8e88b4d053"
+  },
+  {
+   "id": "26-ORD-138",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-138.pdf",
+   "status": 200,
+   "sha256": "b102b66db7f158208573edf8399757d21b84832e3d392a3e6dd7ab520072fcaf"
+  },
+  {
+   "id": "26-ORD-139",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-139.pdf",
+   "status": 200,
+   "sha256": "3ecae8a39e84657ed399b7c857ca81a5f792ff09778745d10ccbb08591361019"
+  },
+  {
+   "id": "26-ORD-140",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-140.pdf",
+   "status": 200,
+   "sha256": "8ebb396ca4dfb59303c02ff74c5b7b3fa6fbb6ca0567e1be02eca3d15fae875f"
+  },
+  {
+   "id": "26-ORD-141",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-141.pdf",
+   "status": 200,
+   "sha256": "6a5f662ac864559488988d7378c13ef900cd21d185410af3c62f86e8cba1f3c9"
+  },
+  {
+   "id": "26-ORD-142",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-142.pdf",
+   "status": 200,
+   "sha256": "02754d9690e5743438d41d7b11340ac7f2b4d557e870f16c874c0615d017ed4e"
+  },
+  {
+   "id": "26-ORD-143",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-143.pdf",
+   "status": 200,
+   "sha256": "19add4ec014bf7bf0c1c65d13114227edb92f1a9dc613e0c3bf6178fedb0009e"
+  },
+  {
+   "id": "26-ORD-144",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-144.pdf",
+   "status": 200,
+   "sha256": "8c532459493f1ecd96c82fe2e4c9fc1f7608d410fc8548e6e5ca34236ebaf7ec"
+  },
+  {
+   "id": "26-ORD-145",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-145.pdf",
+   "status": 200,
+   "sha256": "a84f3d849709a5b00138d95600c214bea80231e95400246745720b0edb86f34b"
+  },
+  {
+   "id": "26-ORD-146",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-146.pdf",
+   "status": 200,
+   "sha256": "c54707d66478f5ff2cc80630aa059a98d1be1625c98776b9a059e33d18e8d42c"
+  },
+  {
+   "id": "26-ORD-147",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-147.pdf",
+   "status": 200,
+   "sha256": "fe05222ce2173ff2cabd1e195580648f1776520e915a47f5311de1bbe9abd074"
+  },
+  {
+   "id": "26-ORD-148",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-148.pdf",
+   "status": 200,
+   "sha256": "df30886b32a90a8b11837f7cbe20c73bdcf9376ecd4819deafc11395310a74c4"
+  },
+  {
+   "id": "26-ORD-149",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-149.pdf",
+   "status": 200,
+   "sha256": "114f35cd5c7165a48caca3a7a5d9af4c3e59a8c311b77d46d6c579f4da430281"
+  },
+  {
+   "id": "26-ORD-150",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-150.pdf",
+   "status": 200,
+   "sha256": "62980c3e31d60bb7ccbe18f5ef68890f6ad583597fc3a63ada5d785ae65478dc"
+  },
+  {
+   "id": "26-ORD-151",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-151.pdf",
+   "status": 200,
+   "sha256": "3e221b2f3e15043351740354a019eb7bfdcc241d8d7316b78b6fadd5a2154775"
+  },
+  {
+   "id": "26-ORD-152",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-152.pdf",
+   "status": 200,
+   "sha256": "d7451864c339dd2793db9961e6aeb1b2ea7158893072b370cf3af904798a2d30"
+  },
+  {
+   "id": "26-ORD-153",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-153.pdf",
+   "status": 200,
+   "sha256": "a0e8a01febd56260e5ad64952128f7d96c9b5ed07c27af578bb269337fccd79f"
+  },
+  {
+   "id": "26-ORD-154",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-154.pdf",
+   "status": 200,
+   "sha256": "79b16253f4cbce3e630b987e0bd99895746ebe3880ee19c8f397dc867ebae2e1"
+  },
+  {
+   "id": "26-ORD-155",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-155.pdf",
+   "status": 200,
+   "sha256": "1adbf64e1b0dc2ede0a303c31c6126e82d485baa44235cb82e7266e251c3943b"
+  },
+  {
+   "id": "26-ORD-156",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-156.pdf",
+   "status": 200,
+   "sha256": "835ec2f5d6161827e74ddeb3420ba6dd4b8081ead3da23c5bed8f6fe17d4d07a"
+  },
+  {
+   "id": "26-ORD-157",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-157.pdf",
+   "status": 200,
+   "sha256": "5b0c5e169469ab042fd906dedd90ff921583947f8e5ed56c18a5b7fd7b95abd7"
+  },
+  {
+   "id": "26-ORD-158",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-158.pdf",
+   "status": 200,
+   "sha256": "5b636ba2e0dca047932068b92060ccd4b42792a35e273486af5eaf07f578745f"
+  },
+  {
+   "id": "26-ORD-159",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-159.pdf",
+   "status": 200,
+   "sha256": "8fc3f5986f8183b77631cf4095dfcc777b8f268ea6fad327e0d6f0b406c22c81"
+  },
+  {
+   "id": "26-ORD-160",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-160.pdf",
+   "status": 200,
+   "sha256": "ccc21b34d8cac3a626ac45a9f923d38613b85c6e6becae0675f21c4ef647b051"
+  },
+  {
+   "id": "26-ORD-161",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-161.pdf",
+   "status": 200,
+   "sha256": "6a5a449f86a5506e6cea34fa4f14cf223bbac7006a6b11356bdae0460b8aa797"
+  },
+  {
+   "id": "26-ORD-162",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-162.pdf",
+   "status": 200,
+   "sha256": "e6ecb78b2ddf6d3e0090b655b0da3f39acf03a8fa056bcbb74b32b46df1731af"
+  },
+  {
+   "id": "26-ORD-163",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-163.pdf",
+   "status": 200,
+   "sha256": "1e3b84c050c01992b9e09682920238890a7598c8628cf62017faece21b079305"
+  },
+  {
+   "id": "26-ORD-164",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-164.pdf",
+   "status": 200,
+   "sha256": "bcee0d32288a9b14d8f2f99bb5c353aee3934974f0e25f820d800cf7ad6bea29"
+  },
+  {
+   "id": "26-ORD-165",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-165.pdf",
+   "status": 200,
+   "sha256": "7f315c46813516e6ae029a999dfccd9c315be88d8140c772035156c906f5e046"
+  },
+  {
+   "id": "26-ORD-166",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-166.pdf",
+   "status": 200,
+   "sha256": "ec00824f84b2b9f07279e58c0c7490c035506788c193e70e38f9494001b85c62"
+  },
+  {
+   "id": "26-ORD-167",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-167.pdf",
+   "status": 200,
+   "sha256": "e4d5e3be25f20f521144596c091ab90ee104007d42893f0031294e5c680a703b"
+  },
+  {
+   "id": "26-ORD-168",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-168.pdf",
+   "status": 200,
+   "sha256": "f5039e7ee919362a7e87b267fa52d9e007805faffbf021ebb1d86d03e568c0d4"
+  },
+  {
+   "id": "26-ORD-170",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-170.pdf",
+   "status": 200,
+   "sha256": "4a7b5b0ccdf82da0a8788056be40c1cfbf53a8fe47274ee690cbf1885313902c"
+  },
+  {
+   "id": "26-ORD-171",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-171.pdf",
+   "status": 200,
+   "sha256": "b474680755b53be7284932eba0bfd9cb00ad09c0cd351d5039e1ff9c9261870e"
+  },
+  {
+   "id": "26-ORD-172",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-172.pdf",
+   "status": 200,
+   "sha256": "6636a3ba55b52d5d76e8d95af16d303eb52ecccffac6a449794a6ebdf6b5bdb3"
+  },
+  {
+   "id": "26-ORD-173",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-173.pdf",
+   "status": 200,
+   "sha256": "ec6f81264f6f208b0d5903cecc8adbd121d02e0c6c10a9a79c0efeec3b728e14"
+  },
+  {
+   "id": "26-ORD-174",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-174.pdf",
+   "status": 200,
+   "sha256": "9e0604fc964657b91b1d8ceb60f3a845a203652073a6a8bafd452f72aa290ca3"
+  },
+  {
+   "id": "26-ORD-175",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-175.pdf",
+   "status": 200,
+   "sha256": "459ef5f52cd7bef0e059ebde29f1c0f6fee6e843a49621a09e8d31a0a67384d4"
+  },
+  {
+   "id": "26-ORD-176",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-176.pdf",
+   "status": 200,
+   "sha256": "d6583d80c7708ac01368a720284a8bd44bc32ba5ad0055b1652ad55e577e7bd3"
+  },
+  {
+   "id": "26-ORD-177",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-177.pdf",
+   "status": 200,
+   "sha256": "b2d6ca7905387851be9df3a377d7f2f94a6e339e841ee367166ece9d625b4543"
+  },
+  {
+   "id": "26-ORD-178",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-178.pdf",
+   "status": 200,
+   "sha256": "3aed3152e8e1ff28930383835160abd7c16ff9af68ec9ca16ec25c6aacd90b74"
+  },
+  {
+   "id": "26-ORD-179",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-179.pdf",
+   "status": 200,
+   "sha256": "6d49526c371e752372f607cb4e35cbe1c77263d02780f61dea36110ea9d2b3af"
+  },
+  {
+   "id": "26-ORD-180",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-180.pdf",
+   "status": 200,
+   "sha256": "3164764bf66e6d62e6662397458edfe807c1843b4925e1e2409c07b58e1fbde2"
+  },
+  {
+   "id": "26-ORD-181",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-181.pdf",
+   "status": 200,
+   "sha256": "419558f9e12cc2c08a522c4682cc4008315f0768ac0dc65a833bd15093b54774"
+  },
+  {
+   "id": "26-ORD-182",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-182.pdf",
+   "status": 200,
+   "sha256": "942fb80e28c727304ce977a9b0ffb368b1761fb2845722bacfbb2d01f3814065"
+  },
+  {
+   "id": "26-ORD-183",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-183.pdf",
+   "status": 200,
+   "sha256": "2b1cc9d77b00a5fc4cb367e753703ba41bf955045c0e9cd0d13a1a6d8d1b5966"
+  },
+  {
+   "id": "26-ORD-184",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-184.pdf",
+   "status": 200,
+   "sha256": "a47531fb3bfb667dc46e0661f2a84cc821855a44c665d9cc4de1bd389d3ed463"
+  },
+  {
+   "id": "26-ORD-185",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-185.pdf",
+   "status": 200,
+   "sha256": "fd0afdbe04e090c0eeaba5c9731d52c5f1c8b8505160d1cf2c5a39621947677e"
+  },
+  {
+   "id": "26-ORD-186",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-186.pdf",
+   "status": 200,
+   "sha256": "830d00c5e6b40352e7ca3fafe3db7780da84b9486667ce56726ce2ab1cb22423"
+  },
+  {
+   "id": "26-ORD-188",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-188.pdf",
+   "status": 200,
+   "sha256": "2c370b905c0f6edb6764097bfa4f4ce36fc5723406d98174f7189e79f4bc5f81"
+  },
+  {
+   "id": "26-ORD-189",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-189.pdf",
+   "status": 200,
+   "sha256": "fd80991d49d2e667f3e82f8fa915189c2afeeb7139a64fc4a0ebb35a7eebf784"
+  },
+  {
+   "id": "26-ORD-190",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-190.pdf",
+   "status": 200,
+   "sha256": "f5278240e6af2019212c7fc7cd825bc8d6a188264fb48393492b0fd91a88225b"
+  },
+  {
+   "id": "26-ORD-191",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-191.pdf",
+   "status": 200,
+   "sha256": "236160bdc2a30b874c8dedb0038b306e05ed6e2fa8a9ba13d040728a0543cb57"
+  },
+  {
+   "id": "26-ORD-192",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-192.pdf",
+   "status": 200,
+   "sha256": "0635f7d2e88bcf92bad35e27a4c8670722f19831a0530f3a25205c8667405171"
+  },
+  {
+   "id": "26-ORD-193",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-193.pdf",
+   "status": 200,
+   "sha256": "adf1cc10326e7d57366619b7c4e7651b27dd5d4a0b8e10b61b0140b787f655d8"
+  },
+  {
+   "id": "26-ORD-194",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-194.pdf",
+   "status": 200,
+   "sha256": "8b1c9cf683bab898b01f6b7a5854aee2c90afadafb59feeff01327e85de2d924"
+  },
+  {
+   "id": "26-ORD-195",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-195.pdf",
+   "status": 200,
+   "sha256": "0ed484fd1bc9400bb64fb561eb5448a618859f96adbe2f421205a62aab2c0de6"
+  },
+  {
+   "id": "26-ORD-196",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-196.pdf",
+   "status": 200,
+   "sha256": "aac516c38f196a068790258830c2d6bc5384774d440422a664faebf5248fc576"
+  },
+  {
+   "id": "26-ORD-197",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-197.pdf",
+   "status": 200,
+   "sha256": "208b9988c86225e69c327934f15e0bcafb219d68960c46d48f047764684cbdb3"
+  },
+  {
+   "id": "26-ORD-198",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-198.pdf",
+   "status": 200,
+   "sha256": "f7ab65cfdd305f17ab0c03a50f607dcbf64685b24d89c657eb2ce98ae36334ba"
+  },
+  {
+   "id": "26-ORD-200",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-200.pdf",
+   "status": 200,
+   "sha256": "630cf03d127069ec59f07d07762b42d7f137ab2c7245aa583a06655145b93263"
+  },
+  {
+   "id": "26-ORD-201",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-201.pdf",
+   "status": 200,
+   "sha256": "a86d151b28e85dec92df55838a4f9bceb050d83fc8f24eed079ff6d039555e2f"
+  },
+  {
+   "id": "26-ORD-202",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-202.pdf",
+   "status": 200,
+   "sha256": "747d3ec45c641d9be05990cd2929f898bf41da66a7dc1a6e0e5b0afb59cd7f8b"
+  },
+  {
+   "id": "26-ORD-203",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-203.pdf",
+   "status": 200,
+   "sha256": "f798a4cedd7b7d1c8a352ad1f46a1f7d849dcc6ad716e7870040086928649255"
+  },
+  {
+   "id": "26-ORD-204",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-204.pdf",
+   "status": 200,
+   "sha256": "a0e7b6bc39c4b4dd315f98232d3683ea204216d074e8a4f98fef31714c3cb85d"
+  },
+  {
+   "id": "26-ORD-205",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-205.pdf",
+   "status": 200,
+   "sha256": "9e7e408cba40392b83ba8916b64a8006a08521eb23327ab394f3fd7a0562a18a"
+  },
+  {
+   "id": "26-ORD-206",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-206.pdf",
+   "status": 200,
+   "sha256": "02633a0ecf99dac777e0168ff872e02d80f056aec564bc58f4ef2502671002ea"
+  },
+  {
+   "id": "26-ORD-207",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-207.pdf",
+   "status": 200,
+   "sha256": "ec2f9a047996f9718fb789e65acd451803cbec116183ac3e0a1713ec752891c4"
+  },
+  {
+   "id": "26-ORD-208",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-208.pdf",
+   "status": 200,
+   "sha256": "e6aa5d665e0de7b1b696a522162bd8d6011108320fd853076705b636aaa66ea5"
+  },
+  {
+   "id": "26-ORD-209",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-209.pdf",
+   "status": 200,
+   "sha256": "008c0fdf3c92e34bfdbbbf2ee0fdd8d613d54630148bedf6e40ddb25adcf3b7f"
+  },
+  {
+   "id": "26-ORD-210",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-210.pdf",
+   "status": 200,
+   "sha256": "ac784c6f47cf5f4647ad246a6e6e27fde9740fc980e10303dea7855386058018"
+  },
+  {
+   "id": "26-ORD-211",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-211.pdf",
+   "status": 200,
+   "sha256": "c80b6719e8994ea5cc644c9daa4b93ea034b0c88d0fd96c0b17b9ab0a8469a6c"
+  },
+  {
+   "id": "26-ORD-212",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-212.pdf",
+   "status": 200,
+   "sha256": "11d37159cae37287fff835fa4ad6ef06512b50afe8a121aa7403df422995ff8c"
+  },
+  {
+   "id": "26-ORD-213",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-213.pdf",
+   "status": 200,
+   "sha256": "c33527dbe9e2f280674ba24cf2be4e7a561c699bf8c49a7f8b54b190e55acaf6"
+  },
+  {
+   "id": "26-ORD-214",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-214.pdf",
+   "status": 200,
+   "sha256": "0c100875bba57b6ac2a17cdb59812acc3e9fbcab21962dff745b65f38c376f81"
+  },
+  {
+   "id": "26-ORD-215",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-215.pdf",
+   "status": 200,
+   "sha256": "604b3302911939194113571c8a27173c526f03f27aeeb2e0a7d586e560155757"
+  },
+  {
+   "id": "26-ORD-216",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-216.pdf",
+   "status": 200,
+   "sha256": "b0dbd5d0d9252622f34e62dfce196e277232a2836b4e8eda12af54b821e691dd"
+  },
+  {
+   "id": "26-ORD-217",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-217.pdf",
+   "status": 200,
+   "sha256": "b1b55ef9c3d0ddea2b325e21dc98585f1e67d4815a120f920ab7f8f695ad25bc"
+  },
+  {
+   "id": "26-ORD-220",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-220.pdf",
+   "status": 200,
+   "sha256": "d907f31143f446ca3e09bba9d400d41241d134c4f5338c78ae118f5c15a0b66e"
+  },
+  {
+   "id": "26-ORD-221",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-221.pdf",
+   "status": 200,
+   "sha256": "f69c69ffc90f54e7ba03f4a35fcc42b5ef84d6ebb231856101f9b13c518971d2"
+  },
+  {
+   "id": "26-ORD-222",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-222.pdf",
+   "status": 200,
+   "sha256": "9d978e48c244c3d8d2aee4bf02efd545c722a4a6025f3fca59b3a6d58dbc943d"
+  },
+  {
+   "id": "26-ORD-223",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-223.pdf",
+   "status": 200,
+   "sha256": "7d1c706b6ff3f14a799def5a577c4aeeb9347f206f23db8e47e328e448746119"
+  },
+  {
+   "id": "26-ORD-224",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-224.pdf",
+   "status": 200,
+   "sha256": "1d83c21e1246db1d11f30cd2c0bc2aec8ad4f2d15fe247c5750f0494fb3d3410"
+  },
+  {
+   "id": "26-ORD-225",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-225.pdf",
+   "status": 200,
+   "sha256": "1096336c557bebdb50a63567f7d8c1ca6a3c530c53d8bc7b3e3971a2a11488f8"
+  },
+  {
+   "id": "26-ORD-226",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-226.pdf",
+   "status": 200,
+   "sha256": "9afa325966861e0c1b131d8c3bfe31cb615691d4390c3193b532b0adb1d93c35"
+  },
+  {
+   "id": "26-ORD-227",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-227.pdf",
+   "status": 200,
+   "sha256": "15dde1af01d3ef21150e29e39d67aae28157d3275a076b3cbfc1891271641130"
+  },
+  {
+   "id": "26-ORD-228",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-228.pdf",
+   "status": 200,
+   "sha256": "c28c2ac3b1534c9567fa89ece97793f3ee909a6030871b8724c1674af1a32068"
+  },
+  {
+   "id": "26-ORD-229",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-229.pdf",
+   "status": 200,
+   "sha256": "95d6a40ec72629a35313eec8e83fcb78bc396f139264f7cb366014ee3e2f6328"
+  },
+  {
+   "id": "26-ORD-231",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-231.pdf",
+   "status": 200,
+   "sha256": "99798287e094586158fafad182ea0499c8a26fe03ba0d431284165736f765501"
+  },
+  {
+   "id": "26-ORD-232",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-232.pdf",
+   "status": 200,
+   "sha256": "0c797ccf929f52e20263cf40a6cf1392413b50745c1f466211c38f7aa7251f01"
+  },
+  {
+   "id": "26-ORD-233",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-233.pdf",
+   "status": 200,
+   "sha256": "f381d592e788c8c5227ef40c8bd5937b6310d413b1f85366571515404b973f86"
+  },
+  {
+   "id": "26-ORD-234",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-234.pdf",
+   "status": 200,
+   "sha256": "af88402b6f2ef9c7b408c25832a0e10bf0e1217842fe1a9f39c667b14d26dd4f"
+  },
+  {
+   "id": "26-ORD-235",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-235.pdf",
+   "status": 200,
+   "sha256": "8fbacb666209db292454d1bf48c30accd92380564ea59988e00609e72570cc29"
+  },
+  {
+   "id": "26-ORD-236",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-236.pdf",
+   "status": 200,
+   "sha256": "a1779e982342345e8f062149975e6d279420f6327f55b5022552cd1ecdc2f4e0"
+  },
+  {
+   "id": "26-ORD-237",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-237.pdf",
+   "status": 200,
+   "sha256": "5d8adc4c199493f08b15f36dba7c0ee639320da9357d0ce1569f0b08acdf433c"
+  },
+  {
+   "id": "26-ORD-238",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-238.pdf",
+   "status": 200,
+   "sha256": "475aa2c32cb567e95aca399d498afc6512bfac9439b69125916fb9ce63ef9716"
+  },
+  {
+   "id": "26-ORD-239",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-239.pdf",
+   "status": 200,
+   "sha256": "a03aa2ae260de78131027144e8ee2d5b9adbfc516f915d038aca7d7321da54d9"
+  },
+  {
+   "id": "26-ORD-240",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-240.pdf",
+   "status": 200,
+   "sha256": "5b28c80647f06c5f1e2e55c58034b563993c6d4058ab5bc2e9d3e0b0a95fa477"
+  },
+  {
+   "id": "26-ORD-241",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-241.pdf",
+   "status": 200,
+   "sha256": "8408c0479a25c63ab5a7371bc0b9c3a4d9525f8d7163bef8247170474cb2a88c"
+  },
+  {
+   "id": "26-ORD-242",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-242.pdf",
+   "status": 200,
+   "sha256": "c4583a0303f109dfe6e4505091dbe364313e497d3f592aa645dfcbe793522749"
+  },
+  {
+   "id": "26-ORD-243",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-243.pdf",
+   "status": 200,
+   "sha256": "38fc86931cd7209b1c7e80fdca5a6061a26b912ce3ebc6e391391fe0c692a5eb"
+  },
+  {
+   "id": "26-ORD-244",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-244.pdf",
+   "status": 200,
+   "sha256": "32131307abca7a6e0730c7029bc220d8723b1d36d990dffdecf3d204fa4204bb"
+  },
+  {
+   "id": "26-ORD-245",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-245.pdf",
+   "status": 200,
+   "sha256": "7ef376a6ba43d888975b73991a148377d143fe6798b9c95c1b35192477dfd78a"
+  },
+  {
+   "id": "26-ORD-246",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-246.pdf",
+   "status": 200,
+   "sha256": "897b299834a9cf9f05ad72ef63cf2a687ced96521655012f5c4c37f2063843db"
+  },
+  {
+   "id": "26-ORD-247",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-247.pdf",
+   "status": 200,
+   "sha256": "186d2bded4fdbd29fca2e12f34b893d01c25bb7215afd4c92736a6f2b00a2f6d"
+  },
+  {
+   "id": "26-ORD-248",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-248.pdf",
+   "status": 200,
+   "sha256": "f1f0a339cedf0d05eff5fc95aac7cd2d34d618edf0a76fa1033bbe11ce163424"
+  },
+  {
+   "id": "26-ORD-249",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-249.pdf",
+   "status": 200,
+   "sha256": "bd5c99bd61d5b33aff0566d1cc1c48fa481258dfa1a36b290b0f39c58592611c"
+  },
+  {
+   "id": "26-ORD-250",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-250.pdf",
+   "status": 200,
+   "sha256": "5cab8172a6365cf83fc30f16f56c165b6db6e6431264d03f5c3f28def29ca17a"
+  },
+  {
+   "id": "26-ORD-251",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-251.pdf",
+   "status": 200,
+   "sha256": "6e5da20aaa010ee10cdc23432338b3ed97330ba371541be86f50e1d6bf206721"
+  },
+  {
+   "id": "26-ORD-252",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-252.pdf",
+   "status": 200,
+   "sha256": "d752f64b3f05a644b7ee310a9159bd433e3bf59872c39417d06b48cfbdee80b2"
+  },
+  {
+   "id": "26-ORD-253",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-253.pdf",
+   "status": 200,
+   "sha256": "9506518ff5c2d16425112108d4ea96576d1ced27cec63a4aa69a896516d5553b"
+  },
+  {
+   "id": "26-ORD-254",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-254.pdf",
+   "status": 200,
+   "sha256": "db929aec4a3e0726b91aa994bda5c36b8cebd31454200d860640ed12d56c8c5f"
+  },
+  {
+   "id": "26-ORD-255",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-255.pdf",
+   "status": 200,
+   "sha256": "d8bf354ab5a0d0781efb33fcb90cfd9ac4e4e2729e04ff8617f76b4a1dbec281"
+  },
+  {
+   "id": "26-ORD-256",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-256.pdf",
+   "status": 200,
+   "sha256": "51ccbd793cc6e970624adf837240f3278dd4254d0f60d300730b69fd24a45a9b"
+  },
+  {
+   "id": "26-ORD-257",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-257.pdf",
+   "status": 200,
+   "sha256": "8a96dc654bc9724a7a65b5be8650a7a6e551972c0d42c2ca0705be5c05d0dcd4"
+  },
+  {
+   "id": "26-ORD-258",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-258.pdf",
+   "status": 200,
+   "sha256": "685e144da07f05fe8fae344a24dbc7e69e7cdc8f5da2e1184284d2ce3b171765"
+  },
+  {
+   "id": "26-ORD-259",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-259.pdf",
+   "status": 200,
+   "sha256": "bcc4a94c48b3e8da87b4472e3ee705da7050a0d36e0ffa5943ddf2b112191fc8"
+  },
+  {
+   "id": "26-ORD-260",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-260.pdf",
+   "status": 200,
+   "sha256": "93618cb0a601cf042fd49345f86032ac18ff5dc0ecaa45ee74a800f8ebf08cb7"
+  },
+  {
+   "id": "26-ORD-261",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-261.pdf",
+   "status": 200,
+   "sha256": "cf0ff4cce8ea0efc830b0ebfa5321b0d1b4f227a2b7e453be0c3889257c24e7d"
+  },
+  {
+   "id": "26-ORD-262",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-262.pdf",
+   "status": 200,
+   "sha256": "80804b6c4628578581352af50d23c49a5cd86a573e3df006c34ddf8ea866e04c"
+  },
+  {
+   "id": "26-ORD-263",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-263.pdf",
+   "status": 200,
+   "sha256": "e4b24f720c2c44ba92ef559a0443e51c8563d54e602eca92a5fb12717bc65406"
+  },
+  {
+   "id": "26-ORD-265",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-265.pdf",
+   "status": 200,
+   "sha256": "cac3c10978cc03f7c9220a5e0d6ab258b7b8ba18f3a6ac070a1b87012da841e4"
+  },
+  {
+   "id": "26-ORD-266",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-266.pdf",
+   "status": 200,
+   "sha256": "203e99803c92677942508b126d8c40e2dd2e6e41c3d42a80e0ca48932bbe55ba"
+  },
+  {
+   "id": "26-ORD-267",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-267.pdf",
+   "status": 200,
+   "sha256": "2f28d3848fe45c856b76ee31a7edc75224eec8229823cca881b28383b6ae1a28"
+  },
+  {
+   "id": "26-ORD-268",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-268.pdf",
+   "status": 200,
+   "sha256": "7dcc261290fc92666ab5970d3cade9d4f8eb1d61bd76c1447852e8f88b86c619"
+  },
+  {
+   "id": "26-ORD-269",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-269.pdf",
+   "status": 200,
+   "sha256": "74e919256d2f734723a8566af47b4e27569e22a13aa8e7543d3d7788a8b3c78c"
+  },
+  {
+   "id": "26-ORD-270",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-270.pdf",
+   "status": 200,
+   "sha256": "6cb01c51e41423de222139baf04805d9ade135bcabd9b5dcc09d264ab9ad74b7"
+  },
+  {
+   "id": "26-ORD-271",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-271.pdf",
+   "status": 200,
+   "sha256": "a82902a6c078862eed2c1c23d7c3f4609f12ea52060944ebcf45b1d7184e811d"
+  },
+  {
+   "id": "26-ORD-272",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-272.pdf",
+   "status": 200,
+   "sha256": "2176c34d668599e99770362a1806109d99c37a4f712972e01e7d9aaf4b4ce132"
+  },
+  {
+   "id": "26-ORD-273",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-273.pdf",
+   "status": 200,
+   "sha256": "f3dd8590fca961acfaa8ab7d8a72a8b1b30db7ee8ef58b5debcfb62fcc6a5009"
+  },
+  {
+   "id": "26-ORD-274",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-274.pdf",
+   "status": 200,
+   "sha256": "b9f906d466b8cecd4648c9fce1f81a5fc19ed8b8d764b2229c50832d31d3aa80"
+  },
+  {
+   "id": "26-ORD-275",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-275.pdf",
+   "status": 200,
+   "sha256": "97bd79982e8c564d3536cab30700c9326dcf8f6d786f16ce145e6bdec46b071f"
+  },
+  {
+   "id": "26-ORD-276",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-276.pdf",
+   "status": 200,
+   "sha256": "c918da8af2c878d324ff78cec13a3a3ae3af4507c759fbc630249f6dce2c4c81"
+  },
+  {
+   "id": "26-ORD-277",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-277.pdf",
+   "status": 200,
+   "sha256": "5c3fedd530609c650dee30b975b7c48f13fc201c9ce3324a8e056493cfa3786d"
+  },
+  {
+   "id": "26-ORD-278",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-278.pdf",
+   "status": 200,
+   "sha256": "b12076047b2d50ea8ee87b2a0b6d1fc0d6183d0dfc6eb3afb630b6c9dfbd51c7"
+  },
+  {
+   "id": "26-ORD-279",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-279.pdf",
+   "status": 200,
+   "sha256": "b5a2bdb93069a6a6b9ddf414889db37368f72200934a5fd6509b929fca30b672"
+  },
+  {
+   "id": "26-ORD-280",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-280.pdf",
+   "status": 200,
+   "sha256": "6d06db4b627bc5034081cf1b6632d77ce477fa35e70ee34c090ec5bd6926e228"
+  },
+  {
+   "id": "26-ORD-281",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-281.pdf",
+   "status": 200,
+   "sha256": "339f98613faa5fc56780f1763e248c098a2e206f636d2b445a43d3598c7485a8"
+  },
+  {
+   "id": "26-ORD-282",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-282.pdf",
+   "status": 200,
+   "sha256": "ec0350196939be01cede068c70217f6ec654beae5477425c9dca597a9a5d7d4b"
+  },
+  {
+   "id": "26-ORD-283",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-283.pdf",
+   "status": 200,
+   "sha256": "16216bca5fd98ee4700c7d148c2499e787e27fbb3938d480dd5f8e9949f47940"
+  },
+  {
+   "id": "26-ORD-284",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-284.pdf",
+   "status": 200,
+   "sha256": "11d360311d830dd536d8bc409a32c842247e29e9ea2446258f5af4027d9cb0da"
+  },
+  {
+   "id": "26-ORD-285",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-285.pdf",
+   "status": 200,
+   "sha256": "0eb94a2b6906a4fd1538f33ce9fe996e36081ce8ffa3c3f7223ea7f15f917947"
+  },
+  {
+   "id": "26-ORD-286",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-286.pdf",
+   "status": 200,
+   "sha256": "42e8847fc7a4e7eb74985bfabebb162d7b81675a811e357c8fbb6394f0c693a7"
+  },
+  {
+   "id": "26-ORD-287",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-287.pdf",
+   "status": 200,
+   "sha256": "00fabee9c4192d8672fcb58741c49fd861fe96194536f04c17f88c2ecb4684ba"
+  },
+  {
+   "id": "26-ORD-288",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-288.pdf",
+   "status": 200,
+   "sha256": "126a404d8699b606ad1c4120ce5a6e81fc857821a6226155f14dde85aab41927"
+  },
+  {
+   "id": "26-ORD-289",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-289.pdf",
+   "status": 200,
+   "sha256": "edc04f5d84d0a37e21690fa7b7f6ab670651e58c630e148d132030539d881c41"
+  },
+  {
+   "id": "26-ORD-290",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-290.pdf",
+   "status": 200,
+   "sha256": "2bf856d549b1ce78f06a93bab6c9642073d7c20332d6d177da9595c1a15f8620"
+  },
+  {
+   "id": "26-ORD-291",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-291.pdf",
+   "status": 200,
+   "sha256": "69d1e0c315eef0b87683c3cf46f34fd6342f3818994ccd3333b1391004ca97de"
+  },
+  {
+   "id": "26-ORD-292",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-292.pdf",
+   "status": 200,
+   "sha256": "115c495d3b799f129b7d94c0c1e3bf9251e487f37832342dc916c1eb5c02cec1"
+  },
+  {
+   "id": "26-ORD-293",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-293.pdf",
+   "status": 200,
+   "sha256": "45db9de893fb3b3968f26f1ece95ab48298956f0b8888d95ad97ab4317896bcb"
+  },
+  {
+   "id": "26-ORD-294",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-294.pdf",
+   "status": 200,
+   "sha256": "f570dd0d6d0077fe0648d3d52b9b42e5ffe53d39836100aff2d324104c551918"
+  },
+  {
+   "id": "26-ORD-295",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-295.pdf",
+   "status": 200,
+   "sha256": "e31b537d358c30e8810cf1d90126d46386c8ac0260bf19667ce19fa65aaa3f3e"
+  },
+  {
+   "id": "26-ORD-296",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-296.pdf",
+   "status": 200,
+   "sha256": "f7a90c4029c3665e6176fd49777f5d5a87d4191f65eb0df919b0fa34717eacff"
+  },
+  {
+   "id": "26-ORD-297",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-297.pdf",
+   "status": 200,
+   "sha256": "990f7e928cc94f908ca771ee3a8228a0528a590f7ae32e678417883159b12022"
+  },
+  {
+   "id": "26-ORD-299",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-299.pdf",
+   "status": 200,
+   "sha256": "34c10161e0f1ebd0355ca278dca7b6562e463083f7c01a7fb7dfceae9c600756"
+  },
+  {
+   "id": "26-ORD-300",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-300.pdf",
+   "status": 200,
+   "sha256": "69be1443e523546f018a5bbac497fabbf117b9dec3ba120d388ad869edd524ba"
+  },
+  {
+   "id": "26-ORD-301",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-301.pdf",
+   "status": 200,
+   "sha256": "36ccc7fb82feb60957e9902c974ec5bb7d116ed42162fdbcfde266552039601e"
+  },
+  {
+   "id": "26-ORD-302",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-302.pdf",
+   "status": 200,
+   "sha256": "3e84c91e6cdbf0a60e41e07a450b615536d5783fae4e2b8a8b59c1e316092c63"
+  },
+  {
+   "id": "26-ORD-303",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-303.pdf",
+   "status": 200,
+   "sha256": "82a09fd3e413a75bd27bf6fe0f06d5afe2b16bb786407dc24b00fe8dc5a9d9a5"
+  },
+  {
+   "id": "26-ORD-304",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-304.pdf",
+   "status": 200,
+   "sha256": "610cd255314cd38d7bd599e6eaf0f97d8b1e09d196576ca59a18f50ba8c1abbf"
+  },
+  {
+   "id": "26-ORD-305",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-305.pdf",
+   "status": 200,
+   "sha256": "a4f7a823b3684279097bb092cd8a72a112c881aabc23222735aa4ea92b9a73bb"
+  },
+  {
+   "id": "26-ORD-306",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-306.pdf",
+   "status": 200,
+   "sha256": "86dbc20d4a3390d73015b5c6ecd0894e07b90d5592aec9fcfbe1965a949eb819"
+  },
+  {
+   "id": "26-ORD-307",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-307.pdf",
+   "status": 200,
+   "sha256": "a5d9ce10bbd4653d78341324936eec5ad1a14fa62d53d8523dd537994beada73"
+  },
+  {
+   "id": "26-ORD-308",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-308.pdf",
+   "status": 200,
+   "sha256": "e23989a6035c60e49e55548a187d77782f2c33535f69b3b5075d284e95ea375f"
+  },
+  {
+   "id": "26-ORD-309",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-309.pdf",
+   "status": 200,
+   "sha256": "df5e2987756f320fcd12a9cab26ca7d1a610a314340f12a3ec1a613408dc3e65"
+  },
+  {
+   "id": "26-ORD-310",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-310.pdf",
+   "status": 200,
+   "sha256": "75b6436d5d1e98f482a5507cc16ac9c51c8e254049eed2dd33a546232f068cfd"
+  },
+  {
+   "id": "26-ORD-311",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-311.pdf",
+   "status": 200,
+   "sha256": "1b64e02f84d6f4de2fbaa6c15f69b732847feda30f30d95b73b3a0117ebe6185"
+  },
+  {
+   "id": "26-ORD-312",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-312.pdf",
+   "status": 200,
+   "sha256": "78c30a949ce67de66a427c216b5f2728654b0b1ed76a235680fc923b8a47073b"
+  },
+  {
+   "id": "26-ORD-313",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-313.pdf",
+   "status": 200,
+   "sha256": "2f34620a4965f6302ae1499496339f39a66f1b4dffe3fec3e23f945e3c8c7cd0"
+  },
+  {
+   "id": "26-ORD-314",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-314.pdf",
+   "status": 200,
+   "sha256": "f4454d497cfb3282e56ce7a7c4dcb150dd25f15165d4ee57066b3e8ae78ecd91"
+  },
+  {
+   "id": "26-ORD-315",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-315.pdf",
+   "status": 200,
+   "sha256": "431317efd28757dd09d4b0293fc671adc554870def500428701a18809dce86b9"
+  },
+  {
+   "id": "26-ORD-316",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-316.pdf",
+   "status": 200,
+   "sha256": "3e49494d37177a4e90970eca7fd9def6f9c06bb02024d6ae414d87c8e501438b"
+  },
+  {
+   "id": "26-ORD-317",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-317.pdf",
+   "status": 200,
+   "sha256": "fb678ee020a3cb3622419092ab8e629a92f00afcaec2b98812956cb18a6e9bbf"
+  },
+  {
+   "id": "26-ORD-318",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-318.pdf",
+   "status": 200,
+   "sha256": "19985c858e7c88d0a8534068d035e692a4090e792385746d85afe2329ab47e63"
+  },
+  {
+   "id": "26-ORD-319",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-319.pdf",
+   "status": 200,
+   "sha256": "b408ac1a22a61a7a00cd9f160204dafb8352145fecc4d2474f4d582234085bf5"
+  },
+  {
+   "id": "26-ORD-321",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-321.pdf",
+   "status": 200,
+   "sha256": "98e261613485f1a36c7657d01d1515474ff351abfbe20d4e2d4170fba2096985"
+  },
+  {
+   "id": "26-ORD-322",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-322.pdf",
+   "status": 200,
+   "sha256": "95d4e31e1f571886eaa27b5dfe1cf6e885d1cab52c354df1da3d5ea35338be70"
+  },
+  {
+   "id": "26-ORD-323",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-323.pdf",
+   "status": 200,
+   "sha256": "7a3787bf09810a1c5d0fa8223bbff5758ad3f8f3d2f592197bf757e329a4e1ca"
+  },
+  {
+   "id": "26-ORD-324",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-324.pdf",
+   "status": 200,
+   "sha256": "5a1409ff360830c8e3cec75b3d383846243c6d0126f656f5a49ad819ba0d69a6"
+  },
+  {
+   "id": "26-ORD-325",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-325.pdf",
+   "status": 200,
+   "sha256": "8ed262b5b6aff2a0f1425c82fc8242e84bd0198616e9ebd33051a3f170dacdcd"
+  },
+  {
+   "id": "26-ORD-326",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-326.pdf",
+   "status": 200,
+   "sha256": "d09fc60514b92d1790bc83692cdb217254919c2acec2f9d8f6c71e0c6c912d58"
+  },
+  {
+   "id": "26-ORD-327",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-327.pdf",
+   "status": 200,
+   "sha256": "77c5842a30297211f556e1307b134c7c346bd974c67c3cd520efcd4681fef43e"
+  },
+  {
+   "id": "26-ORD-328",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-328.pdf",
+   "status": 200,
+   "sha256": "f819a6ae26cd719da47db1911bd4689b652f14a791a86b21d9365d16a4c2be67"
+  },
+  {
+   "id": "26-ORD-329",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-329.pdf",
+   "status": 200,
+   "sha256": "cec5031a80179a188c2e5ecde8d874f940bbcf9424fc5f4459222dc7853f22ea"
+  },
+  {
+   "id": "26-ORD-330",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-330.pdf",
+   "status": 200,
+   "sha256": "1873264f74b083c17bb8033461c7c503a1f64e5fa1d21a1fa2b2533d8ab75188"
+  },
+  {
+   "id": "26-ORD-331",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-331.pdf",
+   "status": 200,
+   "sha256": "304ac461389f85edccdaec97a2e104d251ac51918dfd646b0248c2e0768578b4"
+  },
+  {
+   "id": "26-ORD-332",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-332.pdf",
+   "status": 200,
+   "sha256": "b7079d0b1c2ab8b5f610b3f3b743f031db1955579c1a6c8ccfd15604ab01aae1"
+  },
+  {
+   "id": "26-ORD-333",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-333.pdf",
+   "status": 200,
+   "sha256": "25f8ab17a9a72d0ca2ca9018a1e95bc8c83ceb22b6b6f96dddfb6c6d8d4bf12d"
+  },
+  {
+   "id": "26-ORD-335",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-335.pdf",
+   "status": 200,
+   "sha256": "a8225d8477248d73c9ef05a74b2e6f2162d19e8e0a887c9a78c0d07866d46465"
+  },
+  {
+   "id": "26-ORD-336",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-336.pdf",
+   "status": 200,
+   "sha256": "acc8091134fb849d8af5395d06f6be14054efaa6193680842c8fba4d93e96f67"
+  },
+  {
+   "id": "26-ORD-337",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-337.pdf",
+   "status": 200,
+   "sha256": "84db30707168cc33b2d1720cb80fc1c1b06c710f4fd6675af2c9eb3764c5e7ff"
+  },
+  {
+   "id": "26-ORD-338",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-338.pdf",
+   "status": 200,
+   "sha256": "b08780493a0037a8ef9c2889498efb6f54033711edcc491fe42129c85d617eae"
+  },
+  {
+   "id": "26-ORD-339",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-339.pdf",
+   "status": 200,
+   "sha256": "595c2ec326f76ae223f664631a6a64471680684d11955b06a2af9ba5770b8222"
+  },
+  {
+   "id": "26-ORD-340",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-340.pdf",
+   "status": 200,
+   "sha256": "d22ee449079c8287ac05b3fdf6b6820724a89f57b88dd022c9ab0fcd3ade7302"
+  },
+  {
+   "id": "26-ORD-341",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-341.pdf",
+   "status": 200,
+   "sha256": "a4d7d2c65e096ded29dc60ecb284c20232ce472f9c616ca72e777759c8c16727"
+  },
+  {
+   "id": "26-ORD-342",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-342.pdf",
+   "status": 200,
+   "sha256": "f75e8393cd3d3845bcfd1cc80c812979b6b81303e593bf93eadd3bcc12a4d61f"
+  },
+  {
+   "id": "26-ORD-343",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-343.pdf",
+   "status": 200,
+   "sha256": "157823518a6da650c49b3487754d85f6fe87a48940782884f4cffeef68acaf1f"
+  },
+  {
+   "id": "26-ORD-344",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-344.pdf",
+   "status": 200,
+   "sha256": "4287cab64adda0f2ff4311863ffcbb0ecedd6294d03b38b12ac4d6411b7ce548"
+  },
+  {
+   "id": "26-ORD-345",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-345.pdf",
+   "status": 200,
+   "sha256": "e667f9a45073d4526963364709ec6da79e5c3f54c41da1a797dcb52f2acbd416"
+  },
+  {
+   "id": "26-ORD-346",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-346.pdf",
+   "status": 200,
+   "sha256": "e45ee9efec0e0e8d3feea2d33265a01ffe34309b0da20f750ef46f586351a69d"
+  },
+  {
+   "id": "26-ORD-347",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-347.pdf",
+   "status": 200,
+   "sha256": "45cbea73cc33904c13650a89eaa63853a16686c23db88caa1749c4e906bf7bac"
+  },
+  {
+   "id": "26-ORD-348",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-348.pdf",
+   "status": 200,
+   "sha256": "74378e1be8e6883f81885fa4cfd1af6d62b27dd73f04eb1b21e759789246f399"
+  },
+  {
+   "id": "26-ORD-349",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-349.pdf",
+   "status": 200,
+   "sha256": "6dc4d5aa7ab6a807fdba901838c65256562f2c687ac51a73ed21cc5394b2f3ee"
+  },
+  {
+   "id": "26-ORD-350",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-350.pdf",
+   "status": 200,
+   "sha256": "81560de0b6e816f6ea6d3d3433e70b39dd91f03e67cdfe119fdf2ae262afb0a1"
+  },
+  {
+   "id": "26-ORD-351",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-351.pdf",
+   "status": 200,
+   "sha256": "9670eab345a5cacfab222f58249cbb987f84cc89216f4a667eec00071517f75f"
+  },
+  {
+   "id": "26-ORD-352",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-352.pdf",
+   "status": 200,
+   "sha256": "9145d3f727a39808e8e814c9054c7e307bc95c37d6bc57914a0fe0bb187bb957"
+  },
+  {
+   "id": "26-ORD-353",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-353.pdf",
+   "status": 200,
+   "sha256": "17e57d680acbbdf9ba90144392744c2b500f81e743d30ff00de783ec48888d06"
+  },
+  {
+   "id": "26-ORD-354",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-354.pdf",
+   "status": 200,
+   "sha256": "350bb499b2237dd50655acb3365ced2c04eaca5d16a5bf8b86e04849b3568342"
+  },
+  {
+   "id": "26-ORD-355",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-355.pdf",
+   "status": 200,
+   "sha256": "3698f34fcf0deda764d025f078302659f42c21458a79b54bd1a6589a33edc6a6"
+  },
+  {
+   "id": "26-ORD-356",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-356.pdf",
+   "status": 200,
+   "sha256": "f64b45480fa00a847c5aa454191a0f6d531e4829a49254f9ef3b548892b710bd"
+  },
+  {
+   "id": "26-ORD-357",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-357.pdf",
+   "status": 200,
+   "sha256": "0b67ee4c6a1bcf2c3badd525035747117dfad0ecd01ef7abbf9f3ed2f81dd319"
+  },
+  {
+   "id": "26-ORD-358",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-358.pdf",
+   "status": 200,
+   "sha256": "dca5882268729133b104d8fab07813836633ce83ae3d6c867156c144c11ac8ab"
+  },
+  {
+   "id": "26-ORD-359",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-359.pdf",
+   "status": 200,
+   "sha256": "9e99852f0c79c6dffa706bae1c003e77545e1a482865b5e4052476f45d58b0c7"
+  },
+  {
+   "id": "26-ORD-360",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-360.pdf",
+   "status": 200,
+   "sha256": "c7439cf679cf34eec3696eb69559e9b46a3d0956dd08d7f662ddc991187a4e35"
+  },
+  {
+   "id": "26-ORD-361",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-361.pdf",
+   "status": 200,
+   "sha256": "ef2e105e17f1048569f24f04b05584a00fefd638841828a09e8d74f1c86903dc"
+  },
+  {
+   "id": "26-ORD-362",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-362.pdf",
+   "status": 200,
+   "sha256": "cb64bb6cd765a16440b407db7b8cc2bada57f9cfe305d7b2ccb75ec425a9e5a0"
+  },
+  {
+   "id": "26-ORD-363",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-363.pdf",
+   "status": 200,
+   "sha256": "54865c6e8269aac6fc694a9602d27ceedd963c0f330f5737e85ca10caf63e016"
+  },
+  {
+   "id": "26-ORD-364",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-364.pdf",
+   "status": 200,
+   "sha256": "a85694245735018e845aa1e8085d97eccdf1bfad7977b387e5967c95ee1a40f5"
+  },
+  {
+   "id": "26-ORD-365",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-365.pdf",
+   "status": 200,
+   "sha256": "91c671f87967c2c165683579ac99a718a237f1ead22673ca48c8799b59edb7b3"
+  },
+  {
+   "id": "26-ORD-366",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-366.pdf",
+   "status": 200,
+   "sha256": "e7cd46841e1d561efb02ee6e20dff9d8bf8dc80fee812668241eab41b5978052"
+  },
+  {
+   "id": "26-ORD-367",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-367.pdf",
+   "status": 200,
+   "sha256": "c13e5f346417f376c117f9fd72bd0483d4067fc8924437f3aad547405a3ee866"
+  },
+  {
+   "id": "26-ORD-368",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-368.pdf",
+   "status": 200,
+   "sha256": "69c15e379c2068b596ced815fd5c77cc3eafda1569d4c232e65f0ccb3c7c3a58"
+  },
+  {
+   "id": "26-ORD-370",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-370.pdf",
+   "status": 200,
+   "sha256": "3636cc83a21378f181b1833f10804452a0008b5ac2750ff2f94d71aefd8c32b8"
+  },
+  {
+   "id": "26-ORD-371",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-371.pdf",
+   "status": 200,
+   "sha256": "bda97c57e5f4849bc55ec71a6ee5386c9166d74819b4969dc603d55172152d00"
+  },
+  {
+   "id": "26-ORD-372",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-372.pdf",
+   "status": 200,
+   "sha256": "922fd02b89696f12f8874f971856937356455612515257634b29e29c92844b23"
+  },
+  {
+   "id": "26-ORD-373",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-373.pdf",
+   "status": 200,
+   "sha256": "42db13d221425c934f9669b10c7e7dfda2375e1f64cbde9e60a7008cf618e36d"
+  },
+  {
+   "id": "26-ORD-374",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-374.pdf",
+   "status": 200,
+   "sha256": "9a54ebea3a6d37738e817a476caa2f5043f036ad21fb7291c9d07b5a64a6924a"
+  },
+  {
+   "id": "26-ORD-375",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-375.pdf",
+   "status": 200,
+   "sha256": "468819dab22bf986dff14c3b76541db66784a80f1a733fe97d2d0595ebe7dbaf"
+  },
+  {
+   "id": "26-ORD-376",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-376.pdf",
+   "status": 200,
+   "sha256": "f944b2e1ee49a310ee068cb1c8e3284e8697570a95922169a0d29d69692c2bee"
+  },
+  {
+   "id": "26-ORD-377",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-377.pdf",
+   "status": 200,
+   "sha256": "f07b29e1d5976416887bcde48aea51373125261b834d5f755482df0eaa5a4197"
+  },
+  {
+   "id": "26-ORD-378",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-378.pdf",
+   "status": 200,
+   "sha256": "1dbc94637f182540be30d0d4ab7cd148f6ac681bfbaebdb6613ea265426452e1"
+  },
+  {
+   "id": "26-ORD-379",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-379.pdf",
+   "status": 200,
+   "sha256": "7b5af9b236fdd20955d3ffd091f3a29f137a7324604b8ee8dab57d157b0c7405"
+  },
+  {
+   "id": "26-ORD-380",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-380.pdf",
+   "status": 200,
+   "sha256": "920574daf02aa85c5355996a39eb2058920b2b141ae54c384e8d122706f96b5b"
+  },
+  {
+   "id": "26-ORD-381",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-381.pdf",
+   "status": 200,
+   "sha256": "ece7d27268d3a83e089d95691f4f3249faa2d38d96a9ccc0f81a61eec49047f0"
+  },
+  {
+   "id": "26-ORD-382",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-382.pdf",
+   "status": 200,
+   "sha256": "9f0ed61565379d3472635e03fde0937f978ddc148e605b39359b20540c3077e1"
+  },
+  {
+   "id": "26-ORD-383",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-383.pdf",
+   "status": 200,
+   "sha256": "410cc6ee2176b06d2c8b5f1ecb8b9138f39ff1c0c245702be1b9f415ae212e98"
+  },
+  {
+   "id": "26-ORD-384",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-384.pdf",
+   "status": 200,
+   "sha256": "b500565162f5f08d673ded67f509a3a176beb4a0e3eadb22751eac2680f21ecd"
+  },
+  {
+   "id": "26-ORD-386",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-386.pdf",
+   "status": 200,
+   "sha256": "98b2720c97445c7ac3edc081f087c407c6cdd6681c65127d7ad205078578ad2b"
+  },
+  {
+   "id": "26-ORD-387",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-387.pdf",
+   "status": 200,
+   "sha256": "ef1149689fe8ab749c2ab876214cb00c357cdd346148fe609f4b22e2a56ff554"
+  },
+  {
+   "id": "26-ORD-388",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-388.pdf",
+   "status": 200,
+   "sha256": "5493f793cfbe97b1487c4613b2191e117fe10324d497d0dfe3943f07c2cadb6b"
+  },
+  {
+   "id": "26-ORD-389",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-389.pdf",
+   "status": 200,
+   "sha256": "67bc8df61cfa84eb5ae9a9262dbd0ff67b62b0b779eba082172202f39e5fea03"
+  },
+  {
+   "id": "26-ORD-390",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-390.pdf",
+   "status": 200,
+   "sha256": "343217da453bf4a517e0602ad619da5ed88c33c059f3ff169f9b03c8a286751d"
+  },
+  {
+   "id": "26-ORD-391",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-391.pdf",
+   "status": 200,
+   "sha256": "36f630815bb1b731a7fcc9c09e3f0929eb0f9df4d85228a51c0a96c3872096cd"
+  },
+  {
+   "id": "26-ORD-392",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-392.pdf",
+   "status": 200,
+   "sha256": "71d7ccadb065bde87c707a7017fa24d283b1fcebb993ea37ec266805d2b86607"
+  },
+  {
+   "id": "26-ORD-393",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-393.pdf",
+   "status": 200,
+   "sha256": "9087638c97a6c7619d1e48395c95e07a47055e47ed640ebb0290231542152c90"
+  },
+  {
+   "id": "26-ORD-394",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-394.pdf",
+   "status": 200,
+   "sha256": "e8369c9587f575f0a82f70874121fd3d67bcb05398a5de87c06e878643ec988c"
+  },
+  {
+   "id": "26-ORD-395",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-395.pdf",
+   "status": 200,
+   "sha256": "276a0b8cfeec8c5b1b08549beaf37b548b51309fabc3ba792a656b17ab2e33e6"
+  },
+  {
+   "id": "26-ORD-396",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-396.pdf",
+   "status": 200,
+   "sha256": "9e2290182715facb810d91f764124848112fb598565b79c3c0c453ee48c6d45a"
+  },
+  {
+   "id": "26-ORD-397",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-397.pdf",
+   "status": 200,
+   "sha256": "89aed5abda6a101b47ccca39b20580f06f851bf99f37aba39048e2c9d34ea252"
+  },
+  {
+   "id": "26-ORD-398",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-398.pdf",
+   "status": 200,
+   "sha256": "d0f999bea049a8ccc8536b2f77c861e1f73c4da0260c483a1ee6cc63615ed9c3"
+  },
+  {
+   "id": "26-ORD-399",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-399.pdf",
+   "status": 200,
+   "sha256": "88db229ed1ce46947d9d6a21ec086ad9dd7dd6891fb5c3ac7aacb0ab69d208a2"
+  },
+  {
+   "id": "26-ORD-400",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-400.pdf",
+   "status": 200,
+   "sha256": "82a701ef8882eeaf7d357f95a94b5ee0b15bcd4c15d6f2fe8c30ec98fee85301"
+  },
+  {
+   "id": "26-ORD-401",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-401.pdf",
+   "status": 200,
+   "sha256": "416769118ab86a296dc90682d22404ceb2289c094849f68f5f29c639695b3b71"
+  },
+  {
+   "id": "26-ORD-402",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-402.pdf",
+   "status": 200,
+   "sha256": "3d15c636bf9bffad7df82a6cca07575b1053784c8dc94c82084f4ef6901d267a"
+  },
+  {
+   "id": "26-ORD-403",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-403.pdf",
+   "status": 200,
+   "sha256": "5b13390c556c20a3fe04d509b87b4b1719dfe4538ba9ec6c25fba02757d68e1a"
+  },
+  {
+   "id": "26-ORD-404",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-404.pdf",
+   "status": 200,
+   "sha256": "b89b348ced585289396979437dbefccdc01b743304e4dae7caaa2217c44d1804"
+  },
+  {
+   "id": "26-ORD-405",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-405.pdf",
+   "status": 200,
+   "sha256": "142c8c63801126a4c55550d3549a2935be58ec8a6dd21d004a9e26b26fcb05f2"
+  },
+  {
+   "id": "26-ORD-406",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-406.pdf",
+   "status": 200,
+   "sha256": "d0c93230ae5d72ff999824e318c82725f84136ac792c5b08ba2c3fc0e6bd953c"
+  },
+  {
+   "id": "26-ORD-407",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-407.pdf",
+   "status": 200,
+   "sha256": "fbeed1baf3188e8ce7a37da6570e116a0429f0c883ef70d834dd5fb20e457e34"
+  },
+  {
+   "id": "26-ORD-408",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-408.pdf",
+   "status": 200,
+   "sha256": "e7de5cc2496a2d41a8cc65de908bb318816a1fa54190ba18c1af62196bc4a4b2"
+  },
+  {
+   "id": "26-ORD-409",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-409.pdf",
+   "status": 200,
+   "sha256": "22ce9cf84b2c97f12e805db77f7e52efdda0e9e6cd8655e5c706626600904e95"
+  },
+  {
+   "id": "26-ORD-410",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-410.pdf",
+   "status": 200,
+   "sha256": "4ec457954d71f8a2006631987267e5c676a958dc9b34294c41d63bc341a1053f"
+  },
+  {
+   "id": "26-ORD-411",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-411.pdf",
+   "status": 200,
+   "sha256": "5b692780e641756bc543a1faa840c2a4c8161a41495b421be236f164378827f5"
+  },
+  {
+   "id": "26-ORD-412",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-412.pdf",
+   "status": 200,
+   "sha256": "f994d20e92be9d76cf1d72edb7927b315ef05f4c9e05062a007cdd14638960a8"
+  },
+  {
+   "id": "26-ORD-413",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-413.pdf",
+   "status": 200,
+   "sha256": "5f03eb50e37219baf6b30bb2f41a321d222c8c7af6c6b675f231860e0a840925"
+  },
+  {
+   "id": "26-ORD-414",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-414.pdf",
+   "status": 200,
+   "sha256": "9a68421bdaab474e3118092e0a948f69008a88707efd710998a9341a9d6c9499"
+  },
+  {
+   "id": "26-ORD-415",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-415.pdf",
+   "status": 200,
+   "sha256": "1750e2ea3aea285feb8213ad70950b47270936be620039b0318f7aa84f8f428f"
+  },
+  {
+   "id": "26-ORD-416",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-416.pdf",
+   "status": 200,
+   "sha256": "cd0da8aac3754e5bdd008d1c165a18c896fe151d2dffa8abd4a7809b962ed85b"
+  },
+  {
+   "id": "26-ORD-417",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-417.pdf",
+   "status": 200,
+   "sha256": "80e89654e20a84f308b84e5be40838ffff4f1326871c2258555d8df705022c4f"
+  },
+  {
+   "id": "26-ORD-418",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-418.pdf",
+   "status": 200,
+   "sha256": "570a878ed81e1484769d4b77d18da78e1523af235b0edab86abffe16d3390fef"
+  },
+  {
+   "id": "26-ORD-419",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-419.pdf",
+   "status": 200,
+   "sha256": "2f39ba00245b903ff2a4c817ad1b4d1327682c5a4f73c46eb4a17f58bab0de51"
+  },
+  {
+   "id": "26-ORD-421",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-421.pdf",
+   "status": 200,
+   "sha256": "a2717f4d859071d09a70f2c720c90a7942ba10276da7625d9862bdd11e617aaa"
+  },
+  {
+   "id": "26-ORD-422",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-422.pdf",
+   "status": 200,
+   "sha256": "73f84d3b1fee86f06f3531cd49bbb013864e5feb76b4e77ab770a1f81490f903"
+  },
+  {
+   "id": "26-ORD-423",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-423.pdf",
+   "status": 200,
+   "sha256": "1a23c933b827a384f7dccee86e01ea869ec6ce7524e81515378da49e2d40c9cf"
+  },
+  {
+   "id": "26-ORD-424",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-424.pdf",
+   "status": 200,
+   "sha256": "bcb3233877b9fc64e8610eec0f5278e0cac4e7b427c5d518acad948b42054fb8"
+  },
+  {
+   "id": "26-ORD-426",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-426.pdf",
+   "status": 200,
+   "sha256": "cb64e0a31f927388bf4aea1af5553d182655a57eeb6312430c65a4711cd820ac"
+  },
+  {
+   "id": "26-ORD-428",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-428.pdf",
+   "status": 200,
+   "sha256": "43e5e3da5247e7dbe4e36c9db3a10c8041ded7c1e7792d61d133965402a22dc0"
+  },
+  {
+   "id": "26-ORD-429",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-429.pdf",
+   "status": 200,
+   "sha256": "f82c1abcf7bd0bb3e54f58d16f55e04ef98580e45305cd26f11a0c7655449586"
+  },
+  {
+   "id": "26-ORD-430",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-430.pdf",
+   "status": 200,
+   "sha256": "8e713fef3c5395d083379ef1292ddee9656773e2844282c4a588dbe32aab2ccc"
+  },
+  {
+   "id": "26-ORD-431",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-431.pdf",
+   "status": 200,
+   "sha256": "89e8ebf3e9ce976a7daf542924fdf983cfed3166c484a7e65bd5a66261a8dc5c"
+  },
+  {
+   "id": "26-ORD-432",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-432.pdf",
+   "status": 200,
+   "sha256": "015a4cb95329f10fdc8f685b9242a608ab3a8a1cbee079c1ed86da9921a057eb"
+  },
+  {
+   "id": "26-ORD-434",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-434.pdf",
+   "status": 200,
+   "sha256": "813f6b450c264753128036d2bb0f8ea4309f2ec2e3d5a09cd90d7b6040b892d5"
+  },
+  {
+   "id": "26-ORD-435",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-435.pdf",
+   "status": 200,
+   "sha256": "cac8287f6201295af21a936f7b7e090f0bf26698870a5384f640edd985e57c59"
+  },
+  {
+   "id": "26-ORD-436",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-436.pdf",
+   "status": 200,
+   "sha256": "e2b9a7a14055a2dbf234b49616e66111ad23bbe2e9c5e5fe93aca5e7069c36b3"
+  },
+  {
+   "id": "26-ORD-437",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-437.pdf",
+   "status": 200,
+   "sha256": "8d01cfdcdf15c9d5fece97d3a471222bcfd16df89bc323c4baf7f5e609d01fdf"
+  },
+  {
+   "id": "26-ORD-438",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-438.pdf",
+   "status": 200,
+   "sha256": "b6f1407e2d5443b268cecfb9cc870e953449c8f5a44ae9e2855ee485ca9d72fe"
+  },
+  {
+   "id": "26-ORD-439",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-439.pdf",
+   "status": 200,
+   "sha256": "60776d377625c236fc7b7521bfd4d1ebab41b432806becb09a79814cea57c7b1"
+  },
+  {
+   "id": "26-ORD-440",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-440.pdf",
+   "status": 200,
+   "sha256": "37ce03f14cab8c5eb5867eea1371a4ecde7b0cf3639e49e9edb67b43008a67e7"
+  },
+  {
+   "id": "26-ORD-441",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-441.pdf",
+   "status": 200,
+   "sha256": "cc883c14186c085235bcd99c7b7b2263a21d55fca0c942cfd0e0a39278f30a0f"
+  },
+  {
+   "id": "26-ORD-442",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-442.pdf",
+   "status": 200,
+   "sha256": "cf2454d94c342898614c61918664ce19c4a59fbad23662d26ee22a8cd478716d"
+  },
+  {
+   "id": "26-ORD-443",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-443.pdf",
+   "status": 200,
+   "sha256": "3233861ba2398a9cdb3c826f1b7bb74f36d080c6cd7ef38d78f8f1fab5b4451b"
+  },
+  {
+   "id": "26-ORD-444",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-444.pdf",
+   "status": 200,
+   "sha256": "e93fbe1dc06c78eeb9d4aefd39618f90da0eddc777721a57313e4c4363dda017"
+  },
+  {
+   "id": "26-ORD-445",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-445.pdf",
+   "status": 200,
+   "sha256": "f680ce8be2e1d5613af5b1d24c4b86586437330c02cf5e523837e0e2266e2b0b"
+  },
+  {
+   "id": "26-ORD-446",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-446.pdf",
+   "status": 200,
+   "sha256": "9103806b5b361752bb8d2605b0850602169cb7f14aa3f0a255e04efcf9bdeb18"
+  },
+  {
+   "id": "26-ORD-447",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-447.pdf",
+   "status": 200,
+   "sha256": "9747fefed044ccdc1347a37926ac40cdbbedbb94e25accc3db9bc4774de64b40"
+  },
+  {
+   "id": "26-ORD-448",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-448.pdf",
+   "status": 200,
+   "sha256": "c0dc620f0a50285c311ece706b744c11d714203737b18dd78f0e3b98af4a59fd"
+  },
+  {
+   "id": "26-ORD-449",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-449.pdf",
+   "status": 200,
+   "sha256": "3291c674d2cb40ed0ba1e1d12583b9b6a751e4f6cdea3de94056b0d12d499099"
+  },
+  {
+   "id": "26-ORD-450",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-450.pdf",
+   "status": 200,
+   "sha256": "9d48ab7cf9bb2ce5a4174255e973426e52ad5f94a72ebc9c0619b373fe63ce78"
+  },
+  {
+   "id": "26-ORD-451",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-451.pdf",
+   "status": 200,
+   "sha256": "7823d39ecd4652a46d1b0eaac59b4f0f11479bd026515b98132390c26b629d87"
+  },
+  {
+   "id": "26-ORD-452",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-452.pdf",
+   "status": 200,
+   "sha256": "59feb7abdff15ccf7267ff91dec97b303f7896b5e7c8ee785d52b8b3ee90d119"
+  },
+  {
+   "id": "26-ORD-453",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-453.pdf",
+   "status": 200,
+   "sha256": "29d5880f3153907ebd8e150c034a1b157f4226299177ae52d387266e4af6bb72"
+  },
+  {
+   "id": "26-ORD-454",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-454.pdf",
+   "status": 200,
+   "sha256": "714341ccec538c108e161297f6f6fb1b8cd08a7340f6b63746e3deb84b22c3a0"
+  },
+  {
+   "id": "26-ORD-455",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-455.pdf",
+   "status": 200,
+   "sha256": "8df4846c01860caa34174d3bdf94a918b1c0477b25cfd43f3299e92b8ea05a7d"
+  },
+  {
+   "id": "26-ORD-456",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-456.pdf",
+   "status": 200,
+   "sha256": "003e63926c7c6b1a4ed52c58cfdbc42b8432202fecb7fb1f0e195483c406806e"
+  },
+  {
+   "id": "26-ORD-457",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-457.pdf",
+   "status": 200,
+   "sha256": "e25326d4cdde50ac69c0756b3ce35e6e0ac0dc41beaf373ebd9e3429d1929565"
+  },
+  {
+   "id": "26-ORD-458",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-458.pdf",
+   "status": 200,
+   "sha256": "8f4867012b8742f7a73a3ea5e14ca03f7628f7ad063a3b51839c1769eddc7a56"
+  },
+  {
+   "id": "26-ORD-459",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-459.pdf",
+   "status": 200,
+   "sha256": "d2e113185614c619f2e2b9ae207f793760db3c946607626e4e6b4401cc4ef809"
+  },
+  {
+   "id": "26-ORD-460",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-460.pdf",
+   "status": 200,
+   "sha256": "0db8244e96edcf44b81ef18e868ef2987c13d925a994a14be0c31b08ce144405"
+  },
+  {
+   "id": "26-ORD-461",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-461.pdf",
+   "status": 200,
+   "sha256": "e5937d5b1740aad39c7ced05660540c9bbd0e048e1eb0ea70ad866c8ff2e01e8"
+  },
+  {
+   "id": "26-ORD-462",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-462.pdf",
+   "status": 200,
+   "sha256": "904d3d6c989555dee0650e1c44e5032ed8a90d43f85d159aece7737d6d595e31"
+  },
+  {
+   "id": "26-ORD-463",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-463.pdf",
+   "status": 200,
+   "sha256": "3339e20607249f1532c573db4ec2a9fe63f11c1264fc92663fe4e998fa4dc4ee"
+  },
+  {
+   "id": "26-ORD-464",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-464.pdf",
+   "status": 200,
+   "sha256": "0eb626b28ae6dfaf059457cdef33e0268d6ce24371904d03a124a4ab3bfdf637"
+  },
+  {
+   "id": "26-ORD-465",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-465.pdf",
+   "status": 200,
+   "sha256": "78f7a536d07ee298acdd316f9ec133b388e00ec67b72714d802a9030795c85e9"
+  },
+  {
+   "id": "26-ORD-466",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-466.pdf",
+   "status": 200,
+   "sha256": "36f096fd8c60616f9c52c792f9566c100f7e464e45a7e3bfc75602cb422be631"
+  },
+  {
+   "id": "26-ORD-467",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-467.pdf",
+   "status": 200,
+   "sha256": "d83086917fd7155edbbfa5535a93d88c437781e2a620dd2989ca4fbd80a2b97b"
+  },
+  {
+   "id": "26-ORD-468",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-468.pdf",
+   "status": 200,
+   "sha256": "c26744769ea2bb2230f666f3ee2933982372b66e293527b281d952cdbf844845"
+  },
+  {
+   "id": "26-ORD-469",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-469.pdf",
+   "status": 200,
+   "sha256": "0d0870b36f36b2ba2f541ec103cba7330cdaf7be3f9f3557f7728d1abfdda1bd"
+  },
+  {
+   "id": "26-ORD-470",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-470.pdf",
+   "status": 200,
+   "sha256": "aca45881a63c9a773e6de060f85af13e012031f29bcc364051c78e3c30ca8f26"
+  },
+  {
+   "id": "26-ORD-471",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-471.pdf",
+   "status": 200,
+   "sha256": "e9d3ced25bb926d23d59cf2f58824a7618a328563fdfe48ece1dbd0aaf8a22f9"
+  },
+  {
+   "id": "26-ORD-472",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-472.pdf",
+   "status": 200,
+   "sha256": "3b82bad079d8be51c461b08a45fa33d018baff1d13f325ab52ddf4b07c69424a"
+  },
+  {
+   "id": "26-ORD-473",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-473.pdf",
+   "status": 200,
+   "sha256": "3e210a0d2b5b223a10b912ec5f4146a8dc71f350cb62ebb17ab3babfa720213c"
+  },
+  {
+   "id": "26-ORD-474",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-474.pdf",
+   "status": 200,
+   "sha256": "8dbb464e3fbc5aff09170f5f1d22e62a837d72978e567a57cb4cbaad2fd31163"
+  },
+  {
+   "id": "26-ORD-476",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-476.pdf",
+   "status": 200,
+   "sha256": "e81933b76fd25e3a40732e876060be2e817ce191b8ccb8bcfd1a3bf8e4ada2ca"
+  },
+  {
+   "id": "26-ORD-477",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-477.pdf",
+   "status": 200,
+   "sha256": "1cc49298606fd9c5cb9ea451c48897d5e2dfc3f6fff4585ac72076d0b5a9fc6a"
+  },
+  {
+   "id": "26-ORD-478",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-478.pdf",
+   "status": 200,
+   "sha256": "00640a0cd98b18d67d0e2a541e3f4b173e7c0ec6f3a63db5a7b2fcf57946743b"
+  },
+  {
+   "id": "26-ORD-479",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-479.pdf",
+   "status": 200,
+   "sha256": "3da0a00da4f0852fb414f3106febaaf479a0c5c4b5351cab2b94ce77ccbb36b6"
+  },
+  {
+   "id": "26-ORD-480",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-480.pdf",
+   "status": 200,
+   "sha256": "827a4f5ff8e3253ba0c363c91f77af006a75c93810588aae5e844844a7ae95af"
+  },
+  {
+   "id": "26-ORD-481",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-481.pdf",
+   "status": 200,
+   "sha256": "8dc41040df2d3f2fe73ecc6beec5811f5096fed560a91ee7fbf800867b78ee94"
+  },
+  {
+   "id": "26-ORD-482",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-482.pdf",
+   "status": 200,
+   "sha256": "a1fc8c95cdd0dd373ba7c4ffbbd552a487f73f177fa6614d0cef87173c55a422"
+  },
+  {
+   "id": "26-ORD-483",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-483.pdf",
+   "status": 200,
+   "sha256": "b24f6ef5e1087a6cad07577058d7f8fb8dc02e7def6a2ef9f98bff4d82cc00a4"
+  },
+  {
+   "id": "26-ORD-484",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-484.pdf",
+   "status": 200,
+   "sha256": "8b124bb8b274dd3744ca94dda14e979c9511e81bcebf6cd2ba6a8b53f65348bf"
+  },
+  {
+   "id": "26-ORD-485",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-485.pdf",
+   "status": 200,
+   "sha256": "66a7ca485741d362bb16759e9c40978e4c318a6a8a7d35cfec8ae437487ee9ed"
+  },
+  {
+   "id": "26-ORD-486",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-486.pdf",
+   "status": 200,
+   "sha256": "eb5310ef515cf0770c48e32b1901d1e987aaaf6a531d5461f5e0b805df5d0822"
+  },
+  {
+   "id": "26-ORD-487",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-487.pdf",
+   "status": 200,
+   "sha256": "e49dd885afe42f5bca3b9eb716c6281a8a4cbd2ee343b6acf0dc0307c7b1a7e7"
+  },
+  {
+   "id": "26-ORD-488",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-488.pdf",
+   "status": 200,
+   "sha256": "9038ba0ba363a148d4fabea6e9bdd75602a90064a840a34b1e4e16c0d0ea9755"
+  },
+  {
+   "id": "26-ORD-489",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-489.pdf",
+   "status": 200,
+   "sha256": "bee5561d79839d5318487b37e5610f6df31b66508986400e781ab9c588ce3859"
+  },
+  {
+   "id": "26-ORD-490",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-490.pdf",
+   "status": 200,
+   "sha256": "f4841ced8e78180cd04aaea3e0733226ccf0b0c10dde8d8d2c31e067eb02d1b0"
+  },
+  {
+   "id": "26-ORD-491",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-491.pdf",
+   "status": 200,
+   "sha256": "a143d994e6e81c5149ede6f745824afe503693db37158582055ad9101bbc0fc6"
+  },
+  {
+   "id": "26-ORD-492",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-492.pdf",
+   "status": 200,
+   "sha256": "ed838ea2acc28ab3e9cfdf554d6a7c26ccfcde8a61123d0604260690b3de27f9"
+  },
+  {
+   "id": "26-ORD-493",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-493.pdf",
+   "status": 200,
+   "sha256": "159fa4a788ab02594c36ff8706488275ba34b1331485862bc3900fe87fe2149e"
+  },
+  {
+   "id": "26-ORD-494",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-494.pdf",
+   "status": 200,
+   "sha256": "e58172828b6afc3d52a3ee09833a7d96d401f8a8d981fa553a923bcb7b8bb242"
+  },
+  {
+   "id": "26-ORD-495",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-495.pdf",
+   "status": 200,
+   "sha256": "af2d362c69195c955830b78257aaf7d1065ec569bc74aa01149314d6a58a67c6"
+  },
+  {
+   "id": "26-ORD-496",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-496.pdf",
+   "status": 200,
+   "sha256": "13e14d14437153bf4dc8abfa57ed71f077f55315c8f60b97a12b87d1e343efd3"
+  },
+  {
+   "id": "26-ORD-497",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-497.pdf",
+   "status": 200,
+   "sha256": "fb186952e0e344b1ff13ca6a099e6f279a6910e195f955d7084f52faee9ffa44"
+  },
+  {
+   "id": "26-ORD-498",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-498.pdf",
+   "status": 200,
+   "sha256": "58e3e30269bc12af8ca10e6e6f7c93608f9e27627a25294d09b4300081655ffc"
+  },
+  {
+   "id": "26-ORD-499",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-499.pdf",
+   "status": 200,
+   "sha256": "9f72bd2cd6a3e4ff076c9fce9bc90b3da913467e1e8b65882e59cb79cb43f3c7"
+  },
+  {
+   "id": "26-ORD-500",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-500.pdf",
+   "status": 200,
+   "sha256": "64b7f55c121d8dbb42e60cafd57ff1cc266c8577bd6b1132d2480f00a2427547"
+  },
+  {
+   "id": "26-ORD-501",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-501.pdf",
+   "status": 200,
+   "sha256": "5aeb2ba481be998f97d174ddcf60bf2b834cb3152c4c46052f1c6b6e77191c25"
+  },
+  {
+   "id": "26-ORD-502",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-502.pdf",
+   "status": 200,
+   "sha256": "13b416f7d2cf9b9f5bacbeffef109f9f7970bb46fd661aea42ad1f729570b84e"
+  },
+  {
+   "id": "26-ORD-503",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-503.pdf",
+   "status": 200,
+   "sha256": "6ddbc388793e96ef321e9fd3884909a761d2bfef65f3c3af7d814f735680fe49"
+  },
+  {
+   "id": "26-ORD-504",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-504.pdf",
+   "status": 200,
+   "sha256": "5eddf5d46a07595707834c66e95ad2370b30ddcfb7a8a9004486d67680dd7444"
+  },
+  {
+   "id": "26-ORD-505",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-505.pdf",
+   "status": 200,
+   "sha256": "fb22320a9643f86e44ea4e7d07c3c9aaca987403609908e79b3cdf89e1ea49da"
+  },
+  {
+   "id": "26-ORD-506",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-506.pdf",
+   "status": 200,
+   "sha256": "da7cf96fa4993563cfb8f27e42520a2ac627989a925beb4fd4a00bd30330f988"
+  },
+  {
+   "id": "26-ORD-507",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-507.pdf",
+   "status": 200,
+   "sha256": "e51d8f36717eb9319bb7a103069b16113f3004e8ed22a62547714e512b5f07ee"
+  },
+  {
+   "id": "26-ORD-508",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-508.pdf",
+   "status": 200,
+   "sha256": "7abe40ac3d49e68c85a4bcf0ad3a4ba4695b5f4e8d75a0a016681b935441923f"
+  },
+  {
+   "id": "26-ORD-509",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-509.pdf",
+   "status": 200,
+   "sha256": "abde8426a3def0932d30a58b672ee720373434e105245a154860b7df3948343c"
+  },
+  {
+   "id": "26-ORD-510",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-510.pdf",
+   "status": 200,
+   "sha256": "55e1023a1d52c7356725221840771eaf00de2303df037c6d07d64aab111c9e6b"
+  },
+  {
+   "id": "26-ORD-512",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-512.pdf",
+   "status": 200,
+   "sha256": "0628cc8f8f5e74f83b5c2d331af63bdebe1fd86987e6132bc2b33f66bfb543ae"
+  },
+  {
+   "id": "26-ORD-514",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-514.pdf",
+   "status": 200,
+   "sha256": "9262ea70a52bc8163d783e9ecdf85a4fe26557ffa83db0fdc432d0c121724022"
+  },
+  {
+   "id": "26-ORD-515",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-515.pdf",
+   "status": 200,
+   "sha256": "34a6c87dc6d16dbf604b8a07b4dd147908ebc96575036b69d4f373a629f075b9"
+  },
+  {
+   "id": "26-ORD-516",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-516.pdf",
+   "status": 200,
+   "sha256": "28340fa9c1260254252eb9164c51f96934685e35b0cb072dad7320fd84c1ed2b"
+  },
+  {
+   "id": "26-ORD-517",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-517.pdf",
+   "status": 200,
+   "sha256": "c2b384170231d11bd90b55999d7d8e46ede4e4cef66297abdcd4d626b4e2e4c8"
+  },
+  {
+   "id": "26-ORD-518",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-518.pdf",
+   "status": 200,
+   "sha256": "975d33a264ddd1b06a1f058d9f3daefd1ea1d5b9989e3cb41961d6bcc870b513"
+  },
+  {
+   "id": "26-ORD-519",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-519.pdf",
+   "status": 200,
+   "sha256": "6ea39f39beef2a23e4757b4556fc40258a70fcb85c6b9737207532e16e98180d"
+  },
+  {
+   "id": "26-ORD-520",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-520.pdf",
+   "status": 200,
+   "sha256": "ff20256802a21f9ba45ec2be9734cad7730da4ddb72b5a9fabed4b1ef6fa069f"
+  },
+  {
+   "id": "26-ORD-521",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-521.pdf",
+   "status": 200,
+   "sha256": "c656350080d4c5828ce9a4c7ad71238a3731c7f9258f37bd27673300c90b3cd3"
+  },
+  {
+   "id": "26-ORD-522",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-522.pdf",
+   "status": 200,
+   "sha256": "2b957d57f8b2d8b9fb7583c59699d6d8ce70e5a0d83d8bdb38a08ba2c8cb97cf"
+  },
+  {
+   "id": "26-ORD-523",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-523.pdf",
+   "status": 200,
+   "sha256": "dee2a78de48972ac84a4f46e853920fdc284c075bc672938ad8f4a343174229e"
+  },
+  {
+   "id": "26-ORD-524",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-524.pdf",
+   "status": 200,
+   "sha256": "91b968df4baa7d968abca6cd6eeb3465f519d174307124a5101d0714fde79b64"
+  },
+  {
+   "id": "26-ORD-525",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-525.pdf",
+   "status": 200,
+   "sha256": "6b73d618922a880fca126e33aefeec4938b504726f2e9ee3725eeef37f75550c"
+  },
+  {
+   "id": "26-ORD-526",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-526.pdf",
+   "status": 200,
+   "sha256": "2bde6a689042d08553325b15fb202ff73cdf2e8e0b13f2cdc1f75dc6e6067dda"
+  },
+  {
+   "id": "26-ORD-528",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-528.pdf",
+   "status": 200,
+   "sha256": "5f2516337da80c48a7b9b8dab39dd2121e4a7429c16075b06bc6347f3bac1d81"
+  },
+  {
+   "id": "26-ORD-529",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-529.pdf",
+   "status": 200,
+   "sha256": "c94e41971fed394c841bd6f24b06f1f2bb983a7eeaa7901d208e333a5b5ad5c8"
+  },
+  {
+   "id": "26-ORD-530",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-530.pdf",
+   "status": 200,
+   "sha256": "fb3e50b2e21199f7a4f19ae4ebd75cdb09fde66a075ec971dc5b33cfe5c46fb2"
+  },
+  {
+   "id": "26-ORD-531",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-531.pdf",
+   "status": 200,
+   "sha256": "75bd1022b299694ff310e336d04a6f011d81233cacfe7104da169743599a35cc"
+  },
+  {
+   "id": "26-ORD-532",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-532.pdf",
+   "status": 200,
+   "sha256": "74925848c1dc99dbdbba7382e2ba47deb5c4bacd8b9549b529ae1107e7c6e006"
+  },
+  {
+   "id": "26-ORD-533",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-533.pdf",
+   "status": 200,
+   "sha256": "dca18374c4fea18468632e67cdd02d2b37b948a42357ef86eeeef2787519ba23"
+  },
+  {
+   "id": "26-ORD-534",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-534.pdf",
+   "status": 200,
+   "sha256": "eb8e89e3209c243ebea23d67ab746bb28d8b8b079045498aab38cfbfbe69ff55"
+  },
+  {
+   "id": "26-ORD-535",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-535.pdf",
+   "status": 200,
+   "sha256": "a036ef2eb0d57e93b0a8b951b7a90e916c5a070919c4c7ab6a6c640646359638"
+  },
+  {
+   "id": "26-ORD-536",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-536.pdf",
+   "status": 200,
+   "sha256": "9396cfe0a6c61aa2f6c6295f92c368c499607a3eec09e16df34a9ee9acd7c933"
+  },
+  {
+   "id": "26-ORD-537",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-537.pdf",
+   "status": 200,
+   "sha256": "3f014476674a744d4d2275f8f189b59ec3f88427674b39da4b28a2fccc026853"
+  },
+  {
+   "id": "26-ORD-538",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-538.pdf",
+   "status": 200,
+   "sha256": "fbe4437d74fc497d99290e18759044aa9458a6109f297aad102ca3418c4601da"
+  },
+  {
+   "id": "26-ORD-539",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-539.pdf",
+   "status": 200,
+   "sha256": "aec2c9797f6f9c6dc27638d2968707724807a2ff09a850e71789d5f0b2570937"
+  },
+  {
+   "id": "26-ORD-540",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-540.pdf",
+   "status": 200,
+   "sha256": "6a9718e3941d0d157de8fe5a19916496c43368f208cea3adc208ab8ee2467a98"
+  },
+  {
+   "id": "26-ORD-541",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-541.pdf",
+   "status": 200,
+   "sha256": "451469a7ed92f25343cc97a77737dfd3f263f91640329a586dbd517da76fd167"
+  },
+  {
+   "id": "26-ORD-542",
+   "url": "https://www.ag.ky.gov/Resources/orom/2026/26-ORD-542.pdf",
+   "status": 200,
+   "sha256": "d436a97b422be129d0c81d207bd37d9d04139416d38f0a77a1b998e203f3c038"
+  }
+ ]
+}

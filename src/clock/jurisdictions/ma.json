@@ -1,0 +1,290 @@
+{
+  "id": "ma",
+  "name": "Massachusetts",
+  "law": "Massachusetts Public Records Law, G.L. c. 66, s. 10 and 10A; 950 CMR 32.00",
+  "clock": {
+    "count": 10,
+    "unit": "business",
+    "words": "10",
+    "unitWords": "business days",
+    "kind": "fixed",
+    "citation": "G.L. c. 66, s. 10(a) and (b); 950 CMR 32.06(2)(b) and (d)",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": true,
+    "citation": "950 CMR 32.06(2)(e); 950 CMR 32.03(3)",
+    "note": "A request received on a Saturday, Sunday, legal holiday or a day the office is unexpectedly closed is deemed received on the following business day, and the count starts with the first business day after receipt. Nothing in the statute or 950 CMR 32.00 moves a request received after hours, so the clock counts from the date received, which gives the earlier deadline. By the tenth business day the records access officer either provides the records or sends the written response that s. 10(b) requires."
+  },
+  "holidays": {
+    "citation": "G.L. c. 4, s. 7, clause Eighteenth; 950 CMR 32.02 (Business Day)",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Washington's Birthday",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Patriots' Day",
+        "month": 4,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Indigenous Peoples' Day / Columbus Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": 0,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "Massachusetts legal holidays",
+    "note": "G.L. c. 4, s. 7 (Eighteenth) lists the legal holidays and moves a date holiday that falls on a Sunday to the following day. It moves nothing for a Saturday, so a Saturday holiday closes no weekday. Evacuation Day and Bunker Hill Day are legal holidays in Suffolk County only, and the same clause requires state and municipal offices there to stay open, so they are counted as business days. The day after Thanksgiving is not a legal holiday. The state HR/CMS pay calendar for 2027 marks Independence Day on Sunday, July 4; this table follows the statute and skips Monday, July 5. A city or town that closes on another day enters it as a closure, which 950 CMR 32.02 also excludes."
+  },
+  "extension": null,
+  "events": [
+    {
+      "kind": "production timeframe",
+      "words": "no later than 15 business days after receipt for an agency, or 25 business days for a municipality, unless the requester agrees to a later date",
+      "citation": "G.L. c. 66, s. 10(b)(vi)",
+      "rule": "timeframe"
+    },
+    {
+      "kind": "extension petition",
+      "words": "a petition to the supervisor of records within 20 business days after receipt; a granted extension runs from the grant (up to 20 business days for an agency, 30 for a municipality)",
+      "citation": "G.L. c. 66, s. 10(c); 950 CMR 32.06(4)",
+      "rule": "petition"
+    }
+  ],
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "G.L. c. 66, s. 10(a)",
+      "quote": "or any segregable portion of a public record, not later than 10 business days following the receipt of the request",
+      "urls": [
+        "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:30:16.709Z",
+        "results": [
+          {
+            "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10",
+            "found": true,
+            "sha256": "cfdc676b936d7784822d382c487d32ed28b9fa4331c062b625f0b0a84051aeed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "written-response",
+      "citation": "G.L. c. 66, s. 10(b)",
+      "quote": "the agency or municipality shall inform the requestor in writing not later than 10 business days after the initial receipt of the request for public records.",
+      "urls": [
+        "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:30:16.709Z",
+        "results": [
+          {
+            "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10",
+            "found": true,
+            "sha256": "cfdc676b936d7784822d382c487d32ed28b9fa4331c062b625f0b0a84051aeed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "timeframe",
+      "citation": "G.L. c. 66, s. 10(b)(vi)",
+      "quote": "provided, that for an agency, the timeframe shall not exceed 15 business days following the initial receipt of the request for public records and for a municipality the timeframe shall not exceed 25 business days following the initial receipt of the request for public records",
+      "urls": [
+        "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:30:16.709Z",
+        "results": [
+          {
+            "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10",
+            "found": true,
+            "sha256": "cfdc676b936d7784822d382c487d32ed28b9fa4331c062b625f0b0a84051aeed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "petition",
+      "citation": "G.L. c. 66, s. 10(c)",
+      "quote": "Upon a showing of good cause, the supervisor of records may grant a single extension to an agency not to exceed 20 business days and a single extension to a municipality not to exceed 30 business days.",
+      "urls": [
+        "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:30:16.709Z",
+        "results": [
+          {
+            "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10",
+            "found": true,
+            "sha256": "cfdc676b936d7784822d382c487d32ed28b9fa4331c062b625f0b0a84051aeed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "business-day",
+      "citation": "950 CMR 32.02",
+      "quote": "Business Day. Monday through Friday. Business day does not include Saturdays, Sundays, legal holidays, or other weekdays where a custodian's office is closed unexpectedly.",
+      "urls": [
+        "https://www.mass.gov/doc/950-cmr-32-public-records-access/download"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:30:16.709Z",
+        "results": [
+          {
+            "url": "https://www.mass.gov/doc/950-cmr-32-public-records-access/download",
+            "found": true,
+            "sha256": "f150329ec4ca0c9dd70c1940fbb2cdc97996e6a4e213626bda138cf22948f7a4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "receipt",
+      "citation": "950 CMR 32.06(2)(e)",
+      "quote": "if a request is received on a Saturday, Sunday, legal holiday or day when the custodian's office is unexpectedly closed, the receipt will be deemed received on the following business day.",
+      "urls": [
+        "https://www.mass.gov/doc/950-cmr-32-public-records-access/download"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:30:16.709Z",
+        "results": [
+          {
+            "url": "https://www.mass.gov/doc/950-cmr-32-public-records-access/download",
+            "found": true,
+            "sha256": "f150329ec4ca0c9dd70c1940fbb2cdc97996e6a4e213626bda138cf22948f7a4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "computation",
+      "citation": "950 CMR 32.03(3)",
+      "quote": "the computation of time referred to in 950 CMR 32.00 shall begin with the first business day following the date of receipt of any request, regardless of form.",
+      "urls": [
+        "https://www.mass.gov/doc/950-cmr-32-public-records-access/download"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:30:16.709Z",
+        "results": [
+          {
+            "url": "https://www.mass.gov/doc/950-cmr-32-public-records-access/download",
+            "found": true,
+            "sha256": "f150329ec4ca0c9dd70c1940fbb2cdc97996e6a4e213626bda138cf22948f7a4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "G.L. c. 4, s. 7, Eighteenth",
+      "quote": "\"Legal holiday'' shall include January first, June nineteenth, July fourth, November eleventh, and Christmas Day, or the day following when any of said days occurs on Sunday, and the third Monday in January, the third Monday in February, the third Monday in April, the last Monday in May, the first Monday in September, the second Monday in October, and Thanksgiving Day.",
+      "urls": [
+        "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter4/Section7"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:30:16.709Z",
+        "results": [
+          {
+            "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter4/Section7",
+            "found": true,
+            "sha256": "e1a64cb2e235c77f691eb0cd22343eb09e867b57a99be76341c24d9b13f842a7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-suffolk",
+      "citation": "G.L. c. 4, s. 7, Eighteenth",
+      "quote": "provided, however, that all state and municipal agencies, authorities, quasi-public entities or other offices located in Suffolk county shall be open for business and appropriately staffed on Evacuation Day, on March seventeenth, and Bunker Hill Day, on June seventeenth",
+      "urls": [
+        "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter4/Section7"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:30:16.709Z",
+        "results": [
+          {
+            "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter4/Section7",
+            "found": true,
+            "sha256": "e1a64cb2e235c77f691eb0cd22343eb09e867b57a99be76341c24d9b13f842a7"
+          }
+        ]
+      }
+    }
+  ]
+}

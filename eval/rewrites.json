@@ -1,0 +1,61 @@
+{
+  "note": "Plain-language rewrites of each eval requestText, written by a fresh subagent that saw only the 8 request strings (no corpus, labels, scope or ranking rule). Generated 2026-11-14. Matched to requests by original text.",
+  "rewrites": [
+    {
+      "original": "Under KRS 61.870 to 61.884, I request all records about the online permit portal outage in September 2026, including incident notes, vendor communications, and any after-action review.",
+      "rewrites": [
+        "Hi, I'd like any records about the online permit portal going down in September 2026. That includes the incident notes, emails with the vendor, and any review done afterward.",
+        "Could you send me everything the city has on the permit portal outage from September 2026? I'm looking for internal notes on what happened, messages with the company that runs the portal, and any report written once it was fixed."
+      ]
+    },
+    {
+      "original": "Please provide records about drainage work and flooding on Elm Street since September 2026, including change orders, inspections, and invoices.",
+      "rewrites": [
+        "Please send records on the drainage work and flooding on Elm Street since September 2026, including change orders, inspection reports, and invoices.",
+        "I'm trying to get a clear picture of the flooding on Elm Street. Could I get copies of the drainage work done there since September 2026? That means change orders, inspection notes, and the bills."
+      ]
+    },
+    {
+      "original": "All records about the SecureEntry badge system vendor: the contract, service problems, credits, and quotes, September 2026 to date.",
+      "rewrites": [
+        "I'd like the contract with the SecureEntry badge vendor, plus any records of problems with their service, credits they've issued, and price quotes, from September 2026 through now.",
+        "Can you send me what the city has on the SecureEntry badge company? I want the contract, any complaints or service issues, refunds or credits, and quotes they've given, from September 2026 to today."
+      ]
+    },
+    {
+      "original": "Records about traffic signal timing on Main Street, including complaints and any changes made this fall.",
+      "rewrites": [
+        "Any records about traffic light timing on Main Street, including complaints and any timing changes made this fall.",
+        "I've been wondering why the lights on Main Street are timed the way they are. Could you send me the complaints people have filed about the signals there and any changes made to the timing this fall?"
+      ]
+    },
+    {
+      "original": "Records about GPS tracking of city snow plows: the rollout, the public map, and how long location data is kept.",
+      "rewrites": [
+        "Please send records about putting GPS trackers on city snow plows, including the rollout, the public map, and how long the location data gets stored.",
+        "I'd like to know more about the GPS tracking on the city's snow plows. Can you send over the rollout plans, info about the public map, and how long they keep the location data?"
+      ]
+    },
+    {
+      "original": "Any audit or review of city fuel card use in 2026, including statements and interviews.",
+      "rewrites": [
+        "Any audit or review of how city fuel cards were used in 2026? I'd want the card statements and interview notes too.",
+        "Has anyone checked how the city's fuel cards were being used this year? If so, I'd like the audit or review, along with the card statements and any interview notes or transcripts from it."
+      ]
+    },
+    {
+      "original": "Records about upgrading the audio and video equipment in the council chamber, including bids and streaming setup.",
+      "rewrites": [
+        "Records about upgrading the sound and video equipment in the council chamber, including bids and how the livestreaming is set up.",
+        "I'm interested in the plans to update the audio and video gear in the council chamber. Could you send the bids that came in and details on how the meetings get streamed?"
+      ]
+    },
+    {
+      "original": "Records of any ransomware exercise or backup testing done by the city's IT staff this fall.",
+      "rewrites": [
+        "Any records of ransomware drills or backup tests the city's IT team ran this fall.",
+        "Did the city's IT staff run any ransomware practice drills or test their backups this fall? If so, I'd like the records of those tests."
+      ]
+    }
+  ]
+}

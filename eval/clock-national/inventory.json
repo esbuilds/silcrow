@@ -1,0 +1,4822 @@
+{
+ "source": "https://www.openrecords.pa.gov/Appeals/DocketResults.cfm?year=2026",
+ "fetched": "2026-12-15T21:42:10.913Z",
+ "listSha256": "7bec38f43ca6e53f68973895695aae25a373afa32569ec0aac838478e0085ee4",
+ "rows": [
+  {
+   "docket": "2025-2664",
+   "agency": "City of Philadelphia Mayor's Office",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=252484",
+   "status": 200,
+   "sha256": "120c7250e3730fd921343f54679a71c5030fe032c4c0c7c8b48e8f5896190850"
+  },
+  {
+   "docket": "2025-2879",
+   "agency": "Methacton School District",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=258623",
+   "status": 200,
+   "sha256": "471851bbb58af32d9dfddae3664d9312c236d7faf5e0ba08cc034e793d7564f6"
+  },
+  {
+   "docket": "2025-3157",
+   "agency": "Penn Hills Municipality",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=235287",
+   "status": 200,
+   "sha256": "3df3811b27a7026da97db6a4046779692b40e524cd4fbd900f9eda1be43ffe7b"
+  },
+  {
+   "docket": "2025-3290",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=246095",
+   "status": 200,
+   "sha256": "36f72c70d49fee2ef7fde24e0c7dc728d19eccf78c0f70fbe89126ea22083fed"
+  },
+  {
+   "docket": "2025-3490",
+   "agency": "City of Philadelphia Fire Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=301623",
+   "status": 200,
+   "sha256": "857ec880a85f78564faa4e57b5c978ced9b4d630868ffc0fdb8bc140287c1a6d"
+  },
+  {
+   "docket": "2025-3522",
+   "agency": "Blair County Prison",
+   "county": "Blair",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=246870",
+   "status": 200,
+   "sha256": "b1388c6c55dffda1e2686345df58d7b64bbad14ed6e7ccce5fe672fa90662dcd"
+  },
+  {
+   "docket": "2025-3530",
+   "agency": "Penn Hills Municipality",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=245070",
+   "status": 200,
+   "sha256": "e119dfe056dfecb4e2705a32cf793d7b702f329028d750eefbace34c311522a1"
+  },
+  {
+   "docket": "2025-3533",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=248704",
+   "status": 200,
+   "sha256": "fdac9b52037331f30a6c7b8910e2f20b53712b3734afb369e543f83c5c8f27ea"
+  },
+  {
+   "docket": "2025-3631",
+   "agency": "Malvern Borough",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=246761",
+   "status": 200,
+   "sha256": "2a2ba05e959f051bb3e8704df21ddcc4fad76aceae011e6190c7f7c9651f7d36"
+  },
+  {
+   "docket": "2025-3632",
+   "agency": "Malvern Borough",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=250754",
+   "status": 200,
+   "sha256": "db0a03c6e553a34c053e9b78c4a755b5baa5bbcd32d5ce0cbc1d88d09c80abd0"
+  },
+  {
+   "docket": "2025-3634",
+   "agency": "Elizabeth Forward School District",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=246607",
+   "status": 200,
+   "sha256": "4e960bd4ce8e86ef360ce4806774f8a9446191f8225657ec40b9dcf39074f964"
+  },
+  {
+   "docket": "2025-3723",
+   "agency": "City of Philadelphia Police Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=246378",
+   "status": 200,
+   "sha256": "4dedbde926776766cc354715b9dd566b32f3eff1f493c3ed0e8c2438e0d22037"
+  },
+  {
+   "docket": "2025-3747",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=246464",
+   "status": 200,
+   "sha256": "057e74a3b6b01c298f16eb987b17745bc9292d2e1e2afd0aef2bb0443078a7bc"
+  },
+  {
+   "docket": "2025-3778",
+   "agency": "Octorara Area School District",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=246286",
+   "status": 200,
+   "sha256": "76b9f0443a2088216572caf68d9342cf3cfba59e0eb0dec8ff75c0172db22df3"
+  },
+  {
+   "docket": "2025-3779",
+   "agency": "Sullivan County",
+   "county": "Sullivan",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=249482",
+   "status": 200,
+   "sha256": "260f234bbc2b8bb3a0ce3195ef58fa24a78f8a1f1accee6490253972d74d71e6"
+  },
+  {
+   "docket": "2025-3781",
+   "agency": "Lower Merion Township",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=249059",
+   "status": 200,
+   "sha256": "a5f11a58be38db5a0ea0a0d17e88329006cdcd4fd641f46b0ca681712c39adcd"
+  },
+  {
+   "docket": "2025-3816",
+   "agency": "Delaware County District Attorney's Office",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=253305",
+   "status": 200,
+   "sha256": "9a3c9ddf3fe3560713cee04b4f7a53a3f8f17ab8f1eed2e46a74656be8da3f4e"
+  },
+  {
+   "docket": "2025-3817",
+   "agency": "Delaware County",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=248277",
+   "status": 200,
+   "sha256": "d279bf0f675b531644c7f80b9005e10960e19e84c343c1f28eb7ddf9172c8adc"
+  },
+  {
+   "docket": "2025-3852",
+   "agency": "Montgomery County",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=247610",
+   "status": 200,
+   "sha256": "9b9f52a107e4a4d1c7a984837f18ff640818e5411561faf24b71ed76057f8700"
+  },
+  {
+   "docket": "2025-3885",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=249787",
+   "status": 200,
+   "sha256": "dd3c30b6a89900dbde3481be0f449c1d47bf001e90b2db517e6274aa9fd2fc2a"
+  },
+  {
+   "docket": "2025-3939",
+   "agency": "River Valley School District",
+   "county": "Indiana",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=245716",
+   "status": 200,
+   "sha256": "bb2860694b71422138e30a413cc44fb81d7315102fc9af88d5370d11fe0c6af0"
+  },
+  {
+   "docket": "2025-3947",
+   "agency": "Delaware County District Attorney's Office",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=257081",
+   "status": 200,
+   "sha256": "de36260efb5a4bfc6cf07260c6486b3ae608aa8ee92860e15f912a0682a4d83a"
+  },
+  {
+   "docket": "2025-3955",
+   "agency": "Delaware County District Attorney's Office",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=257082",
+   "status": 200,
+   "sha256": "1d916e62699523f06da7a2be4653568b0cb0f1447f428414b86c4f73f33e9d00"
+  },
+  {
+   "docket": "2025-3961",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=247891",
+   "status": 200,
+   "sha256": "59f9d0f54138f0474dc90991c242f659978dc6df253e95f14c362d19c62a1c58"
+  },
+  {
+   "docket": "2025-3969",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=246700",
+   "status": 200,
+   "sha256": "37fbb8cc248c35c7ccf9dd9048d70450ef75383bd799e5349abd70ed7464c83a"
+  },
+  {
+   "docket": "2026-0012",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=246352",
+   "status": 200,
+   "sha256": "f069b1d6e7d2d03195f39770b66f185d702417538d75bdad480ca7c38686e35c"
+  },
+  {
+   "docket": "2026-0016",
+   "agency": "City of Philadelphia Law Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=269244",
+   "status": 200,
+   "sha256": "00dd29c5e7018108589f04b545757e43e696b22ede9a384229b3c0e04e0e4447"
+  },
+  {
+   "docket": "2026-0052",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=256693",
+   "status": 200,
+   "sha256": "0ebadc5e9bcab46c88f70c9cfbf5afa873c870be5d730813650445fa3b40581e"
+  },
+  {
+   "docket": "2026-0062",
+   "agency": "Hampton Township",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=247081",
+   "status": 200,
+   "sha256": "de04ec4858c9640d5190e38f672156447e5b7198fd72f71ad6c136024ae2611b"
+  },
+  {
+   "docket": "2026-0071",
+   "agency": "Wilkinsburg Borough",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=247168",
+   "status": 200,
+   "sha256": "4fdda6a0c89a7c160ffc87c692bb5ad07822db1a86dd910c2a550963616b2837"
+  },
+  {
+   "docket": "2026-0072",
+   "agency": "Lancaster County Children and Youth Services",
+   "county": "Lancaster",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=249608",
+   "status": 200,
+   "sha256": "04d2c9b3b962080333e391d7b378de98681a49809b4292fc03d80c304d071043"
+  },
+  {
+   "docket": "2026-0076",
+   "agency": "Washington County",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=250140",
+   "status": 200,
+   "sha256": "5668dd93b6dd5876948cd730d5a32e39b5ef4f1853f7030c2ee73554c3b19705"
+  },
+  {
+   "docket": "2026-0099",
+   "agency": "East Pennsboro Township",
+   "county": "Cumberland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=247621",
+   "status": 200,
+   "sha256": "21d027f0879bc27d35e87e3b3601f29a9c55e088176d17a9b28be4e4c5e2a585"
+  },
+  {
+   "docket": "2026-0100",
+   "agency": "West Jefferson Hills School District",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=247677",
+   "status": 200,
+   "sha256": "14446680f7fb84e29144805040dc01a396b4a73f4836390fde915ebfb83ef806"
+  },
+  {
+   "docket": "2026-0104",
+   "agency": "Monessen City School District",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=247847",
+   "status": 200,
+   "sha256": "fd62325ccb1a020f768bb2984988080e934853d5e708752c265016bd700f5444"
+  },
+  {
+   "docket": "2026-0121",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=248046",
+   "status": 200,
+   "sha256": "b6246c32132bfe50da055595b89ffe8673e6369989b8bd0d5736a97e0935431e"
+  },
+  {
+   "docket": "2026-0149",
+   "agency": "Wilmington Area School District",
+   "county": "Lawrence",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=248442",
+   "status": 200,
+   "sha256": "40e4c294d9cd16718c4ee29be818a2a2c45ec57135414a9ec8b4a1331a27e678"
+  },
+  {
+   "docket": "2026-0166",
+   "agency": "Mifflin County",
+   "county": "Mifflin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=253294",
+   "status": 200,
+   "sha256": "017d508822b4cbe7b2e30af2817519f246a252507d0a09a085c06c0e9b6329d3"
+  },
+  {
+   "docket": "2026-0210",
+   "agency": "Philadelphia School District",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=263639",
+   "status": 200,
+   "sha256": "6f0a88491442c68f5306638121500903df109770e269247c64ed645bcc51675d"
+  },
+  {
+   "docket": "2026-0230",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=255895",
+   "status": 200,
+   "sha256": "120072a2cafd6698bf126f4608cf2849891826386b5fa0086a48e130fe8b671f"
+  },
+  {
+   "docket": "2026-0236",
+   "agency": "Springfield Township (Delaware)",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=249771",
+   "status": 200,
+   "sha256": "8937eec72ec0d1aea80d3c5edd65d9e7a362b5c527201e83221231b28c5791ca"
+  },
+  {
+   "docket": "2026-0242",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=254346",
+   "status": 200,
+   "sha256": "8ab8a0334a7af0fcc4a2aef10427324dce92ae278af79fbb06d635e2f7b5f475"
+  },
+  {
+   "docket": "2026-0250",
+   "agency": "Pittsburgh School District",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=260538",
+   "status": 200,
+   "sha256": "c167bb1f5ad3598d5a4701994167ee0241c2a0eb6051f3bc5db9c654053f7f5e"
+  },
+  {
+   "docket": "2026-0256",
+   "agency": "York County",
+   "county": "York",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=251943",
+   "status": 200,
+   "sha256": "4ad864b7b455681eb557ac4b648ee091738e46c6567d808f315cbe4863ba328c"
+  },
+  {
+   "docket": "2026-0260",
+   "agency": "Armstrong County",
+   "county": "Armstrong",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=256069",
+   "status": 200,
+   "sha256": "d01133b218b5303f8cdaae279f52de13421faa0c0cbf95fcfeb56412f5d9c39f"
+  },
+  {
+   "docket": "2026-0261",
+   "agency": "Blair County",
+   "county": "Blair",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=254671",
+   "status": 200,
+   "sha256": "0c6de5149844ad0f5a51ed1790a8b34da23cbf4dfcbcb84bff595f07bd7e507d"
+  },
+  {
+   "docket": "2026-0262",
+   "agency": "Bradford County",
+   "county": "Bradford",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=256070",
+   "status": 200,
+   "sha256": "7abfa892080c736b92ba438577cdf71e927065732733b9867b4c92c73e045ae4"
+  },
+  {
+   "docket": "2026-0271",
+   "agency": "Lancaster County",
+   "county": "Lancaster",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=255241",
+   "status": 200,
+   "sha256": "c118c258c4a69cb3c79cf074f1109883ba823681be486f9cf28c4dbe90a12dbc"
+  },
+  {
+   "docket": "2026-0286",
+   "agency": "Greene County",
+   "county": "Greene",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=252303",
+   "status": 200,
+   "sha256": "997c2bbeb0cea5f71936966aa9c18b8773510ee7e55659bd57a03bb5ab6c3f77"
+  },
+  {
+   "docket": "2026-0293",
+   "agency": "City of Philadelphia Police Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=253756",
+   "status": 200,
+   "sha256": "d8bef8fe6299439c994cd5734a753c35badda400c9f9200ac7221f41dbd8f728"
+  },
+  {
+   "docket": "2026-0306",
+   "agency": "Briar Creek Township",
+   "county": "Columbia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=251942",
+   "status": 200,
+   "sha256": "c96d869b84b29d1088e70452e2582dcd107da975779088f77866c4215d20da08"
+  },
+  {
+   "docket": "2026-0314",
+   "agency": "Altoona Housing Authority",
+   "county": "Blair",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=250971",
+   "status": 200,
+   "sha256": "88ba229d266553c64d0f0b0347d66460b9182c2fd411f0bdb6ec63ca50a83542"
+  },
+  {
+   "docket": "2026-0317",
+   "agency": "South Coatesville Borough",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=253260",
+   "status": 200,
+   "sha256": "ba45a8f6a4fda73f9f9119d439951b2a74eaca694dfdc3b966153b6385bc44b0"
+  },
+  {
+   "docket": "2026-0342",
+   "agency": "Springfield Township (Delaware)",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=261787",
+   "status": 200,
+   "sha256": "38da81d4219a3a556a3afe8ebdb43f43c8966a980de99d6fbe7c8af571ff5362"
+  },
+  {
+   "docket": "2026-0344",
+   "agency": "City of Philadelphia Department of Licenses and Inspections",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=258796",
+   "status": 200,
+   "sha256": "8151d4dfd921a342ddaa1318839f7872e7651612a8d8f2e07d1eb913bf276ecd"
+  },
+  {
+   "docket": "2026-0345",
+   "agency": "Stowe Township",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=251051",
+   "status": 200,
+   "sha256": "7a81eaf01bcead95b9d6e6e9a84c938a20c9c21283652d6fa6b3f659449f6fa6"
+  },
+  {
+   "docket": "2026-0346",
+   "agency": "Allegheny County",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=251301",
+   "status": 200,
+   "sha256": "eb719d0e4e1f0226512ada66257ecd89c4509dcacd67117d7135553549f6e124"
+  },
+  {
+   "docket": "2026-0347",
+   "agency": "Schuylkill County",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=258793",
+   "status": 200,
+   "sha256": "3a7641082aa98381c0e17629053d4d3ff7beab4165a5016ee12b3903e775c5c0"
+  },
+  {
+   "docket": "2026-0352",
+   "agency": "Valley View School District",
+   "county": "Lackawanna",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=251067",
+   "status": 200,
+   "sha256": "b627de6f07f3d594dd6041055f12dc2403267da3370b989b1e41305bb1942090"
+  },
+  {
+   "docket": "2026-0355",
+   "agency": "Woodland Hills School District",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=251405",
+   "status": 200,
+   "sha256": "9b75da59094cba43c449adfc15956dbff49a44740f9dc0c9f3ea5179154e85da"
+  },
+  {
+   "docket": "2026-0361",
+   "agency": "Tulpehocken Township",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=253095",
+   "status": 200,
+   "sha256": "cfdac2ae01a8ec87d5f528521b96e8ce0d4acd32368c0608446bab246c128930"
+  },
+  {
+   "docket": "2026-0377",
+   "agency": "Pennsylvania Office of State Inspector General",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=251550",
+   "status": 200,
+   "sha256": "fdfc768a240f8297d64b5d756c568ae42218701cb4b0ba982f6af78c32718c60"
+  },
+  {
+   "docket": "2026-0388",
+   "agency": "Allegheny County",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=252018",
+   "status": 200,
+   "sha256": "0e2abd759a50aeaeb3259b3bf865595a3d97e876ede612f3ff8e9d225166669b"
+  },
+  {
+   "docket": "2026-0393",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=255068",
+   "status": 200,
+   "sha256": "98212caec167eca81cf4189fbf031f1d1d43b99ba200e9d11033b087091ecf0c"
+  },
+  {
+   "docket": "2026-0421",
+   "agency": "Philadelphia Housing Authority",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=255633",
+   "status": 200,
+   "sha256": "d8b33c34849674b3e4f746ef0ac772d958f9a4dd2ae448250c2f57ff7211edf2"
+  },
+  {
+   "docket": "2026-0435",
+   "agency": "Allegheny County District Attorney's Office",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=253258",
+   "status": 200,
+   "sha256": "074bba7904ee85d31979ce7bbe097eab0a25a0bc6fe0831db1bf436b618bcf20"
+  },
+  {
+   "docket": "2026-0450",
+   "agency": "Harrisburg City",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=254748",
+   "status": 200,
+   "sha256": "8b9dfe1d78c5bb3443ab22cf56ea188e65512b61a225d7a7398616fb0564b27f"
+  },
+  {
+   "docket": "2026-0454",
+   "agency": "City of Philadelphia Law Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=252533",
+   "status": 200,
+   "sha256": "fd502c98ecdd301b632c0e1c0fb0531bb1a45448d8a1f404162e0a42bb6bb920"
+  },
+  {
+   "docket": "2026-0455",
+   "agency": "Philadelphia County District Attorney's Office",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=252536",
+   "status": 200,
+   "sha256": "04d0f7bf4fbca89560ca1781bb1477546dbd3fdb8e789b5bac4976c877d84b24"
+  },
+  {
+   "docket": "2026-0457",
+   "agency": "Steelton Borough",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=252669",
+   "status": 200,
+   "sha256": "96113659f59eed6eacde264ca99bbbbd0b95212025a6c9cf6d4a0fc24e9f6328"
+  },
+  {
+   "docket": "2026-0474",
+   "agency": "West Salem Township",
+   "county": "Mercer",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=253365",
+   "status": 200,
+   "sha256": "b96485597a25e0e72df55c3a0c441b25710613b861761d5230dc1249239a4f1c"
+  },
+  {
+   "docket": "2026-0479",
+   "agency": "Steelton Borough",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=258734",
+   "status": 200,
+   "sha256": "d1a83119e7311bf437fcfadb27665e7600bd7f4baf5e3cac398943b4a95f4c9e"
+  },
+  {
+   "docket": "2026-0496",
+   "agency": "Leechburg Area School District",
+   "county": "Armstrong",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=260444",
+   "status": 200,
+   "sha256": "6d78e7d1211ba6e593a2eaa8d106ddd71205701a6d410db6e993edd7f059ff02"
+  },
+  {
+   "docket": "2026-0500",
+   "agency": "Hatboro Borough Police Department",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=253597",
+   "status": 200,
+   "sha256": "0809882d6c5b2c22d67d8f9e64ba8187a1d68c6088b318112ec7e06f0ccf1991"
+  },
+  {
+   "docket": "2026-0510",
+   "agency": "Council Rock School District",
+   "county": "Bucks",
+   "excluded": "no Final Determination file",
+   "fileUrl": null,
+   "status": null,
+   "sha256": null
+  },
+  {
+   "docket": "2026-0519",
+   "agency": "Pennsylvania Parole Board",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=256679",
+   "status": 200,
+   "sha256": "e8528eb6b0421dab0b2069097b3abf2ef5d97315511fade10f2185411ba26b6a"
+  },
+  {
+   "docket": "2026-0526",
+   "agency": "Northampton County",
+   "county": "Northampton",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=260179",
+   "status": 200,
+   "sha256": "d4250bf5968c19390b7887b4e8e21d84b3d53dfa4528b189eaa62e630128fec5"
+  },
+  {
+   "docket": "2026-0547",
+   "agency": "Aston Township",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=254686",
+   "status": 200,
+   "sha256": "dc3f63b95cc12a016427c914f1296ab8d19e06e945e121f310b6172a037ae535"
+  },
+  {
+   "docket": "2026-0560",
+   "agency": "West Jefferson Hills School District",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=254204",
+   "status": 200,
+   "sha256": "44879560680003b4bf98b75c72268c735ca2abe49e6a5c99ab95bcffb9b2ce18"
+  },
+  {
+   "docket": "2026-0578",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=255250",
+   "status": 200,
+   "sha256": "3ad1dd34cc48f07e709274a22afa98f9f8427c83410cc1488564167822fa94ad"
+  },
+  {
+   "docket": "2026-0591",
+   "agency": "Allegheny County Sheriff's Office (Allegheny)",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=264892",
+   "status": 200,
+   "sha256": "8a99044e5f19ca57b3722104ad842fd7b0298b649e1a3bb4f6fca23d635bdd3d"
+  },
+  {
+   "docket": "2026-0600",
+   "agency": "Adams County",
+   "county": "Adams",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=254815",
+   "status": 200,
+   "sha256": "07db173cc498d4fff88326c6b09f15078c34c14f2f4b3b60c8b9e0f1d4bd1a3f"
+  },
+  {
+   "docket": "2026-0605",
+   "agency": "New Stanton Borough",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=254808",
+   "status": 200,
+   "sha256": "73de185a055dcee01f5ddb734cce069b259aa7afdb35a6f160a61b345617e2ff"
+  },
+  {
+   "docket": "2026-0607",
+   "agency": "Pennsylvania Department of Conservation and Natural Resources",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=254895",
+   "status": 200,
+   "sha256": "806459628dc52c8ae2d30332f5f79e182730f1dcb7e1628681c730071c0e137e"
+  },
+  {
+   "docket": "2026-0632",
+   "agency": "Ligonier Valley School District",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=259254",
+   "status": 200,
+   "sha256": "802c7cb54080fa70ef7d38c429f0cf9786803fbf7e061ed4e576d3b9f00bc3bf"
+  },
+  {
+   "docket": "2026-0635",
+   "agency": "Curwensville Area School District",
+   "county": "Clearfield",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=258159",
+   "status": 200,
+   "sha256": "aa3ab910ab4b005826ef24fa66946710b084aa72161f691e1cfd6ceff80ff2b1"
+  },
+  {
+   "docket": "2026-0643",
+   "agency": "West Jefferson Hills School District",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=256695",
+   "status": 200,
+   "sha256": "f0abbb76b82871700cb0b8cfdfe9d44726ba61c0808b566c21ba285d153970b6"
+  },
+  {
+   "docket": "2026-0658",
+   "agency": "Tredyffrin Township Police Department",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=266669",
+   "status": 200,
+   "sha256": "e60642172ab0ad7adef3f1fcda4cd86bea7127b3489d357ef30b9852a7859628"
+  },
+  {
+   "docket": "2026-0660",
+   "agency": "Tredyffrin Township Police Department",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=266671",
+   "status": 200,
+   "sha256": "30a2e7703c3309c52d2746ff07749f2bb127483f039370bbf6b338ce3e0b679b"
+  },
+  {
+   "docket": "2026-0668",
+   "agency": "Reading Parking Authority",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=255914",
+   "status": 200,
+   "sha256": "b41f6405ef0613781bf9fcc195f421e61787147bc5844e4d1e5c7f02cc14cde1"
+  },
+  {
+   "docket": "2026-0674",
+   "agency": "Duquesne City",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=266615",
+   "status": 200,
+   "sha256": "93acbc5fc43ca2e77d30ced4eb8dd734a4229b86fe740feeda891969b56b1023"
+  },
+  {
+   "docket": "2026-0682",
+   "agency": "Pennsylvania Leadership Charter School",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=255929",
+   "status": 200,
+   "sha256": "8de94505506ce2d8feb6c69de9232abb68c4db7c81286a5ab2af6bb118f36ef1"
+  },
+  {
+   "docket": "2026-0683",
+   "agency": "Butler County Housing Authority",
+   "county": "Butler",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=255931",
+   "status": 200,
+   "sha256": "fce28661666d20cd3f2a9b40659658fa115a519b3d2328612235ead64ac245e5"
+  },
+  {
+   "docket": "2026-0713",
+   "agency": "East Union Township",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=256343",
+   "status": 200,
+   "sha256": "b790d6d572b3067b553e6d7e24bd2ccbc3fc4da4263501ba6dd416578ef891c7"
+  },
+  {
+   "docket": "2026-0722",
+   "agency": "Blairsville Borough",
+   "county": "Indiana",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=256438",
+   "status": 200,
+   "sha256": "18968cfd57d55123b8656c44bab95542141c22558f5bec5e2ddf0e52cb25e403"
+  },
+  {
+   "docket": "2026-0725",
+   "agency": "Northampton County",
+   "county": "Northampton",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=257642",
+   "status": 200,
+   "sha256": "dd7a8eeb3dbb8a846f67989e649b423b5eb0feb1d94b01f5e26a63c0f3ca5b84"
+  },
+  {
+   "docket": "2026-0752",
+   "agency": "Delaware County",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=261039",
+   "status": 200,
+   "sha256": "440847bab78d862995650968c0ae052533d58ceb781b8b7523dae157ad33d344"
+  },
+  {
+   "docket": "2026-0757",
+   "agency": "West Penn Township",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=271304",
+   "status": 200,
+   "sha256": "a57b7043865fd9d647d6c4247183535d1ca80dfb4d29755ec174184823e44643"
+  },
+  {
+   "docket": "2026-0760",
+   "agency": "New Castle City",
+   "county": "Lawrence",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=257221",
+   "status": 200,
+   "sha256": "7d03ec963904fa70e1aa7031faa3be25ac66a5d15fe5329b3819fe26cbe29eea"
+  },
+  {
+   "docket": "2026-0763",
+   "agency": "Mercersburg Water Authority",
+   "county": "Franklin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=257117",
+   "status": 200,
+   "sha256": "aa957e0965d2b6bfae7ebab5120e1ad3fde5b0e64b2dcba5992a0fc8b43118a8"
+  },
+  {
+   "docket": "2026-0769",
+   "agency": "Chester County",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=259776",
+   "status": 200,
+   "sha256": "d320428036fb2c9bfbe319c061bab609942c3bad282a6afce4dd216901fa19f2"
+  },
+  {
+   "docket": "2026-0770",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=259265",
+   "status": 200,
+   "sha256": "6de6bf6f52db9f108703b203d6aa7aedbd6134995776df27cd58317c4e50844d"
+  },
+  {
+   "docket": "2026-0776",
+   "agency": "Baldwin Borough",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=257237",
+   "status": 200,
+   "sha256": "4a9653361c0f641d31dd1ad0a311f3b3636b6ccb27bc18a440674f0acb606ede"
+  },
+  {
+   "docket": "2026-0778",
+   "agency": "Scranton School District",
+   "county": "Lackawanna",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=257239",
+   "status": 200,
+   "sha256": "85c510afbd148fa055669f68c434f3cccac055530ae5fb5784ca6f00a3387858"
+  },
+  {
+   "docket": "2026-0779",
+   "agency": "New Castle City",
+   "county": "Lawrence",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=257241",
+   "status": 200,
+   "sha256": "ac28018f3e3ef56954437d3453c40bfdd8c6b761e942d304b19ca6d9a3b63a5f"
+  },
+  {
+   "docket": "2026-0780",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=257243",
+   "status": 200,
+   "sha256": "0bad2e1b1a7b1497282f1d43610873d4c9b1528caeb22e5feafe76920bdcd066"
+  },
+  {
+   "docket": "2026-0782",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=258794",
+   "status": 200,
+   "sha256": "30563e9ef6504aa5be65bec2de3bd27d8399e91566a66623ff118e2c3956c45e"
+  },
+  {
+   "docket": "2026-0785",
+   "agency": "Harrisburg City",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=257419",
+   "status": 200,
+   "sha256": "1378be602d5389463baf440cd01c56c45cafad06a0dec8a415195da9284921d4"
+  },
+  {
+   "docket": "2026-0807",
+   "agency": "Pennsylvania Western University",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=257644",
+   "status": 200,
+   "sha256": "3abed38603de4ae865cf0615def9ad442d50bd49265ddbf644f43490640c2c15"
+  },
+  {
+   "docket": "2026-0860",
+   "agency": "Williams Township (Northampton)",
+   "county": "Northampton",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=258516",
+   "status": 200,
+   "sha256": "2167258adcc6ad88850e48dc4d9ad63bae325246a57cc2cc5eb4ec9f8cd631d0"
+  },
+  {
+   "docket": "2026-0862",
+   "agency": "Barrett Township",
+   "county": "Monroe",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=258515",
+   "status": 200,
+   "sha256": "45898c7b0a46e0ca4a44589161ce1550b054a70e4cfcda293e1df222d5da62a7"
+  },
+  {
+   "docket": "2026-0898",
+   "agency": "Salem Township (Luzerne)",
+   "county": "Luzerne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=259263",
+   "status": 200,
+   "sha256": "8ab4885c6a4ad205522f9ff9706cec02fc4a55af19a0f9552e493843be8ce764"
+  },
+  {
+   "docket": "2026-0900",
+   "agency": "Dauphin County",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=267623",
+   "status": 200,
+   "sha256": "1ec93f09da8fa38b46b2a4ff0a55c0b94469240ee5e42cda9fc170a258909e8a"
+  },
+  {
+   "docket": "2026-0907",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=266110",
+   "status": 200,
+   "sha256": "1e36790209849b3c18c131d53f9f1daee4c675d2945ffb523a73b1a0ec643bb1"
+  },
+  {
+   "docket": "2026-0926",
+   "agency": "Delaware County District Attorney's Office",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=272291",
+   "status": 200,
+   "sha256": "4457261aa0d11a0681ab06df403155ded79e70346f42e97f359769111c46b380"
+  },
+  {
+   "docket": "2026-0927",
+   "agency": "Beaver County",
+   "county": "Beaver",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=264658",
+   "status": 200,
+   "sha256": "3e6dcf776613eb2c553984aa932b16e7e2a34c9d859cea0020077c3be49544da"
+  },
+  {
+   "docket": "2026-0940",
+   "agency": "Knoch School District",
+   "county": "Butler",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=259481",
+   "status": 200,
+   "sha256": "5a7670310fef789a2969728cf2497837df2fc907a6d25142ac96f20bed025f46"
+  },
+  {
+   "docket": "2026-0941",
+   "agency": "Forks Township (Northampton)",
+   "county": "Northampton",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=264000",
+   "status": 200,
+   "sha256": "3df151630c0115c6f5195baf28abfc7ff153c409b90fa7d0e985925d7de97eac"
+  },
+  {
+   "docket": "2026-0948",
+   "agency": "Wheatfield Township",
+   "county": "Perry",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=259506",
+   "status": 200,
+   "sha256": "fc8cdb3e780651fd88e7a327b10048cebb907a206520fa64fc2be259420f08c5"
+  },
+  {
+   "docket": "2026-0949",
+   "agency": "Salem Township (Luzerne)",
+   "county": "Luzerne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=263480",
+   "status": 200,
+   "sha256": "0e16fca30077ce34af16b5a8a6f7701c3d6a6ccd8042aaf1b0e14284fea7d476"
+  },
+  {
+   "docket": "2026-0962",
+   "agency": "Darby Township",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=259836",
+   "status": 200,
+   "sha256": "c605195c1f6bd0080a1e2d470c280ad0ab9cb80a6e0260b0c826671e2216d9b7"
+  },
+  {
+   "docket": "2026-0967",
+   "agency": "Susquenita School District",
+   "county": "Perry",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=266471",
+   "status": 200,
+   "sha256": "1383b320c8fa08aa1bbdb7ae35a0a2ab35cc2f79d84a15c72b00302f356ea4a6"
+  },
+  {
+   "docket": "2026-0968",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=272045",
+   "status": 200,
+   "sha256": "4966f004442fb2027aeb6f07f9f3674acf9e6ba53539a0d684795713e6687cfb"
+  },
+  {
+   "docket": "2026-0976",
+   "agency": "Montgomery County",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=265043",
+   "status": 200,
+   "sha256": "4ad005069668b8f09c3341d0c80c699f89f96060db210d513a813b0a3b020e58"
+  },
+  {
+   "docket": "2026-0985",
+   "agency": "Westmont Hilltop School District",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=266560",
+   "status": 200,
+   "sha256": "aa1e15ff399417e45ac632bb7b0d5a5c8e333339f545c0452bbcb202185bdd3b"
+  },
+  {
+   "docket": "2026-1024",
+   "agency": "Warminster Township",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=260564",
+   "status": 200,
+   "sha256": "8913a9289bfb8107382146f2ab712b0d10e49f63f7f021c4ce0aa64db55f8143"
+  },
+  {
+   "docket": "2026-1033",
+   "agency": "Upper Dublin School District",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=263195",
+   "status": 200,
+   "sha256": "4580859cdbadee43c25853271a0dfce9e083568bec5da053a6ec52cdecd3ed4d"
+  },
+  {
+   "docket": "2026-1042",
+   "agency": "Pennsylvania Department of State",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=264080",
+   "status": 200,
+   "sha256": "a8e82699b8dfbbaac3e92330fd34b29facf7449b87343770fdd68017e88c936f"
+  },
+  {
+   "docket": "2026-1043",
+   "agency": "Montgomery County Sheriff's Office",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=264277",
+   "status": 200,
+   "sha256": "83ae4917521140041e41f8df107cc1c1bec1e842427536a33f36a85703495551"
+  },
+  {
+   "docket": "2026-1048",
+   "agency": "North Schuylkill School District",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=264002",
+   "status": 200,
+   "sha256": "cfe76b66e4405056247b114c48a6d69b3dc4d1a923c3fdbc1dfeb12bf9c8ef19"
+  },
+  {
+   "docket": "2026-1050",
+   "agency": "Mount Pocono Borough",
+   "county": "Monroe",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=267509",
+   "status": 200,
+   "sha256": "9f2495c5a20a8df8eab54cc54005dba865c519db2a89addffa6bc6c7b00c64e5"
+  },
+  {
+   "docket": "2026-1051",
+   "agency": "Mount Pocono Borough",
+   "county": "Monroe",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=267506",
+   "status": 200,
+   "sha256": "224ff8bdd63ba14a61d62b80b3e12b2e8c53cdfb9208e6122d5c624e21b3ba9e"
+  },
+  {
+   "docket": "2026-1059",
+   "agency": "Mount Joy Borough",
+   "county": "Lancaster",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=261000",
+   "status": 200,
+   "sha256": "496b77498e9d19bf1e484eb0c4d46ae1c7935fa9d2a591ca1ebcc803233fbb22"
+  },
+  {
+   "docket": "2026-1060",
+   "agency": "North Codorus Township",
+   "county": "York",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=263733",
+   "status": 200,
+   "sha256": "a67ab280ba96380abc460cd297bdb570fbf58b8a3d0b964a66d72a5ad6b16bea"
+  },
+  {
+   "docket": "2026-1065",
+   "agency": "Lorain Borough",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=261004",
+   "status": 200,
+   "sha256": "7ba30b32dfe45235687bca9317d8caaaf9d7d5125ea4393e06a1438a88325256"
+  },
+  {
+   "docket": "2026-1071",
+   "agency": "Ivyland Borough",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=261128",
+   "status": 200,
+   "sha256": "5e6d85007c7850aef12e80175ac057490882fcd927950d02ad2fac6d10682b0b"
+  },
+  {
+   "docket": "2026-1081",
+   "agency": "Pennsylvania Department of Insurance",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=261390",
+   "status": 200,
+   "sha256": "65394c050c1d10fcf61a9e6da95d13b1003e1994556a344203250aa4241ad7ec"
+  },
+  {
+   "docket": "2026-1112",
+   "agency": "Minersville Area School District",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=267543",
+   "status": 200,
+   "sha256": "97dcb5afa6dd4620e41a83692de63b17f72e7be56be5a686a82d662f9e219e45"
+  },
+  {
+   "docket": "2026-1132",
+   "agency": "Pennsylvania Parole Board",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=268084",
+   "status": 200,
+   "sha256": "1a975a8a7c61995c622a9eda6b99d4f085649d1ac21249bd0984490b4f9c785c"
+  },
+  {
+   "docket": "2026-1139",
+   "agency": "Muncy Township",
+   "county": "Lycoming",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=262324",
+   "status": 200,
+   "sha256": "9c4190b9f677a6ec09bc945e97f0c47d973d31c262a89ea28220758073177d13"
+  },
+  {
+   "docket": "2026-1181",
+   "agency": "Pennsylvania Office of State Inspector General",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=264769",
+   "status": 200,
+   "sha256": "23dee6c9f5c778f4004df576c40ad7266634cbb5366a2a78bc85afe060f4d49c"
+  },
+  {
+   "docket": "2026-1182",
+   "agency": "Pennsylvania Parole Board",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=265002",
+   "status": 200,
+   "sha256": "ce81ad3266e771f42d3e0649b3eaf37cc16acb24411273f36963a8a759277f22"
+  },
+  {
+   "docket": "2026-1183",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=264763",
+   "status": 200,
+   "sha256": "f1f3a66f9dc295f01c21deb4a7972d7eba2bb445bda365abd3be0b8452ebba7c"
+  },
+  {
+   "docket": "2026-1202",
+   "agency": "Westmoreland County Transit Authority",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=265527",
+   "status": 200,
+   "sha256": "f41f79516a7bf2479794dbc1711c35eb2aeeaeaff055629ab4cb641e05bf9b06"
+  },
+  {
+   "docket": "2026-1203",
+   "agency": "Emmaus Borough",
+   "county": "Lehigh",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=262760",
+   "status": 200,
+   "sha256": "8bdc4c4de464e8692d5d4ce7141c5e70f25a24659bef988976b9f5666d38db4b"
+  },
+  {
+   "docket": "2026-1214",
+   "agency": "West Chester Borough Police Department",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=262833",
+   "status": 200,
+   "sha256": "4274c86b5b8c68733adfaee5a5e95590dc5d5db09d915f8cd1901fefaf89cd83"
+  },
+  {
+   "docket": "2026-1217",
+   "agency": "Pennsylvania Department of General Services",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=264067",
+   "status": 200,
+   "sha256": "0cfd1972b1434aa3a75a3cc9ea93e82d6f8896b0c9c8dbf217ee42288c33ba0d"
+  },
+  {
+   "docket": "2026-1228",
+   "agency": "Tinicum Township (Delaware)",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=263414",
+   "status": 200,
+   "sha256": "104fa9df62d437f385c221a4c4b26c17084c8fe32e1bbdf0a2eb4028ec7a08a4"
+  },
+  {
+   "docket": "2026-1231",
+   "agency": "Pennsylvania Department of Health",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=263503",
+   "status": 200,
+   "sha256": "1ab7d5d7ad56edb8e1c18a5df45126ce06d861da62edea67b3ec13d15be6b143"
+  },
+  {
+   "docket": "2026-1262",
+   "agency": "Philadelphia County District Attorney's Office",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=268597",
+   "status": 200,
+   "sha256": "75e3f0862548c7759fcabe478df8e7f0d5a3ba911a45004bf93d2e33742d39f5"
+  },
+  {
+   "docket": "2026-1290",
+   "agency": "Pennsylvania Interscholastic Athletic Association (PIAA)",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=265469",
+   "status": 200,
+   "sha256": "a27f6e3e62ef49b805f592279d89fd736d5a226acee98da9c146636124ad3e68"
+  },
+  {
+   "docket": "2026-1301",
+   "agency": "Monongahela City",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=264180",
+   "status": 200,
+   "sha256": "c46e83fc1741af2605af44307c0e0a10d80eb342340c0f5b4937711d6972690d"
+  },
+  {
+   "docket": "2026-1346",
+   "agency": "City of Philadelphia Police Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=277142",
+   "status": 200,
+   "sha256": "410be20418c2497199a1896b0f64926c96bdf07d7cb90a3169c92b2e7db398dd"
+  },
+  {
+   "docket": "2026-1357",
+   "agency": "Johnstown City",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=264998",
+   "status": 200,
+   "sha256": "9d75bdf5b77bbdcd7d199c03a2bdcad1ec0a94a29acea4bc44d9e68cb6c64289"
+  },
+  {
+   "docket": "2026-1375",
+   "agency": "Tuscarora Township (Juniata)",
+   "county": "Juniata",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=265281",
+   "status": 200,
+   "sha256": "e05363d94f3fd68bb436c2b6e6742ddecd8a4cddbeee30d9ca4f7eac26d0055c"
+  },
+  {
+   "docket": "2026-1383",
+   "agency": "North East Township",
+   "county": "Erie",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=267984",
+   "status": 200,
+   "sha256": "f2cc65d09e4d86fe071913b4fd0beeb01ef9c0e83911976b727d4b3e633456ca"
+  },
+  {
+   "docket": "2026-1384",
+   "agency": "Apollo Borough",
+   "county": "Armstrong",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=265337",
+   "status": 200,
+   "sha256": "34f2e6fe4995cba8764f374baba5ef97c92d7f861aced0734f214ffe07470c56"
+  },
+  {
+   "docket": "2026-1391",
+   "agency": "Scranton School District",
+   "county": "Lackawanna",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=265913",
+   "status": 200,
+   "sha256": "eced02078e27cba136e153954f94aa1e24d1c49b376603c610003db87acdc44c"
+  },
+  {
+   "docket": "2026-1402",
+   "agency": "Johnstown City",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=265476",
+   "status": 200,
+   "sha256": "2e2dd3c9fd94b15c1f5ad1119bf04c8b5021c0aa6a6e2fafeb1373df0e0ff3ab"
+  },
+  {
+   "docket": "2026-1441",
+   "agency": "Third District Volunteer Fire Company",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=265968",
+   "status": 200,
+   "sha256": "165ac98d39631d752531d4384dc3294518eca31d954004f578422c3e72139f84"
+  },
+  {
+   "docket": "2026-1466",
+   "agency": "Pennsylvania Parole Board",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=267344",
+   "status": 200,
+   "sha256": "964a14dbee9980d39d73bfff75fd93aba347607b141c6317f86f353839cadc57"
+  },
+  {
+   "docket": "2026-1472",
+   "agency": "Delaware County District Attorney's Office",
+   "county": "Delaware",
+   "excluded": "no Final Determination file",
+   "fileUrl": null,
+   "status": null,
+   "sha256": null
+  },
+  {
+   "docket": "2026-1473",
+   "agency": "Pennsylvania Department of Human Services",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=277690",
+   "status": 200,
+   "sha256": "98cc4173ae1b11b98f46dd8ecb1fb62336c7e8603746c18ffc53cc5c943c0a2d"
+  },
+  {
+   "docket": "2026-1474",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=278237",
+   "status": 200,
+   "sha256": "ac37209ab121e8625127c0136b9612997582e1be8648f21567eb8c06cf1b6881"
+  },
+  {
+   "docket": "2026-1496",
+   "agency": "Schuylkill County",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=266948",
+   "status": 200,
+   "sha256": "aa795617ceaf9c994f77c4b3f47e77981058d98fe459dbbc7217c2b62a6b5f2a"
+  },
+  {
+   "docket": "2026-1505",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=271008",
+   "status": 200,
+   "sha256": "3b24c451f6d88c700b01d57dce1b591e819c288a794bf388e8d0ebda21bf0352"
+  },
+  {
+   "docket": "2026-1539",
+   "agency": "City of Philadelphia Police Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=272290",
+   "status": 200,
+   "sha256": "874d7d345cbc6cbb8da29113631d4d32d99e3c812ad4f923bf7fd07e7c415e1b"
+  },
+  {
+   "docket": "2026-1542",
+   "agency": "Forest City Borough",
+   "county": "Susquehanna",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=269921",
+   "status": 200,
+   "sha256": "e9fa188642c88e6fdaa2428490f8ab3e0062d786bacb976a37308c7e2823eb70"
+  },
+  {
+   "docket": "2026-1546",
+   "agency": "Fayette County District Attorney's Office",
+   "county": "Fayette",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=267773",
+   "status": 200,
+   "sha256": "adb90a2b52d3573b6a21b7e210b5561cabe5c3955b1c616bf9c530d85ecda954"
+  },
+  {
+   "docket": "2026-1551",
+   "agency": "Johnstown City",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=269938",
+   "status": 200,
+   "sha256": "8e31ef3f66103413b08f437d522510b7b2c170d936abf0ac271f7ef1adddeb75"
+  },
+  {
+   "docket": "2026-1564",
+   "agency": "Delaware County District Attorney's Office",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=272294",
+   "status": 200,
+   "sha256": "a07f20d8e9227d68d9930ab78cb78aab4999820f123328e844eeaebdaf4c3f2f"
+  },
+  {
+   "docket": "2026-1565",
+   "agency": "City of Philadelphia Law Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=276503",
+   "status": 200,
+   "sha256": "25518e0c0d74e9d85a8d4850324cd7daba06108256e021f9a9e111ebdaaea947"
+  },
+  {
+   "docket": "2026-1622",
+   "agency": "Whitpain Township",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=280860",
+   "status": 200,
+   "sha256": "fe1eebbddcc2fae54490df442f45aaadf18cdd5b3be878ea41fee9d8ffa81d78"
+  },
+  {
+   "docket": "2026-1625",
+   "agency": "Pennsylvania Office of Administration (Commonwealth)",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=269331",
+   "status": 200,
+   "sha256": "18f7ac553df726948e8196e5329cec625695ae7e5f6984cc19056159e853190e"
+  },
+  {
+   "docket": "2026-1655",
+   "agency": "Allegheny County",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=269344",
+   "status": 200,
+   "sha256": "87f96712dc8a38c7edb1aa154c7e2532f12e2dfac110da8dd36368f13462e6ce"
+  },
+  {
+   "docket": "2026-1656",
+   "agency": "Mayfield Borough",
+   "county": "Lackawanna",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=269345",
+   "status": 200,
+   "sha256": "75d1e6c19eac35c41bb451f80da9c8d13c869749a1039d5efc6b93cc75d7e262"
+  },
+  {
+   "docket": "2026-1677",
+   "agency": "Blair County Sanitary Administrative Committee",
+   "county": "Blair",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=269617",
+   "status": 200,
+   "sha256": "a31c6ba0c8e39b93ac0fd4a30506479a2257e6f96094bedcf9505e73504e5848"
+  },
+  {
+   "docket": "2026-1683",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=272395",
+   "status": 200,
+   "sha256": "96e4abd01dbcf49a6d3367e29721e2deb23c3ab22a1f2cf68685d7c5bcfb371d"
+  },
+  {
+   "docket": "2026-1703",
+   "agency": "Robesonia Borough",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=269843",
+   "status": 200,
+   "sha256": "0feecacaa461b5627b07b0bb25045198331e4de06e8436b0c80f292b0cc0db20"
+  },
+  {
+   "docket": "2026-1708",
+   "agency": "Robesonia Borough",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=269878",
+   "status": 200,
+   "sha256": "b56993b8c56bb30005f3dbe74dbc7aea9ec49ee6607475eddac25e858d571d6c"
+  },
+  {
+   "docket": "2026-1709",
+   "agency": "Delaware County District Attorney's Office",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=281356",
+   "status": 200,
+   "sha256": "10fecba5a10d9fae38843b48ef008006ea6b5e0f6e1980374b56e83be2c3bec0"
+  },
+  {
+   "docket": "2026-1713",
+   "agency": "City of Philadelphia Department of Prisons",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=270002",
+   "status": 200,
+   "sha256": "5f8df67b7ff47e8af8d82291938def995adbea230cae5e19d83665442be757b6"
+  },
+  {
+   "docket": "2026-1714",
+   "agency": "Cumberland Valley School District",
+   "county": "Cumberland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=270030",
+   "status": 200,
+   "sha256": "046c41a8f8dd428e6c763240addb1155d139da4cdf69cf7b1ec733ea6e361df6"
+  },
+  {
+   "docket": "2026-1720",
+   "agency": "Blair County Sanitary Administrative Committee",
+   "county": "Blair",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=270019",
+   "status": 200,
+   "sha256": "2d6d5d16e30fdee5550ed1f5f5a3af97626ab7f2b2c834c5c2c849baa44668a9"
+  },
+  {
+   "docket": "2026-1758",
+   "agency": "Montgomery County District Attorney's Office",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=273068",
+   "status": 200,
+   "sha256": "28e8c5661e6f1c4b6dd9dfaa0d5d3f0d04c134ccb615011aed0b155b22ea60af"
+  },
+  {
+   "docket": "2026-1759",
+   "agency": "New Garden Township",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=270876",
+   "status": 200,
+   "sha256": "9e5f55ddc4c0681f60daead12e0b6d77fb410890bca5603b0c37e2a764f6e60e"
+  },
+  {
+   "docket": "2026-1767",
+   "agency": "Forest Hills Borough",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=275645",
+   "status": 200,
+   "sha256": "e619758376e36de11298ff7e471ccd5e903d69a83e6e1c8133baf3f4122b6825"
+  },
+  {
+   "docket": "2026-1786",
+   "agency": "Philadelphia School District",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=271236",
+   "status": 200,
+   "sha256": "7f0b5fc07b295a139fd34588db17f94f7873d3999ccdcbf4b8c9490330d6e4de"
+  },
+  {
+   "docket": "2026-1797",
+   "agency": "Hatboro Borough",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=273716",
+   "status": 200,
+   "sha256": "946aa60b9f558e561c875c032a283e56d18ffc620813830741cb9b95b37f9f53"
+  },
+  {
+   "docket": "2026-1798",
+   "agency": "Pittsburgh Water and Sewer Authority",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=271452",
+   "status": 200,
+   "sha256": "431b61290321b54fac1a7e967ad236f1bb13b404d70b0a155c5bd3e57e32cdc3"
+  },
+  {
+   "docket": "2026-1799",
+   "agency": "Steelton Borough",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=271454",
+   "status": 200,
+   "sha256": "e2593a06327687178f4fbf9ea9d71385868f9091c78f6c0a67107c344993f852"
+  },
+  {
+   "docket": "2026-1802",
+   "agency": "Delaware County Housing Authority",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=275707",
+   "status": 200,
+   "sha256": "e88599fe3108f4dd9a4eaf13461b7e775d53e11da51e8cc7eb0a414d19511ecc"
+  },
+  {
+   "docket": "2026-1818",
+   "agency": "Pottstown Borough",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=271718",
+   "status": 200,
+   "sha256": "89a6e428558da1cbd18ea76e8c47d227aadca84d53a96320b304c34ca2cc3733"
+  },
+  {
+   "docket": "2026-1847",
+   "agency": "Lower Providence Township",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=274153",
+   "status": 200,
+   "sha256": "d6b0578bb06d8630a3c7d4b039b959eefa8958cd7fa5fba299c422df6e0d2efe"
+  },
+  {
+   "docket": "2026-1867",
+   "agency": "McDonald Police Department",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=276695",
+   "status": 200,
+   "sha256": "d3fc98e86d36b9857ebea43fcf378a475cb03614e7ff1d095967c723e596a2b3"
+  },
+  {
+   "docket": "2026-1870",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=272433",
+   "status": 200,
+   "sha256": "9157c6a1e5f0dda628c765be021f2b37bc10efb951eec8327cf415da4e52575b"
+  },
+  {
+   "docket": "2026-1896",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=284926",
+   "status": 200,
+   "sha256": "1911fa4847b664e85d09ad188e1bc59495dc520d6efbda6f50410c337b6bb7da"
+  },
+  {
+   "docket": "2026-1902",
+   "agency": "Elizabeth Township (Allegheny)",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=272865",
+   "status": 200,
+   "sha256": "337c84f752e9f62beeae41e46f1e69b393b1bb0995cc80f0d971e07911be60c1"
+  },
+  {
+   "docket": "2026-1924",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=274998",
+   "status": 200,
+   "sha256": "a48ec3af862e510fc4bfe23bc08c23b9abaa9035c1dcec36d742df7c33d1dca7"
+  },
+  {
+   "docket": "2026-1969",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=274237",
+   "status": 200,
+   "sha256": "925a3ac50b57f31d90f6ead225f43b6ca5f7790cc40e3b308d16fe8e0831aca0"
+  },
+  {
+   "docket": "2026-1972",
+   "agency": "Clinton Township (Wayne)",
+   "county": "Wayne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=273670",
+   "status": 200,
+   "sha256": "f7189b2a650b1ffb30d677b2ea80a653e4da9d77ab90fb84268f4506557f9689"
+  },
+  {
+   "docket": "2026-1989",
+   "agency": "Phoenixville Area School District",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=274860",
+   "status": 200,
+   "sha256": "945b76c5b9dc0b1c3571e4fea42cea65cbb614b5990b98a20c90e6c3b65a6a82"
+  },
+  {
+   "docket": "2026-1993",
+   "agency": "Justus Volunteer Fire Company",
+   "county": "Lackawanna",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=275154",
+   "status": 200,
+   "sha256": "4ade2a17afc772ce6f5ab589fd13cf4d241aec97ed75ef08d59d5c68ab270e32"
+  },
+  {
+   "docket": "2026-2001",
+   "agency": "Philadelphia County District Attorney's Office",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=275971",
+   "status": 200,
+   "sha256": "483b541dc5f503df70e15f83b505bba4d3eee194a93dbea501cc932f95fc1279"
+  },
+  {
+   "docket": "2026-2004",
+   "agency": "Cameron County School District",
+   "county": "Cameron",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=273849",
+   "status": 200,
+   "sha256": "cc65c1059d37b64b657ee7285da3dbe6ed062f73bf8ee74d0aa990a51ab95389"
+  },
+  {
+   "docket": "2026-2006",
+   "agency": "Farrell City",
+   "county": "Mercer",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=274114",
+   "status": 200,
+   "sha256": "87633fca79e7ff417c60d863f4bb4511bdf1d88e1ed95ec9519fd07904b83a36"
+  },
+  {
+   "docket": "2026-2027",
+   "agency": "Allentown City",
+   "county": "Lehigh",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=275007",
+   "status": 200,
+   "sha256": "3a4d3a7539ad16701ee671b4e75bdd1f8c2dd0b8d2978cd3ae27f5442a51f4c1"
+  },
+  {
+   "docket": "2026-2035",
+   "agency": "Apollo Borough",
+   "county": "Armstrong",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=275262",
+   "status": 200,
+   "sha256": "c02d9abe55e52f8f39906b0eda5b309e9c9a219e1f0ade8aecf3e20b02a5f942"
+  },
+  {
+   "docket": "2026-2044",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=279022",
+   "status": 200,
+   "sha256": "a8da9c53ee2a08a8fe02834374b3812833669c1dbf32c019998792b69e6b04c0"
+  },
+  {
+   "docket": "2026-2056",
+   "agency": "Modena Borough",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=275637",
+   "status": 200,
+   "sha256": "f83207bec11de489f42cc717e5cd0fba44f946aa9adb65c8937b39ece9c67ca5"
+  },
+  {
+   "docket": "2026-2057",
+   "agency": "Modena Borough",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=275711",
+   "status": 200,
+   "sha256": "698ce7308fad1282e29f8634096d6891eed7330b024dd0e6c7a8b3dc66c083da"
+  },
+  {
+   "docket": "2026-2070",
+   "agency": "Big Spring School District",
+   "county": "Cumberland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=275391",
+   "status": 200,
+   "sha256": "adba2e4d784eb8ac0954a5e2e4d2bf1a10d22935f086a3081ec956ee538f81b4"
+  },
+  {
+   "docket": "2026-2087",
+   "agency": "Montgomery County District Attorney's Office",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=275421",
+   "status": 200,
+   "sha256": "8db1a8412a0424ddd0bcbeb9c9ff8733a49b485ff4d0a7c4a66d9b187b30cc31"
+  },
+  {
+   "docket": "2026-2119",
+   "agency": "Monongahela City Police Department",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=275885",
+   "status": 200,
+   "sha256": "08529fdfb38bedf5647c274bfbc7e62c6675089fe9384fac248932055384982d"
+  },
+  {
+   "docket": "2026-2124",
+   "agency": "Union Township (Adams)",
+   "county": "Adams",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=288203",
+   "status": 200,
+   "sha256": "9c7c5ce9478fd821387deeb1b6ad4fddcd9d27b27fa23800147d943e3d609ad7"
+  },
+  {
+   "docket": "2026-2126",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=280928",
+   "status": 200,
+   "sha256": "8052b949f883fe23e2556fd2aa1d2ef164a12c87aa59bbbc14b739ab99dec981"
+  },
+  {
+   "docket": "2026-2135",
+   "agency": "Lancaster City",
+   "county": "Lancaster",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=280538",
+   "status": 200,
+   "sha256": "f8226e0607af79546a7f97327339052aa0b62f9ed332aa08de01380000ccb42e"
+  },
+  {
+   "docket": "2026-2137",
+   "agency": "Pennsylvania Department of State",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=275987",
+   "status": 200,
+   "sha256": "1454e348574ac15da9b58743a3ebf13c5594ad7aef4fcf3c8edee777b831d84f"
+  },
+  {
+   "docket": "2026-2150",
+   "agency": "Pennsylvania Department of Health",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=280588",
+   "status": 200,
+   "sha256": "fdf508de20e838b3098c03fdda9fd3e8ffdeebabdbc25a38b32d624ad21758fb"
+  },
+  {
+   "docket": "2026-2153",
+   "agency": "East Stroudsburg Area School District",
+   "county": "Monroe",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=276288",
+   "status": 200,
+   "sha256": "ba167943a38ab1f5a7a06f28df1880946fa960cfe18301bdd09d5c68cc173ace"
+  },
+  {
+   "docket": "2026-2164",
+   "agency": "Columbia-Montour Area Vocational Technical School",
+   "county": "Columbia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=276387",
+   "status": 200,
+   "sha256": "3f155b945279a73ffe32d49e69a66ebf1d1e81eb84ee53a7cdc523f2b48842e3"
+  },
+  {
+   "docket": "2026-2166",
+   "agency": "Yeadon Borough",
+   "county": "Delaware",
+   "excluded": "seen while choosing the source",
+   "fileUrl": null,
+   "status": null,
+   "sha256": null
+  },
+  {
+   "docket": "2026-2167",
+   "agency": "Yeadon Borough",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=276292",
+   "status": 200,
+   "sha256": "8fa098866444b73e66df09fb21fa11e415944f47e493e8b5589e7cae4b554031"
+  },
+  {
+   "docket": "2026-2172",
+   "agency": "Hellertown Borough",
+   "county": "Northampton",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=276418",
+   "status": 200,
+   "sha256": "8215f759b3b44a8de88c53ccb9913fd02461d97ebb16886bee196d611b3881b2"
+  },
+  {
+   "docket": "2026-2199",
+   "agency": "Johnstown City",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=277895",
+   "status": 200,
+   "sha256": "7bb076e8f8a9d1c0ba1e0fa0458f9394e3325696c591f6a89c76bf46c98f8462"
+  },
+  {
+   "docket": "2026-2215",
+   "agency": "Homestead Borough",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=276981",
+   "status": 200,
+   "sha256": "320534918519b66bda5da4f937ef142e4f81d481e45973622b556623619bb827"
+  },
+  {
+   "docket": "2026-2226",
+   "agency": "East Stroudsburg Area School District",
+   "county": "Monroe",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=277119",
+   "status": 200,
+   "sha256": "acd45d442ca7aabf4a75431bb497e190ba66c7b88ab91f5484cf3b7814347290"
+  },
+  {
+   "docket": "2026-2227",
+   "agency": "East Stroudsburg Area School District",
+   "county": "Monroe",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=277120",
+   "status": 200,
+   "sha256": "f83ecb47ef239788d835e6f0db419024d08aa5f4bfc1a9e3774b51a60e2eab8d"
+  },
+  {
+   "docket": "2026-2228",
+   "agency": "East Stroudsburg Area School District",
+   "county": "Monroe",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=277121",
+   "status": 200,
+   "sha256": "f83ecb47ef239788d835e6f0db419024d08aa5f4bfc1a9e3774b51a60e2eab8d"
+  },
+  {
+   "docket": "2026-2247",
+   "agency": "New Castle City",
+   "county": "Lawrence",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=282887",
+   "status": 200,
+   "sha256": "6c971a0eae889a5593c483e74b6c0627afcddd6e8acc6ac156a86286c683e9ab"
+  },
+  {
+   "docket": "2026-2274",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=280251",
+   "status": 200,
+   "sha256": "b7019e2e9b52dca7ef36bb829e41804cfca7304729ae5499c55adb757d378d57"
+  },
+  {
+   "docket": "2026-2281",
+   "agency": "Dublin Borough",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=277911",
+   "status": 200,
+   "sha256": "e6123cdfda708173ef960a0c1190f95c8cbe1c4fd9fcfc6520722e7d9a7ab732"
+  },
+  {
+   "docket": "2026-2319",
+   "agency": "St. Marys City",
+   "county": "Elk",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=278951",
+   "status": 200,
+   "sha256": "a4619cc1fdf9b791e09c2ccd7c5491d8c78449587afb39e9e920b5fc89e614b3"
+  },
+  {
+   "docket": "2026-2331",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=282146",
+   "status": 200,
+   "sha256": "9498efbe4d4e4ad3ae100bcc1a56e489ca80c2e1379a9cb53ad1bad751357709"
+  },
+  {
+   "docket": "2026-2332",
+   "agency": "Westmoreland County",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=282148",
+   "status": 200,
+   "sha256": "eb356f997c369e35b95fe9ed958d10a9008e60b53db8f00d90cb91c04bbde61f"
+  },
+  {
+   "docket": "2026-2335",
+   "agency": "East Stroudsburg Area School District",
+   "county": "Monroe",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=279451",
+   "status": 200,
+   "sha256": "270536194912dc5d1c0db945373288aff721d514ba6063737300dbec3866aca8"
+  },
+  {
+   "docket": "2026-2337",
+   "agency": "Columbia-Montour Area Vocational Technical School",
+   "county": "Columbia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=278632",
+   "status": 200,
+   "sha256": "8fd34e8636d2f3c88b12a6b4d2fab262b1d51761db17bd1a056514f9fdee35e2"
+  },
+  {
+   "docket": "2026-2342",
+   "agency": "Delaware County Park Police",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=289351",
+   "status": 200,
+   "sha256": "51e8b2764d1703f8162f76c3e3caa6db130efccecf2d5db2c972bfcb0889fcce"
+  },
+  {
+   "docket": "2026-2356",
+   "agency": "Big Spring School District",
+   "county": "Cumberland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=281920",
+   "status": 200,
+   "sha256": "286bedc941455dee4c7845ad0f98d774b873d8f4d67b7b5641cd8b7b08c8fb8f"
+  },
+  {
+   "docket": "2026-2357",
+   "agency": "Big Spring School District",
+   "county": "Cumberland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=281925",
+   "status": 200,
+   "sha256": "b3d595c2cdf7da3d0451e1225604716cdd8aeba602ae52d2121cac492a3f6454"
+  },
+  {
+   "docket": "2026-2371",
+   "agency": "East Pikeland Township Police Department",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=279436",
+   "status": 200,
+   "sha256": "add0976d2f3ae1fe3d496bc0505d0376efa82f81aa473b7052a0a05ab16f29aa"
+  },
+  {
+   "docket": "2026-2372",
+   "agency": "Manheim Township (Lancaster)",
+   "county": "Lancaster",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=279443",
+   "status": 200,
+   "sha256": "50d60bd162a24dff1ab5e439049ccc6e76845e217f265a097c0e0daffbc1668a"
+  },
+  {
+   "docket": "2026-2378",
+   "agency": "Big Spring School District",
+   "county": "Cumberland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=279514",
+   "status": 200,
+   "sha256": "b9ad32605c71b2b2a0a70f20b751b0d7167a819b99be728615280d0d0fbc1958"
+  },
+  {
+   "docket": "2026-2386",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=283901",
+   "status": 200,
+   "sha256": "09dbee4d5da880d176b2082e14a57a5cda80e88d390f757a3d276968c3f0e71b"
+  },
+  {
+   "docket": "2026-2395",
+   "agency": "Big Spring School District",
+   "county": "Cumberland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=283835",
+   "status": 200,
+   "sha256": "684d820545c47e2f1990a5b8e944aa0c439f4f6f4f50cdba7b7ad28fa9d00462"
+  },
+  {
+   "docket": "2026-2412",
+   "agency": "St. Marys City",
+   "county": "Elk",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=284122",
+   "status": 200,
+   "sha256": "843fd0e21001634b60991ef0acd24b060b60a98dc36d7888e558aee5b27a73d1"
+  },
+  {
+   "docket": "2026-2420",
+   "agency": "West Wheatfield Township",
+   "county": "Indiana",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=282695",
+   "status": 200,
+   "sha256": "2090705ca52fd5c73c05cbf9fb91b8ff3ee1268705f8979936e5cb3f77d8df23"
+  },
+  {
+   "docket": "2026-2440",
+   "agency": "Pennsylvania Department of Health",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=295679",
+   "status": 200,
+   "sha256": "5bbedba42f95eaeded81ed9c23bb39895d275682c67bd842e964592eee862969"
+  },
+  {
+   "docket": "2026-2448",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=279904",
+   "status": 200,
+   "sha256": "0dc0f98d9ebf1f325e22e341ee471dda075dd27d7694a9d3c9ff407f0d0ce92b"
+  },
+  {
+   "docket": "2026-2451",
+   "agency": "Leechburg Borough",
+   "county": "Armstrong",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=279919",
+   "status": 200,
+   "sha256": "8ee03568214b450ae62dfd8ea5c75580c047896adcf6e2dbf3a228d4713d9f40"
+  },
+  {
+   "docket": "2026-2458",
+   "agency": "Swarthmore Borough",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=281548",
+   "status": 200,
+   "sha256": "f6d2c1d3f3db3a3c0f9cee83436b21d762ce2314d8318536d2fd433d528a0a20"
+  },
+  {
+   "docket": "2026-2468",
+   "agency": "Franklin County",
+   "county": "Franklin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=286974",
+   "status": 200,
+   "sha256": "65b65c007c7f0bdbde378dbb3ed517214989fe4014b24835b6f172a9be437a9b"
+  },
+  {
+   "docket": "2026-2469",
+   "agency": "Danville Borough Police Department",
+   "county": "Montour",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=286973",
+   "status": 200,
+   "sha256": "26b398808250de0347e137aa74f4324dfdcd46d1456d8bacbb6f379e3646ff2c"
+  },
+  {
+   "docket": "2026-2475",
+   "agency": "Mahoning Township (Lawrence)",
+   "county": "Lawrence",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=285210",
+   "status": 200,
+   "sha256": "e2d57fc9b599c2dffefa8af14213f83df22200124e8ba87403c215c412c195db"
+  },
+  {
+   "docket": "2026-2479",
+   "agency": "Raccoon Township Police Department",
+   "county": "Beaver",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=286681",
+   "status": 200,
+   "sha256": "636c811649e9f45fb0f14dfa25b15db4e21e71c78a3104ace44f5e9283199b17"
+  },
+  {
+   "docket": "2026-2481",
+   "agency": "Salem Township Police Department",
+   "county": "Luzerne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=284465",
+   "status": 200,
+   "sha256": "4d3461f5802a98fdf9b28327e34f04594def9449b28d8b77d3437f624b96dde9"
+  },
+  {
+   "docket": "2026-2495",
+   "agency": "Pennsylvania Department of Environmental Protection",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=280857",
+   "status": 200,
+   "sha256": "22b26f69e7278598c921644c13bfeb1889f98661573b5a1ba46f0b02ea4cccfa"
+  },
+  {
+   "docket": "2026-2507",
+   "agency": "Clifton Heights Borough",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=280841",
+   "status": 200,
+   "sha256": "3dd499a667b62a4ede4d261fcc1bade966a992ad2f38d77aaa8cf36dd38210e2"
+  },
+  {
+   "docket": "2026-2514",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=280850",
+   "status": 200,
+   "sha256": "d33aba2e70473290479b6587f1f4cd8a8a10e4b7691ce49372e13e88a9e0c322"
+  },
+  {
+   "docket": "2026-2524",
+   "agency": "Reading School District",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=280977",
+   "status": 200,
+   "sha256": "ecba255049cb73397a7e024e68cbc45024aa9209b283d4108d3b32b05c96ca5c"
+  },
+  {
+   "docket": "2026-2581",
+   "agency": "Montgomery County",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=281779",
+   "status": 200,
+   "sha256": "07d09f7d8642771713a11aaa22e37368e1e541468e90a1aecb7846b6340ed3d4"
+  },
+  {
+   "docket": "2026-2594",
+   "agency": "Johnstown City",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=296751",
+   "status": 200,
+   "sha256": "9658f37ee28827b490c99288ada916524df0dec4e724ee69ebe144b5a77d9f12"
+  },
+  {
+   "docket": "2026-2599",
+   "agency": "Blacklick Township",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=282142",
+   "status": 200,
+   "sha256": "d532548b2284ad1cbfb30b969f3db6f0d9e55d5b4a1c913fe2765ea6a92f39d4"
+  },
+  {
+   "docket": "2026-2602",
+   "agency": "Millville Area School District",
+   "county": "Columbia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=282144",
+   "status": 200,
+   "sha256": "a3c54f31bacbdad18e77cf13f3129022e37bc86b7974cc80efecdd32a086b621"
+  },
+  {
+   "docket": "2026-2609",
+   "agency": "Curran-Fromhold Correctional Facility",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=287945",
+   "status": 200,
+   "sha256": "b2bb2766cf189d756c53519201672fb0f176961317081ef84115497d0d35d7a0"
+  },
+  {
+   "docket": "2026-2613",
+   "agency": "Cumberland County",
+   "county": "Cumberland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=285199",
+   "status": 200,
+   "sha256": "4d8e1d77bbaaf3faaa2d8698ad394913d50c9935e0fe446d5c93052a9099174e"
+  },
+  {
+   "docket": "2026-2615",
+   "agency": "Berks County Conservation District",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=282243",
+   "status": 200,
+   "sha256": "8aeeaced9816007b1c50661936d59da33b7de654ec35c97319261a6b39da4e7b"
+  },
+  {
+   "docket": "2026-2633",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=286855",
+   "status": 200,
+   "sha256": "99da4f4cdb6d89d5d233d0f419e1485458e3393d1d54162bcd63a79a790852b0"
+  },
+  {
+   "docket": "2026-2644",
+   "agency": "East Stroudsburg Area School District",
+   "county": "Monroe",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=282892",
+   "status": 200,
+   "sha256": "6ced53ac8b4eb910267a18f69dc482c90887e31a31e25c7a2ce0448ec0c67235"
+  },
+  {
+   "docket": "2026-2645",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=285762",
+   "status": 200,
+   "sha256": "54d2ce0a54c8e5c03e0ef2dd5d1d9f80992c0e422b454bb33f0301157b3dc736"
+  },
+  {
+   "docket": "2026-2650",
+   "agency": "Northampton County Housing Authority",
+   "county": "Northampton",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=288665",
+   "status": 200,
+   "sha256": "d9154898166ef6da7a0ad4940cefc157b28e224fcaec24f9e1102d3aad0ce3eb"
+  },
+  {
+   "docket": "2026-2681",
+   "agency": "Edinboro Borough",
+   "county": "Erie",
+   "excluded": "no Final Determination file",
+   "fileUrl": null,
+   "status": null,
+   "sha256": null
+  },
+  {
+   "docket": "2026-2693",
+   "agency": "Highlands School District",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=283624",
+   "status": 200,
+   "sha256": "14bf7e2b03a87c810f521df28dd30b175886eb9619f63a825a353c25977837a9"
+  },
+  {
+   "docket": "2026-2694",
+   "agency": "Highlands School District",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=283625",
+   "status": 200,
+   "sha256": "80750a3150a66eb6bd3fea4a0d7678dc625f9734cc9d66c580c5b4a14f6dface"
+  },
+  {
+   "docket": "2026-2720",
+   "agency": "Allegheny County",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=299570",
+   "status": 200,
+   "sha256": "472e21fca4fdb00b26f7ca1b46b76bd409b9a641149f645e7ff93986546ede55"
+  },
+  {
+   "docket": "2026-2726",
+   "agency": "Chester County",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=287884",
+   "status": 200,
+   "sha256": "2ff3a0a17421050e075fae8c6953e2936076afb531e99b8f47fb158a7248e656"
+  },
+  {
+   "docket": "2026-2728",
+   "agency": "East Union Township",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=284078",
+   "status": 200,
+   "sha256": "0bd046fb523555227c455ab01b3c41dde02e48f293e991bf6dddc928ec4717fd"
+  },
+  {
+   "docket": "2026-2729",
+   "agency": "East Union Township",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=284079",
+   "status": 200,
+   "sha256": "0bd046fb523555227c455ab01b3c41dde02e48f293e991bf6dddc928ec4717fd"
+  },
+  {
+   "docket": "2026-2730",
+   "agency": "East Union Township",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=284080",
+   "status": 200,
+   "sha256": "0bd046fb523555227c455ab01b3c41dde02e48f293e991bf6dddc928ec4717fd"
+  },
+  {
+   "docket": "2026-2754",
+   "agency": "Chester County Intermediate Unit 24",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=297121",
+   "status": 200,
+   "sha256": "fd995fa84c68d152d19fee4183392c3e25b3918179a7213999c43aff0274f125"
+  },
+  {
+   "docket": "2026-2774",
+   "agency": "Forward Township (Allegheny)",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=284843",
+   "status": 200,
+   "sha256": "710cb7120dc19a8d4e6552256adf4d4f3de05bae28460a89b8b77b77bfd006ac"
+  },
+  {
+   "docket": "2026-2777",
+   "agency": "Harrisburg City",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=284726",
+   "status": 200,
+   "sha256": "ce828c04edffa17f7862cfb8fe4fe9f79d5b952927cb3775dee85664fa474fbc"
+  },
+  {
+   "docket": "2026-2781",
+   "agency": "Aston Township",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=284840",
+   "status": 200,
+   "sha256": "1b0a568d0c9b22c83829bc562db059adc1987b57721319f04fe93dacb0d4e78b"
+  },
+  {
+   "docket": "2026-2800",
+   "agency": "Salem Township (Luzerne)",
+   "county": "Luzerne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=284945",
+   "status": 200,
+   "sha256": "33e3eeecc741bb5f8667e17568ad90b0d3a17283720c57c2fdc8a723bcd8a55f"
+  },
+  {
+   "docket": "2026-2801",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=289871",
+   "status": 200,
+   "sha256": "b0272ba9e930127bd573bfb7a4f77f2733c2af9cc76b4f15009902e86a7cb3b6"
+  },
+  {
+   "docket": "2026-2803",
+   "agency": "Coal Township",
+   "county": "Northumberland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=284992",
+   "status": 200,
+   "sha256": "2f9a693e19fbfff9138304a716e45c4e621e78f91673ef31711494f40d8a68df"
+  },
+  {
+   "docket": "2026-2809",
+   "agency": "Kline Township",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=286493",
+   "status": 200,
+   "sha256": "3f685673ec2f3cee153d48a32d5606bd1bd49fa7ed0d96f7adea33ab40ca50a5"
+  },
+  {
+   "docket": "2026-2815",
+   "agency": "Kline Township",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=285113",
+   "status": 200,
+   "sha256": "3c2c91e004f042a41cc6db722be689c554ff39b0a1341ee7724ced312b4009ef"
+  },
+  {
+   "docket": "2026-2825",
+   "agency": "Chester County Prison",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=285798",
+   "status": 200,
+   "sha256": "9fdaa82e47860574c47e7e98f7ca54fa86f78d3ec92d46ca6a4fdba69e36e97c"
+  },
+  {
+   "docket": "2026-2844",
+   "agency": "Upper Providence Township Police Department",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=285799",
+   "status": 200,
+   "sha256": "6b940bacc61d39a0bb3bb9ad4af259b5a1028681fd61db0cc837a482bd8d7d1b"
+  },
+  {
+   "docket": "2026-2854",
+   "agency": "Easttown Police Department",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=296724",
+   "status": 200,
+   "sha256": "8f96b0a8243ebea8be4b5a30742b9474cbfd39ae71adaf0f3a23916e213a40d0"
+  },
+  {
+   "docket": "2026-2865",
+   "agency": "Dormont Borough",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=286034",
+   "status": 200,
+   "sha256": "d0054ed3ea667ee081ffe09e219ecf367531cf995f9cb0e2c669bd60e7c3508e"
+  },
+  {
+   "docket": "2026-2879",
+   "agency": "Coal Township",
+   "county": "Northumberland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=286052",
+   "status": 200,
+   "sha256": "884f79e7ad165ad5336ebf929b2fc67ea20ad7ee0308419e85748adf4a398fbf"
+  },
+  {
+   "docket": "2026-2890",
+   "agency": "Springfield Township (Delaware)",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=297333",
+   "status": 200,
+   "sha256": "965ad34fb1bef149da3ef7aabb40ca1bffac61b0ef5221191813dc22f7c270ff"
+  },
+  {
+   "docket": "2026-2892",
+   "agency": "Radnor Township",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=287418",
+   "status": 200,
+   "sha256": "a5fe657def95d69cbd4bfbb9996113afa82e58dd16139e054a845341a040d8d5"
+  },
+  {
+   "docket": "2026-2893",
+   "agency": "Norristown Municipality",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=291990",
+   "status": 200,
+   "sha256": "f5372c8f49d4e32fb47a8ae3515e3a56a55f12fa2fdcaf5b49600bad909eff09"
+  },
+  {
+   "docket": "2026-2895",
+   "agency": "Abington Township",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=286349",
+   "status": 200,
+   "sha256": "404f7f5439feeeb29bc2e1b9718fec9d8d1487e14e284005f87dfdfcf55b0dc0"
+  },
+  {
+   "docket": "2026-2931",
+   "agency": "Washington City Police Department",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=303636",
+   "status": 200,
+   "sha256": "8184d1905d07ffb7aecaca548891255b4bbf80307ec109932082138f434f681a"
+  },
+  {
+   "docket": "2026-2936",
+   "agency": "Cumberland Valley School District",
+   "county": "Cumberland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=286682",
+   "status": 200,
+   "sha256": "754f8098112cc84b84d0fd53bf90449dc402c11ee3faf692bcb7807aa8c449af"
+  },
+  {
+   "docket": "2026-2939",
+   "agency": "Chester County",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=291850",
+   "status": 200,
+   "sha256": "53dfa0fbc59f86f4797edee3cd76d9d0ceac3feb77d234b1c01baae4bee2f1dd"
+  },
+  {
+   "docket": "2026-2957",
+   "agency": "Erie City Police Department",
+   "county": "Erie",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=287805",
+   "status": 200,
+   "sha256": "78c3d7e28f8fc4a80e7d3b32b4d3021070bf213fc4e8bc1cde5be84915be0b08"
+  },
+  {
+   "docket": "2026-2969",
+   "agency": "Highlands School District",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=287907",
+   "status": 200,
+   "sha256": "5dcf6927ea63faa971fdad22e96d320de44aaa649df9ff083eaad13609c379b3"
+  },
+  {
+   "docket": "2026-2972",
+   "agency": "Luzerne County",
+   "county": "Luzerne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=292484",
+   "status": 200,
+   "sha256": "8db1cc6c442d783dc13ad30a50e01b763e793cf31a8b46256ee71163bead2ff5"
+  },
+  {
+   "docket": "2026-2980",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=288240",
+   "status": 200,
+   "sha256": "eb37b7e5052e8bf558dd3133f1e72b6607cb7c5a5486841f28d66e99659aaa64"
+  },
+  {
+   "docket": "2026-2981",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=302836",
+   "status": 200,
+   "sha256": "4b49209c16974a389c5e54d4adae00d519c57d498a19ee3d195ba1804f1fab16"
+  },
+  {
+   "docket": "2026-3003",
+   "agency": "Erie City Police Department",
+   "county": "Erie",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=303348",
+   "status": 200,
+   "sha256": "5f89a25450355c3592cb36d116549d7fe3c213e17d4f2f8f3fef46c49e5feb67"
+  },
+  {
+   "docket": "2026-3025",
+   "agency": "Montgomery Township Police Department",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=290779",
+   "status": 200,
+   "sha256": "eb148750c28ea2bf066cf76b24a9b6f946c395130dc0ae447cee5656b51514c8"
+  },
+  {
+   "docket": "2026-3027",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=290976",
+   "status": 200,
+   "sha256": "749b269cc82cd0890aa0a92951dc39a39379acb15c578e1d685b6882368d7fb4"
+  },
+  {
+   "docket": "2026-3049",
+   "agency": "Hegins Township",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=291757",
+   "status": 200,
+   "sha256": "77f363ece83ca05121d739f1725552e0e9f2510e24732d9d7fc320a19d2b2710"
+  },
+  {
+   "docket": "2026-3072",
+   "agency": "Scranton City Police Department",
+   "county": "Lackawanna",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=291582",
+   "status": 200,
+   "sha256": "2c5aae8eec65362a17eab195affc495aabebb3c91f4ac0a4ae43d1b113896f41"
+  },
+  {
+   "docket": "2026-3078",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=288933",
+   "status": 200,
+   "sha256": "e80a5340c0a0aa5ae7f6f79c272c864e333e074638250457decb6201cf84e0a8"
+  },
+  {
+   "docket": "2026-3079",
+   "agency": "Aston Ambulance Authority",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=293907",
+   "status": 200,
+   "sha256": "d62010322ffa768b36963824e0f2a29c70614d0e0cdd4ff9b97e1aeea757831f"
+  },
+  {
+   "docket": "2026-3095",
+   "agency": "Scottdale Borough",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=295418",
+   "status": 200,
+   "sha256": "c60b75061097a70d398dc306f495a1e8cf8ec22484e4b864401bbb5eea3d24ec"
+  },
+  {
+   "docket": "2026-3105",
+   "agency": "Pottstown Borough",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=297571",
+   "status": 200,
+   "sha256": "22c04da2fa4befd6b5b26c8c63a0c8e926066d664af5e10cb6c1effff552fb10"
+  },
+  {
+   "docket": "2026-3108",
+   "agency": "Rochester Borough",
+   "county": "Beaver",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=289324",
+   "status": 200,
+   "sha256": "314e95b01a50f6445364378010faa5b3bfbf825e9ed5880c2ddcb5c7ae659234"
+  },
+  {
+   "docket": "2026-3111",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=294239",
+   "status": 200,
+   "sha256": "92bde742f3fda643f18d65179b62a2df330d5e657b7b66917eb1c2dcaf3c098c"
+  },
+  {
+   "docket": "2026-3114",
+   "agency": "Pennsylvania Department of Environmental Protection",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=292106",
+   "status": 200,
+   "sha256": "dce6a0691ab0f89aeff1559eebd05055ce74d6b51812e395529bb48310ed5739"
+  },
+  {
+   "docket": "2026-3121",
+   "agency": "Pennsylvania Fish and Boat Commission",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=292081",
+   "status": 200,
+   "sha256": "5f890ea075e04c49594ec156863828bf3faae3edaf0555f449ab74d6c98e75e9"
+  },
+  {
+   "docket": "2026-3145",
+   "agency": "Montgomery County",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=290388",
+   "status": 200,
+   "sha256": "d8dc2315a3921287a082b73507397ce9dd53f2c172942d392ec5fef3e2ec92f4"
+  },
+  {
+   "docket": "2026-3150",
+   "agency": "Downingtown Area School District",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=297260",
+   "status": 200,
+   "sha256": "22e84b76385c4e28ffbd5e9b517659559cf3d46c5400156f3a89e84276f2a12b"
+  },
+  {
+   "docket": "2026-3168",
+   "agency": "Reading City Police Department",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=290065",
+   "status": 200,
+   "sha256": "080b3af41a595d729f1924c200cfc4917b04e9d87d2026f6471dec19f04f3394"
+  },
+  {
+   "docket": "2026-3174",
+   "agency": "Montgomery County Sheriff's Office",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=293182",
+   "status": 200,
+   "sha256": "a529888298e8792ccdc56bdcda4d4517b0dea6635ec2667025b0d8d208a2c2f4"
+  },
+  {
+   "docket": "2026-3181",
+   "agency": "Coolbaugh Township",
+   "county": "Monroe",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=294330",
+   "status": 200,
+   "sha256": "c05dd90d62038149fff8962ac90bc9664d7942a519212e4979daa6644fda994b"
+  },
+  {
+   "docket": "2026-3226",
+   "agency": "Delaware County",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=291307",
+   "status": 200,
+   "sha256": "790e049368ed659a22cdca0894867b6a1a9e92806caed4c42b0be37881169aa7"
+  },
+  {
+   "docket": "2026-3231",
+   "agency": "Homer City Borough",
+   "county": "Indiana",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=307118",
+   "status": 200,
+   "sha256": "ef4b67ba27d71d25383bc7cf80a2e825b7889af2d43e2ce1f399d28d73ff8cd1"
+  },
+  {
+   "docket": "2026-3234",
+   "agency": "Blacklick Township",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=291501",
+   "status": 200,
+   "sha256": "328cb8e4e497787b1e2f2e003dcc7fbae1e80fcaf8124facb5c9059d4c46643a"
+  },
+  {
+   "docket": "2026-3256",
+   "agency": "Bald Eagle Township",
+   "county": "Clinton",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=292606",
+   "status": 200,
+   "sha256": "a121b1a78e6f576b0180faadf2d43180b8c7fbf7c859bc06a54fdc0c1c5aee65"
+  },
+  {
+   "docket": "2026-3272",
+   "agency": "Munhall Borough",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=292077",
+   "status": 200,
+   "sha256": "e86ac4ea824d4d8b687e833f8838b4f7ff5ca9f8f0271a5c539313954bb3afbc"
+  },
+  {
+   "docket": "2026-3273",
+   "agency": "Pennsylvania Human Relations Commission (PHRC)",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=292078",
+   "status": 200,
+   "sha256": "6448fbc42aa4d6669ba0d60d99c7745e77e0346a038a61759799015e4d57f189"
+  },
+  {
+   "docket": "2026-3283",
+   "agency": "Downingtown Area School District",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=292079",
+   "status": 200,
+   "sha256": "41e8da8407a900d9ec45273af0843c375e357eb2fd6a7d86ff2ad19822a41bfb"
+  },
+  {
+   "docket": "2026-3290",
+   "agency": "Chester City",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=292299",
+   "status": 200,
+   "sha256": "31515db340434718302c868241a25445c58425dd1d3c6cc3df98d050ab1efaaa"
+  },
+  {
+   "docket": "2026-3294",
+   "agency": "Donegal Township (Washington)",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=292303",
+   "status": 200,
+   "sha256": "1ed3d8d0020cd66ec65cf175cc80ee8a14b4d0d9b5c18023bce08fa00468fca2"
+  },
+  {
+   "docket": "2026-3295",
+   "agency": "Donegal Township (Washington)",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=297716",
+   "status": 200,
+   "sha256": "4a7d163be9e4ac18df754dd387ac1aa080ad9291441b1214436d3c0c6dc7bb49"
+  },
+  {
+   "docket": "2026-3296",
+   "agency": "Bensalem Township",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=294331",
+   "status": 200,
+   "sha256": "dd5438dbd140acdf4555032cc4b97b70f108323defce7864719b9699650a1995"
+  },
+  {
+   "docket": "2026-3328",
+   "agency": "Montgomery County",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=305653",
+   "status": 200,
+   "sha256": "aca52275f69e88ac8819418ee66554187d936afda1e66cffb7a3e2c20bbf388d"
+  },
+  {
+   "docket": "2026-3329",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=292674",
+   "status": 200,
+   "sha256": "869a08474799e49ee2c66337da916245abd6cbdff938112019e7ea8b313f4d1f"
+  },
+  {
+   "docket": "2026-3363",
+   "agency": "Pennsylvania Department of Transportation",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=293699",
+   "status": 200,
+   "sha256": "9c62fb9ec91ed775e4294c9ba46aba7c905f2304f978ee96dd633f2a7e9e998b"
+  },
+  {
+   "docket": "2026-3372",
+   "agency": "East Union Township",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=294599",
+   "status": 200,
+   "sha256": "9f101e4e41237afb8d917dbc4986c1bb3c3c4fd5d3253c16e9d489511a135114"
+  },
+  {
+   "docket": "2026-3387",
+   "agency": "Cumru Township",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=301008",
+   "status": 200,
+   "sha256": "6d2496d313de790cf3665a6ec709aa24ef9d8f26b9cf91f75d1c763326ffcd9f"
+  },
+  {
+   "docket": "2026-3454",
+   "agency": "Gettysburg Area School District",
+   "county": "Adams",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=301557",
+   "status": 200,
+   "sha256": "b3d4db12dce0b7fb8ca9d875286d37b9bf2f68db677ec4be94b0a64bfe3585f3"
+  },
+  {
+   "docket": "2026-3456",
+   "agency": "Upper Mt Bethel Township",
+   "county": "Northampton",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=298830",
+   "status": 200,
+   "sha256": "0eaa4e53114589e810fa740e3ee826ac0bea8f07be6d5437fbe3727fb610d7e8"
+  },
+  {
+   "docket": "2026-3527",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=302303",
+   "status": 200,
+   "sha256": "0ee95a4129d668108dab810b1c8927d985583a8c408aee0f59a40aa7cefe2b11"
+  },
+  {
+   "docket": "2026-3556",
+   "agency": "Arnold City",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=296159",
+   "status": 200,
+   "sha256": "befc973a85cb7412edb0e1e835f46dd46876ecc1fd0af9bb3e8b217a3a8453e6"
+  },
+  {
+   "docket": "2026-3565",
+   "agency": "Middletown Borough",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=296643",
+   "status": 200,
+   "sha256": "b0f5320cd8270ad06c3a8ec5637f1c53d626b973d983348922394222f11eb499"
+  },
+  {
+   "docket": "2026-3587",
+   "agency": "Ringgold School District",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=310821",
+   "status": 200,
+   "sha256": "ef24c7117d86b296687f93961ca835a1ab29337e3bd16418d892ec97c1e35e5f"
+  },
+  {
+   "docket": "2026-3590",
+   "agency": "Media Borough Police Department",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=302574",
+   "status": 200,
+   "sha256": "4e5ab5e74bff860ddb313b75ab6082d5db67f78f1352334c75b756650c8eac8d"
+  },
+  {
+   "docket": "2026-3591",
+   "agency": "Lower Merion School District",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=296761",
+   "status": 200,
+   "sha256": "e8e050489ec023fbe49a30db83f1cd86a33acee8a96c438b3321825fdad2aab4"
+  },
+  {
+   "docket": "2026-3610",
+   "agency": "Plum Borough School District",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=302203",
+   "status": 200,
+   "sha256": "c2c79a8f8600e4ca35f553e5e2e1ade78def7ef1a17f3df89137bd3839c2f7ca"
+  },
+  {
+   "docket": "2026-3622",
+   "agency": "Middletown Borough",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=297086",
+   "status": 200,
+   "sha256": "f1749ad0578b58499e293ddf86057e3090676756d8032ff99740f326297e8969"
+  },
+  {
+   "docket": "2026-3623",
+   "agency": "Bucks County (Commissioners and Administration)",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=300675",
+   "status": 200,
+   "sha256": "c66b14c7a0cc46637de6befbcb314a032e8b565e33cd8288df1d3ede3edd74c1"
+  },
+  {
+   "docket": "2026-3626",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=300659",
+   "status": 200,
+   "sha256": "5cf6f9fd7ff2a6c6a9f10c49c9fb827929b14e7004fd704412bab88eb6d9c08e"
+  },
+  {
+   "docket": "2026-3627",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=300668",
+   "status": 200,
+   "sha256": "99a7039ae390fdde2b0a074bc68db5d27053ba97c39a4db3d06733ad944cd89b"
+  },
+  {
+   "docket": "2026-3632",
+   "agency": "Wayne Township",
+   "county": "Mifflin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=297390",
+   "status": 200,
+   "sha256": "688ca971b7a4c3083eded247e4603ff9a3770e8bd3fbea5aa1d7e436e394d9b8"
+  },
+  {
+   "docket": "2026-3634",
+   "agency": "Midland Borough",
+   "county": "Beaver",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=297373",
+   "status": 200,
+   "sha256": "efaf88ccfe2c3d85ceede9e64b1af78c83abf79bd7305fa91b8b13b7b108880c"
+  },
+  {
+   "docket": "2026-3639",
+   "agency": "City of Philadelphia Department of Records",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=301135",
+   "status": 200,
+   "sha256": "1ed6dcdecc71301fc859f475adfff99a240848c8956f17adb82ef2c59f4e201d"
+  },
+  {
+   "docket": "2026-3649",
+   "agency": "Hatboro Borough",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=313085",
+   "status": 200,
+   "sha256": "658365b1a280ff0854adcd3fa93f1ccd178fbbba6debac1af006473e33168e9e"
+  },
+  {
+   "docket": "2026-3650",
+   "agency": "City of Philadelphia Office of Innovation and Technology",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=304237",
+   "status": 200,
+   "sha256": "7d5a6641e8bc4bcf7c9124b8d11c4d6bb5188405e55b85c93b9fed7ec7c2b3e3"
+  },
+  {
+   "docket": "2026-3672",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=304241",
+   "status": 200,
+   "sha256": "e2640fbe5e514c8e5d53d7bbeef7aa2673209570743a319087b92e50d328a5e8"
+  },
+  {
+   "docket": "2026-3676",
+   "agency": "Easton City",
+   "county": "Northampton",
+   "excluded": "no Final Determination file",
+   "fileUrl": null,
+   "status": null,
+   "sha256": null
+  },
+  {
+   "docket": "2026-3681",
+   "agency": "Radnor Township School District",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=298168",
+   "status": 200,
+   "sha256": "dcb1691568a131416dbbf5dc83da237aac9bcfb98b08330d3712fef9385257c0"
+  },
+  {
+   "docket": "2026-3684",
+   "agency": "Sayre Borough",
+   "county": "Bradford",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=302145",
+   "status": 200,
+   "sha256": "95f62e5dd06ce4f762a4f3f214a3054df99959d73b2318469cbf036c7a6c890a"
+  },
+  {
+   "docket": "2026-3686",
+   "agency": "Harrisburg City",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=305480",
+   "status": 200,
+   "sha256": "8e41e4a3b56c23ae2527b0f64719ce026acea1c5530923c75c1d818d2db08ad0"
+  },
+  {
+   "docket": "2026-3692",
+   "agency": "West Hazleton Borough",
+   "county": "Luzerne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=299063",
+   "status": 200,
+   "sha256": "54083cf7a86e5635a50da02b17056ed02b2369059c538ac8c406cba16e1050b4"
+  },
+  {
+   "docket": "2026-3704",
+   "agency": "Pennsylvania Game Commission",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=300657",
+   "status": 200,
+   "sha256": "e54e5cb3d72f5aa063d4f69d6df8a5e130b19c313f1e74900c0b5270e7920f03"
+  },
+  {
+   "docket": "2026-3714",
+   "agency": "Montgomery County Sheriff's Office",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=302447",
+   "status": 200,
+   "sha256": "79693d98f13e353a37251eadf92e7a69c6278f6b3318f837bd4e03d6d629d75c"
+  },
+  {
+   "docket": "2026-3721",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=304838",
+   "status": 200,
+   "sha256": "6d296aa9e8e8070111574acc83e3ab385c36dc06ba08136a4ef64ad9ef1f185c"
+  },
+  {
+   "docket": "2026-3771",
+   "agency": "New Castle Area School District",
+   "county": "Lawrence",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=305253",
+   "status": 200,
+   "sha256": "d5c3f68782178419c4022815fe1ef0e342ee24f27ca85218cae88f53bb112717"
+  },
+  {
+   "docket": "2026-3772",
+   "agency": "New Castle Area School District",
+   "county": "Lawrence",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=305255",
+   "status": 200,
+   "sha256": "0ce37773551ba33c10c1e2311a71454c9999e8f89b904ac1c5bd59e217bb07ee"
+  },
+  {
+   "docket": "2026-3773",
+   "agency": "New Castle Area School District",
+   "county": "Lawrence",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=305256",
+   "status": 200,
+   "sha256": "bffae015715ab33351eca9e3245b7fd387ee82df59017d80656476142240c714"
+  },
+  {
+   "docket": "2026-3774",
+   "agency": "New Castle Area School District",
+   "county": "Lawrence",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=305259",
+   "status": 200,
+   "sha256": "0c5b245cb9e3fd456347bebe22dcccae01b587953c607fedd2ecefbd475245d9"
+  },
+  {
+   "docket": "2026-3775",
+   "agency": "New Castle Area School District",
+   "county": "Lawrence",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=305261",
+   "status": 200,
+   "sha256": "830686c9c492ef08eb0db8d6c0df04db8f30f840e020a03decad8348054c7d5c"
+  },
+  {
+   "docket": "2026-3776",
+   "agency": "New Castle Area School District",
+   "county": "Lawrence",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=305262",
+   "status": 200,
+   "sha256": "b8fca23f5f71cf7b74fb192830dc34a2f9345be1fa57d90fb6ead795c463fa16"
+  },
+  {
+   "docket": "2026-3785",
+   "agency": "Hampden Township",
+   "county": "Cumberland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=299312",
+   "status": 200,
+   "sha256": "c29d54863d8a7a50d8f6d1142eb57296f2338629181ab2894c55c745676c352b"
+  },
+  {
+   "docket": "2026-3804",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=308468",
+   "status": 200,
+   "sha256": "3b86e07ea4f436b63901bbfe2315a6e270c83ad12cc3cda2695a7c1a543a5372"
+  },
+  {
+   "docket": "2026-3807",
+   "agency": "York County",
+   "county": "York",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=303371",
+   "status": 200,
+   "sha256": "6adb79741cde9c3943acd2cba82e10d5c6c167b0906ebed0e2e09def182b5b85"
+  },
+  {
+   "docket": "2026-3826",
+   "agency": "Susquehanna Regional Transportation Authority",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=300229",
+   "status": 200,
+   "sha256": "b52889b38a3933c22c3e8d1864a7b11cbd19c778c69ceabb88b93164361b8691"
+  },
+  {
+   "docket": "2026-3827",
+   "agency": "Susquehanna Regional Transportation Authority",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=300244",
+   "status": 200,
+   "sha256": "1c119bf45a762925837a19a37c8e12dcfb194344195fe025f17c9b7a65882af1"
+  },
+  {
+   "docket": "2026-3829",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=306020",
+   "status": 200,
+   "sha256": "042225ab2f50f63bba2d82fbd761b1b18e069543b55c77959de1376ab9fb03b1"
+  },
+  {
+   "docket": "2026-3836",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=305061",
+   "status": 200,
+   "sha256": "1ead2eb66d994252e72faf218098375cf5957efaec0137cd10d55e760fed417c"
+  },
+  {
+   "docket": "2026-3853",
+   "agency": "Pennsylvania Department of Labor and Industry",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=301328",
+   "status": 200,
+   "sha256": "9953252f1d5cb918bf9dcaf886c56276255f7d9cd510c0892cd2248ca7c31498"
+  },
+  {
+   "docket": "2026-3862",
+   "agency": "New Castle City",
+   "county": "Lawrence",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=300341",
+   "status": 200,
+   "sha256": "0b270a3cbf3a603cf2073c08505c69a01f15e9efcc2033c174027e97c8fcc9a2"
+  },
+  {
+   "docket": "2026-3863",
+   "agency": "Harrisburg City",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=303629",
+   "status": 200,
+   "sha256": "ae4d3c07d932271cfdbafba156080f76c6317fac54ba44881b259e8a48e4908c"
+  },
+  {
+   "docket": "2026-3885",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=304268",
+   "status": 200,
+   "sha256": "5d01e8c50182155aea0b64c93da11ac15fd243a56eb5e3f3add5ff5cfc4782dd"
+  },
+  {
+   "docket": "2026-3897",
+   "agency": "Rice Township",
+   "county": "Luzerne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=311907",
+   "status": 200,
+   "sha256": "2aaacfc2ad201a24a45b03190784815b2b5981566d55052273cbccafc0e0b335"
+  },
+  {
+   "docket": "2026-3898",
+   "agency": "Rice Township",
+   "county": "Luzerne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=301132",
+   "status": 200,
+   "sha256": "aec8ed0878d1bd285bbe33b47db61755e6868fdb028f92b82c59f47a67b86903"
+  },
+  {
+   "docket": "2026-3905",
+   "agency": "Munhall Sanitary Sewer Municipal Authority",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=303172",
+   "status": 200,
+   "sha256": "8ba9fbc2a89ba700db6b5b8bce6342b4658b64ba0c984c016768705fc4e46b58"
+  },
+  {
+   "docket": "2026-3908",
+   "agency": "Tinicum Township (Delaware)",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=302884",
+   "status": 200,
+   "sha256": "df07b893452fe103aedc3ada89c283c8b7e2492566dd8fdd03bd80a549926ab5"
+  },
+  {
+   "docket": "2026-3919",
+   "agency": "Northampton Township (Bucks)",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=301843",
+   "status": 200,
+   "sha256": "8a374ca43c18077199c31de5bed3eda9045944c57a5c52a9208776e56c8d5819"
+  },
+  {
+   "docket": "2026-3920",
+   "agency": "Northampton Township (Bucks)",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=301847",
+   "status": 200,
+   "sha256": "8a374ca43c18077199c31de5bed3eda9045944c57a5c52a9208776e56c8d5819"
+  },
+  {
+   "docket": "2026-3921",
+   "agency": "City of Philadelphia Police Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=312193",
+   "status": 200,
+   "sha256": "3fea30568642b43a0c941de44b342be9b7cd098012ef21acf2163c9908a21870"
+  },
+  {
+   "docket": "2026-3931",
+   "agency": "South Pymatuning Township",
+   "county": "Mercer",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=307700",
+   "status": 200,
+   "sha256": "ba715111da4ca8b01ce11b5dc658e8316dfffea5eb5cc243b8b139efe0f493a9"
+  },
+  {
+   "docket": "2026-3952",
+   "agency": "Garrett Borough",
+   "county": "Somerset",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=302210",
+   "status": 200,
+   "sha256": "b2e5f01abd98f21b5cb05de6ad146f3c9dc96f3befedc6e4dd1affdc418e3ee0"
+  },
+  {
+   "docket": "2026-3968",
+   "agency": "Bridgeton Township",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=308340",
+   "status": 200,
+   "sha256": "d52f910d85deaee622d23455f1fc0921844d9c6bb2a9d41102acb506d2f301a7"
+  },
+  {
+   "docket": "2026-3976",
+   "agency": "Cumberland County",
+   "county": "Cumberland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=302625",
+   "status": 200,
+   "sha256": "62153f881142cab9c6a27f587d1e60a3823c136d37783842c0e848dd51210d30"
+  },
+  {
+   "docket": "2026-3978",
+   "agency": "Fawn Township (York)",
+   "county": "York",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=302979",
+   "status": 200,
+   "sha256": "7bed549af7cdb79586b4262b8bb5e36af8ed97f798e63e9d03d366364319ebaf"
+  },
+  {
+   "docket": "2026-3997",
+   "agency": "Leechburg Borough",
+   "county": "Armstrong",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=306555",
+   "status": 200,
+   "sha256": "d080f64c0924c0e3c47061e552aa0d1c0462d81ba2f6b45cb51db5a43bb725c5"
+  },
+  {
+   "docket": "2026-4003",
+   "agency": "Glenolden Borough",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=303009",
+   "status": 200,
+   "sha256": "834ca1795edae2f65caac6ee154bb56b9a126aa481271976882a94c56aab2f9f"
+  },
+  {
+   "docket": "2026-4017",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=308899",
+   "status": 200,
+   "sha256": "bae50455a59d37b86c1811291b9bc0f72ac6f02c7c5de6c85e80a45a97ade44f"
+  },
+  {
+   "docket": "2026-4025",
+   "agency": "Blossburg Borough",
+   "county": "Tioga",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=303028",
+   "status": 200,
+   "sha256": "bef1e01a02c4cd6e1afded96e2862843af612b6b7704cf1d5f7c7774bff59a87"
+  },
+  {
+   "docket": "2026-4034",
+   "agency": "Shaler Area School District",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=303061",
+   "status": 200,
+   "sha256": "9b9660f90e099658e5e5ad983cffaccc405370d7b4fb76e8d7e1f601073fa492"
+  },
+  {
+   "docket": "2026-4042",
+   "agency": "Cambria County",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=303063",
+   "status": 200,
+   "sha256": "e8d1f3c86801efe2f0792b54182e55a57d88ee032f65feac3c47b23ef739523e"
+  },
+  {
+   "docket": "2026-4098",
+   "agency": "Pennsylvania Department of State",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=303941",
+   "status": 200,
+   "sha256": "069f44296cfaf44256783ac9e940434c67f5f21fa23b0f8554fc681a0deff35f"
+  },
+  {
+   "docket": "2026-4100",
+   "agency": "Rice Township",
+   "county": "Luzerne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=309645",
+   "status": 200,
+   "sha256": "5bfc638f6feab69a2002fbfe1706f2be772fe784e49571694bad569c48878603"
+  },
+  {
+   "docket": "2026-4103",
+   "agency": "City of Philadelphia Department of Licenses and Inspections",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=304045",
+   "status": 200,
+   "sha256": "7527b84967553baa78bdc3fe80722d3c2f25eeb4def9954035ccd8798457d1d1"
+  },
+  {
+   "docket": "2026-4122",
+   "agency": "Mt. Lebanon Municipality",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=304080",
+   "status": 200,
+   "sha256": "0671536f42d95b76c1e2efce3937a733e709dd7c6802b429aa8db1d3edabd1d0"
+  },
+  {
+   "docket": "2026-4133",
+   "agency": "Harrisburg City",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=311476",
+   "status": 200,
+   "sha256": "ec51f4a63c2aac366223c2ff64b5d3cead8c694c46e4bf4f0ca42363d8660c51"
+  },
+  {
+   "docket": "2026-4144",
+   "agency": "Community College of Allegheny County",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=321231",
+   "status": 200,
+   "sha256": "5ca5cce3fb793a8608568a606d11119e2be4650d52cff6c3903c5b8c6835a2c4"
+  },
+  {
+   "docket": "2026-4149",
+   "agency": "Allegheny County",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=304503",
+   "status": 200,
+   "sha256": "482b9229f3d2a9e46005d4ec6ef5b10dfb3bd9012fc085dcf3883de3d47fadd4"
+  },
+  {
+   "docket": "2026-4151",
+   "agency": "City of Philadelphia Department of Licenses and Inspections",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=307201",
+   "status": 200,
+   "sha256": "ea55ff627d395c2d66f6851cde645921db222a8b6dc2a7ad336d9c0d57f22337"
+  },
+  {
+   "docket": "2026-4152",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=304636",
+   "status": 200,
+   "sha256": "e380bda044a225c40e1022ca90dd899855b50b5e4db1dda1f8705c948c46fbda"
+  },
+  {
+   "docket": "2026-4181",
+   "agency": "Aspira, Inc of Pennsylvania",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=314172",
+   "status": 200,
+   "sha256": "36e926aed9217a370524433d1f3b0367242c44a589a2d06f7951a6b395bbe108"
+  },
+  {
+   "docket": "2026-4221",
+   "agency": "Lancaster County District Attorney's Office",
+   "county": "Lancaster",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=324340",
+   "status": 200,
+   "sha256": "2dec191af1f9d5dea81737bd97c23da9dc9852fe073f820c223758fd78cc1121"
+  },
+  {
+   "docket": "2026-4244",
+   "agency": "City of Philadelphia Law Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=320248",
+   "status": 200,
+   "sha256": "7e4f29f20a337bba3afe657830d67f708a902226e19960fe8b7bd87854ae2556"
+  },
+  {
+   "docket": "2026-4247",
+   "agency": "Philadelphia County District Attorney's Office",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=312408",
+   "status": 200,
+   "sha256": "d9067b653e51899e65160f3d444bcc8bf33b8f62130eb5ca472d402b34c66e9a"
+  },
+  {
+   "docket": "2026-4266",
+   "agency": "Luzerne County",
+   "county": "Luzerne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=306209",
+   "status": 200,
+   "sha256": "57522f23223ae7b1340f5573c6ab9de45c817f210eabee822bf595d6d29e23cd"
+  },
+  {
+   "docket": "2026-4267",
+   "agency": "Allentown School District",
+   "county": "Lehigh",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=307679",
+   "status": 200,
+   "sha256": "fe71612c6c0e2467407b0150385f5ec7cf80a6fce445ea2655a652d440955836"
+  },
+  {
+   "docket": "2026-4273",
+   "agency": "Bridgeton Township",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=306327",
+   "status": 200,
+   "sha256": "b35ce72152ef303176da2bb3c1182c98194dcac5428fddd78f5b705f59dc6c9e"
+  },
+  {
+   "docket": "2026-4313",
+   "agency": "Union Township (Washington)",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=306686",
+   "status": 200,
+   "sha256": "f9eb0e529e46ec36cdc813457a75e055b77776d4f5c469f4c3827676e8e08714"
+  },
+  {
+   "docket": "2026-4358",
+   "agency": "West Rockhill Township",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=314830",
+   "status": 200,
+   "sha256": "223e1096f499e37177629bc7cef96fc6e0e2f52e5cc69c1608aca67d1baea821"
+  },
+  {
+   "docket": "2026-4373",
+   "agency": "DuBois City",
+   "county": "Clearfield",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=307815",
+   "status": 200,
+   "sha256": "a9485ce0a09c161d0a1ffa482c8ce91016a9c4144e9710696fd7dc461effa7bb"
+  },
+  {
+   "docket": "2026-4378",
+   "agency": "Union Township (Washington)",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=307741",
+   "status": 200,
+   "sha256": "7740d215027f7e93684450fe4cd3c6c504b9e9e241730be34902db4a48b4a16e"
+  },
+  {
+   "docket": "2026-4384",
+   "agency": "Hegins Valley Fire & Rescue",
+   "county": "Schuylkill",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=307748",
+   "status": 200,
+   "sha256": "0bd31dc522273e405c19c287e418a78b243f2fc0e7ea546c2f30e1df28167e15"
+  },
+  {
+   "docket": "2026-4395",
+   "agency": "Blair County District Attorney's Office",
+   "county": "Blair",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=311692",
+   "status": 200,
+   "sha256": "db2df9d2ea65159fafa80c225331f5d547323b5c855486acee8c3db6d2c85e03"
+  },
+  {
+   "docket": "2026-4398",
+   "agency": "Lehigh Township (Wayne)",
+   "county": "Wayne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=308241",
+   "status": 200,
+   "sha256": "ebd80262ff0cee3dd85519ec8a4e377aa3f7a8c2a201f19fb96ae210a07184af"
+  },
+  {
+   "docket": "2026-4405",
+   "agency": "Allegheny County Jail",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=312021",
+   "status": 200,
+   "sha256": "cbddf023b26424f8e4f4a519824778f83582751d3e33889de8e3f1c77afa7c62"
+  },
+  {
+   "docket": "2026-4413",
+   "agency": "Washington County Coroner",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=316758",
+   "status": 200,
+   "sha256": "c2ef793eb52f5ccf95232443c215fc3cb1690b1660b8f44af373a84bb2af7568"
+  },
+  {
+   "docket": "2026-4432",
+   "agency": "Lower Heidelberg Township",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=312861",
+   "status": 200,
+   "sha256": "04794dd0214f8fe9acd9fb46f6a8b2a33bc5598609a2115d9ed657114ebaaf91"
+  },
+  {
+   "docket": "2026-4438",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=312036",
+   "status": 200,
+   "sha256": "7abed34282dd26bbe5069dc43d1e97b7eedc69f8db8ced9c774f78329f2c00e4"
+  },
+  {
+   "docket": "2026-4439",
+   "agency": "Reading City Police Department",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=317515",
+   "status": 200,
+   "sha256": "7cd4eb68eeae8ffeb22960711fc5b00b6d4d43c929943bd844daa9281476230a"
+  },
+  {
+   "docket": "2026-4461",
+   "agency": "Lehigh Township (Wayne)",
+   "county": "Wayne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=315384",
+   "status": 200,
+   "sha256": "a479cdabea1b9de8687013e4d6a52d7d314a5e3d98e9920c561679ae85e22860"
+  },
+  {
+   "docket": "2026-4480",
+   "agency": "Washington Township Municipal Authority",
+   "county": "Fayette",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=312400",
+   "status": 200,
+   "sha256": "88d5621c4bb2e3084ea435c4e4c5f3b0be83d42711a68e1a0c1f7fcedb2821cb"
+  },
+  {
+   "docket": "2026-4484",
+   "agency": "Mifflin County Conservation District",
+   "county": "Mifflin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=327916",
+   "status": 200,
+   "sha256": "ae027a23e0cf1efd514bd7386fd9812641128ee034ad0cbea9c28b43579d6d70"
+  },
+  {
+   "docket": "2026-4501",
+   "agency": "Lower Merion School District",
+   "county": "Montgomery",
+   "excluded": "no Final Determination file",
+   "fileUrl": null,
+   "status": null,
+   "sha256": null
+  },
+  {
+   "docket": "2026-4506",
+   "agency": "Beaver Borough",
+   "county": "Beaver",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=317291",
+   "status": 200,
+   "sha256": "ab00842e3939fc69d9f86b2b446ad8f63ea129f86dc16c392bdd5f181fa99c09"
+  },
+  {
+   "docket": "2026-4507",
+   "agency": "Pennsylvania Parole Board",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=312894",
+   "status": 200,
+   "sha256": "64ffc1876a3347ba279bcfa72a5cda1b8d14f86ca06a72f6eb38f17c38c1c4a4"
+  },
+  {
+   "docket": "2026-4527",
+   "agency": "Penn-Trafford School District",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=310571",
+   "status": 200,
+   "sha256": "37b1a8287217f235d0d5edf40b3bfda8a471b954be3a2e5c27ce7a35da076ca9"
+  },
+  {
+   "docket": "2026-4537",
+   "agency": "City of Philadelphia Law Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=310974",
+   "status": 200,
+   "sha256": "b7206a4a9116553d239db9dcc0f764f44c8e5aef84439c22ce867dad79aa1e88"
+  },
+  {
+   "docket": "2026-4585",
+   "agency": "Swatara Township (Dauphin)",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=310626",
+   "status": 200,
+   "sha256": "47ea7fbce0ce39c68a959bb22559c98d30e92e5c546251225cc7651be892b2e9"
+  },
+  {
+   "docket": "2026-4596",
+   "agency": "Newport Township",
+   "county": "Luzerne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=319835",
+   "status": 200,
+   "sha256": "6ef4b5baff53dc712a5f011c65eaa1b41fc10fdba5415aa0f5c4767e05da0120"
+  },
+  {
+   "docket": "2026-4598",
+   "agency": "Upper Salford Township",
+   "county": "Montgomery",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=311098",
+   "status": 200,
+   "sha256": "f81dd7f7ca8e049ec30e23325859877c95ab2caf4bbe5485d01b0648a6b16674"
+  },
+  {
+   "docket": "2026-4629",
+   "agency": "Franklin Area School District",
+   "county": "Venango",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=311790",
+   "status": 200,
+   "sha256": "73fc0f666835dce9bf443ebf8bb685d5e5704a8db59c9f5362e99794073775fa"
+  },
+  {
+   "docket": "2026-4651",
+   "agency": "York City",
+   "county": "York",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=312302",
+   "status": 200,
+   "sha256": "7cf0ddfdb3c10b808201124c06a211d49cafc6bc80dace94d164309bb309b770"
+  },
+  {
+   "docket": "2026-4659",
+   "agency": "Bridgeton Township",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=316218",
+   "status": 200,
+   "sha256": "5b1826702daa37336462500c1cec4adfa683aa00c7a87a767e5d98e42cf4f82f"
+  },
+  {
+   "docket": "2026-4660",
+   "agency": "City of Philadelphia Police Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=314864",
+   "status": 200,
+   "sha256": "1cb311bd0906a4ee1c8636f6abd2436ed232c7a202373969eaa61c7ade35f2ca"
+  },
+  {
+   "docket": "2026-4667",
+   "agency": "Armstrong County District Attorney's Office",
+   "county": "Armstrong",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=312494",
+   "status": 200,
+   "sha256": "64c7f386d0868c1c2e06da70c9f5fa37efe25cbea6db03c40d7de2d65cee3bde"
+  },
+  {
+   "docket": "2026-4668",
+   "agency": "Versailles Borough",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=312499",
+   "status": 200,
+   "sha256": "5ba19d98475eca3c8870609d4a23ff21192fa3b1b6b4767c8610b40cb30ad434"
+  },
+  {
+   "docket": "2026-4669",
+   "agency": "Glassport Borough",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=312765",
+   "status": 200,
+   "sha256": "531603517eed75c07380a3049368b477b42fd21968ada77f6e8d8ee18e30f7a6"
+  },
+  {
+   "docket": "2026-4673",
+   "agency": "City of Philadelphia Police Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=312926",
+   "status": 200,
+   "sha256": "5e537ab59f302e846859a9f605a91e1ea22b4a1ecbc296355963e9e851f69838"
+  },
+  {
+   "docket": "2026-4694",
+   "agency": "Lackawanna County",
+   "county": "Lackawanna",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=315710",
+   "status": 200,
+   "sha256": "bde56e9ecc2dab983e110ec744df947484b9866a02f21227d39003cf0d50fcf3"
+  },
+  {
+   "docket": "2026-4699",
+   "agency": "Birdsboro Borough",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=312927",
+   "status": 200,
+   "sha256": "5c8432849267f3865df5565437be7e44fe14b7e5a4e6cf23341a70ab13913793"
+  },
+  {
+   "docket": "2026-4703",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=316198",
+   "status": 200,
+   "sha256": "b7b3e64d6f4d8b5667a3054cc20603842046e317eb1d9c81a25e72d3f2dfbf77"
+  },
+  {
+   "docket": "2026-4704",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=316199",
+   "status": 200,
+   "sha256": "00cfc213ace38525a0e8d774e2745107a9e613550145a5aa7a242ea57a602018"
+  },
+  {
+   "docket": "2026-4712",
+   "agency": "Carroll Township (York)",
+   "county": "York",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=317409",
+   "status": 200,
+   "sha256": "2e01874aa58f00777eef9124cb62cd3330fd4b0978573a0e25da28012d64b6e8"
+  },
+  {
+   "docket": "2026-4759",
+   "agency": "Pennsylvania Office of General Counsel",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=319911",
+   "status": 200,
+   "sha256": "f637988eea12a8623b81f7f43c299040304248df3a77b3c8fe13a7006263cb9d"
+  },
+  {
+   "docket": "2026-4774",
+   "agency": "Lakeview School District",
+   "county": "Mercer",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=313267",
+   "status": 200,
+   "sha256": "c992c794654cdff4b86086509642edad3eb993db1195dff9eaf21a53a0b3d137"
+  },
+  {
+   "docket": "2026-4775",
+   "agency": "City of Philadelphia Redevelopment Authority",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=313484",
+   "status": 200,
+   "sha256": "7e0cb43f318c2b956fd798b81379f86efe414e9ec6cc1f871a4ed755e267eba8"
+  },
+  {
+   "docket": "2026-4778",
+   "agency": "Franklin Area School District",
+   "county": "Venango",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=313491",
+   "status": 200,
+   "sha256": "db6f32c427bd41de21afc3e7bb838a13a193b5d0063118d20650937234c6c6bc"
+  },
+  {
+   "docket": "2026-4788",
+   "agency": "West Hills Regional Police Department",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=313586",
+   "status": 200,
+   "sha256": "07bb5295b326a936611955d1deac1c3a933a9cd9177fad6ed1e87df0759aef9e"
+  },
+  {
+   "docket": "2026-4789",
+   "agency": "Upper Yoder Township",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=313595",
+   "status": 200,
+   "sha256": "c5c87e4a886ddae08f2297254f3eea4afd4dfee2adbe8a73e2dc17541fa388a9"
+  },
+  {
+   "docket": "2026-4790",
+   "agency": "Reading Area Water Authority",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=319021",
+   "status": 200,
+   "sha256": "5c962350fd4fb136916ccd5bfb061f25d77d26b3abf4ba18389d6c2f9bccfd2c"
+  },
+  {
+   "docket": "2026-4802",
+   "agency": "City of Philadelphia Police Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=319022",
+   "status": 200,
+   "sha256": "12a6de67a9c7b65c899ead638ff4bd16d16466c5561e129e1a862bf3fde8c5db"
+  },
+  {
+   "docket": "2026-4804",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=316151",
+   "status": 200,
+   "sha256": "e2255df7ab9718f500c849bbae78e537e629aee30a4e3d9ad519eba08c8fa251"
+  },
+  {
+   "docket": "2026-4831",
+   "agency": "Bucks County Community College",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=322451",
+   "status": 200,
+   "sha256": "b5d2c036882e49d9ba755ed7bf8884034aa2b7f1e2e360a27ac5c96e4a0d1bad"
+  },
+  {
+   "docket": "2026-4839",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=314154",
+   "status": 200,
+   "sha256": "5060d7bab432a6e3f51a11a52e890c14369275ff758756af86bd538d644bd10e"
+  },
+  {
+   "docket": "2026-4869",
+   "agency": "City of Philadelphia Parks and Recreation Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=319501",
+   "status": 200,
+   "sha256": "7627d10c26c613ff843a2226276012452f982e593a369b7dc1a2688144c869e5"
+  },
+  {
+   "docket": "2026-4870",
+   "agency": "City of Philadelphia Managing Director's Office",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=319490",
+   "status": 200,
+   "sha256": "a53c13cd3c7d3e1c5b12a374c6419ab991e765766a0a766d93b799737e38a19a"
+  },
+  {
+   "docket": "2026-4871",
+   "agency": "West Hills Regional Police Department",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=315914",
+   "status": 200,
+   "sha256": "45e871e5e385938be3d565ae2ee2fe5636e840b7d4391d81f77bb2799545970f"
+  },
+  {
+   "docket": "2026-4876",
+   "agency": "West Goshen Township Police Department",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=314867",
+   "status": 200,
+   "sha256": "2e966a22c9e32ce8a585728bacf1bf65444debfd0c41d71f0d19580af712a1da"
+  },
+  {
+   "docket": "2026-4877",
+   "agency": "West Goshen Township Police Department",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=314868",
+   "status": 200,
+   "sha256": "0ea9983804960a95e5f4322840b158bf008acb076ef133314f892f8c925cc016"
+  },
+  {
+   "docket": "2026-4878",
+   "agency": "West Goshen Township Police Department",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=314870",
+   "status": 200,
+   "sha256": "7ed5bfb15d6480f4e69198b38210ab06a111b2850781c6ac5c37968c2e56933a"
+  },
+  {
+   "docket": "2026-4879",
+   "agency": "West Goshen Township Police Department",
+   "county": "Chester",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=314871",
+   "status": 200,
+   "sha256": "6d2e1248bdcb77f5e9886078cad36b6eff4bc28d88f4b5394c9a5c21ab8e9529"
+  },
+  {
+   "docket": "2026-4898",
+   "agency": "Pittsburgh City",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=318887",
+   "status": 200,
+   "sha256": "4591d89580167a76342431ff796c9bf4db1ed01c1ca90d11430ee76ef0e73b07"
+  },
+  {
+   "docket": "2026-4917",
+   "agency": "Lorain Borough",
+   "county": "Cambria",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=315452",
+   "status": 200,
+   "sha256": "5c0936b5d8f4298188dbf501c2a0fbfcdaceb679e70bca8f4340877ffdd305e2"
+  },
+  {
+   "docket": "2026-4921",
+   "agency": "Benton Area School District",
+   "county": "Columbia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=324355",
+   "status": 200,
+   "sha256": "47632b2e3ed0b3817fcd360c45569a8c3e77475e71ad24e4a41c24c87abac806"
+  },
+  {
+   "docket": "2026-4938",
+   "agency": "Pennsylvania Department of Corrections",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=321758",
+   "status": 200,
+   "sha256": "608fbe07279ec39d8cebfab091a88b52230735fb9e59c829e7c191e1121d407a"
+  },
+  {
+   "docket": "2026-4942",
+   "agency": "Slocum Township",
+   "county": "Luzerne",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=315293",
+   "status": 200,
+   "sha256": "609178c43a9fdbc24b37bf128061d4c5b972880bf9d8e2fc88db8437f96b357c"
+  },
+  {
+   "docket": "2026-4949",
+   "agency": "Allegheny County",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=315179",
+   "status": 200,
+   "sha256": "15746eab20a553bdd9dd33906db44706f8683b9cb0476925148d987ca9981e30"
+  },
+  {
+   "docket": "2026-4957",
+   "agency": "Pennsylvania Fish and Boat Commission",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=318469",
+   "status": 200,
+   "sha256": "53358964109b7eab47640cc7894f23dc31d71ab5914b39fb37756c1d5480d434"
+  },
+  {
+   "docket": "2026-5007",
+   "agency": "City of Philadelphia Police Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=322242",
+   "status": 200,
+   "sha256": "9ce8131e383ca9b4ee27a6afd45da6f3c4cb695463cdda98e94ba3f537a636d1"
+  },
+  {
+   "docket": "2026-5032",
+   "agency": "Bradford City",
+   "county": "McKean",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=325316",
+   "status": 200,
+   "sha256": "e6fb26299c12d1cb9b8b1e31d0d6c718cf2db30b67bd611d8b67ce584db3854e"
+  },
+  {
+   "docket": "2026-5035",
+   "agency": "Monongahela City",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=316688",
+   "status": 200,
+   "sha256": "6435181279e440de2d97a7216af7bff18401ed1f2efa43eff5c4bd2fc88dc71c"
+  },
+  {
+   "docket": "2026-5040",
+   "agency": "Cherryhill Township",
+   "county": "Indiana",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=316696",
+   "status": 200,
+   "sha256": "a4e6bda50dc0f9377a246f8c4ab1c588ed8bfd167121621ebb9f92097a5b5590"
+  },
+  {
+   "docket": "2026-5056",
+   "agency": "City of Philadelphia Police Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=322916",
+   "status": 200,
+   "sha256": "064402b40c69df58de30e17e8f11c5acbc52562fd2d5a6b60f5548ba4a0e2c51"
+  },
+  {
+   "docket": "2026-5057",
+   "agency": "Philadelphia Sheriff's Office",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=320358",
+   "status": 200,
+   "sha256": "5ec8d565445789d2e9ac54c8d8d5d500c328f595934cb18ca6e42d266c68de7f"
+  },
+  {
+   "docket": "2026-5067",
+   "agency": "City of Philadelphia Police Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=326721",
+   "status": 200,
+   "sha256": "8bf80f6b912df149f70dd8e2d817f9652ed3e62aa320a622a141d1537e98e717"
+  },
+  {
+   "docket": "2026-5078",
+   "agency": "Chester City",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=325738",
+   "status": 200,
+   "sha256": "107747f0d9d4bea512f1fc5e9c2de6f63870b242ec8b153dfc82ffaa63bec922"
+  },
+  {
+   "docket": "2026-5081",
+   "agency": "Westfall Municipal Authority",
+   "county": "Pike",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=317988",
+   "status": 200,
+   "sha256": "208574f075380c05f57e024eda2cd9c972db0e26a44c462acf48f16e2782979d"
+  },
+  {
+   "docket": "2026-5082",
+   "agency": "Westfall Municipal Authority",
+   "county": "Pike",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=317992",
+   "status": 200,
+   "sha256": "ea0b0eae4e8dd8b1639a4843358d4ac186b9bf435dd55afebb7e4f0a48b48a43"
+  },
+  {
+   "docket": "2026-5087",
+   "agency": "Uniontown City",
+   "county": "Fayette",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=321159",
+   "status": 200,
+   "sha256": "11a2476172c4d07c2b6d045bee9a0f8f42d7fd273b61f7cc042c4f1466ac8733"
+  },
+  {
+   "docket": "2026-5089",
+   "agency": "Hopewell Township (Beaver)",
+   "county": "Beaver",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=323134",
+   "status": 200,
+   "sha256": "be50646ed1b9cd9d09ec713134ed9c8ce8b78329c757b61228bccf49a52a6960"
+  },
+  {
+   "docket": "2026-5138",
+   "agency": "River Valley School District",
+   "county": "Indiana",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=318463",
+   "status": 200,
+   "sha256": "5b1a4d7f365a0b353f89ab742599bd22cea7c7de3ac5b8be7493a72de30bf37c"
+  },
+  {
+   "docket": "2026-5143",
+   "agency": "Mt. Pleasant Township Municipal Authority (Washington)",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=327799",
+   "status": 200,
+   "sha256": "3e181b58ca1608050e6944162f44da2ec80d5c1160f28f764bb22614ecc977d7"
+  },
+  {
+   "docket": "2026-5144",
+   "agency": "Bridgeton Township",
+   "county": "Bucks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=318503",
+   "status": 200,
+   "sha256": "80cfb8594d16cbed38baef572b28bde74e8d8ad0feed37f0393b92aa8bf80d63"
+  },
+  {
+   "docket": "2026-5151",
+   "agency": "Dauphin County",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=318957",
+   "status": 200,
+   "sha256": "8cabb251f2005e4d0e8daa51fb7b0d6ef41912473e65836aa89472f468885ea6"
+  },
+  {
+   "docket": "2026-5152",
+   "agency": "Meyersdale Borough",
+   "county": "Somerset",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=325724",
+   "status": 200,
+   "sha256": "4c5dd2800824735feeed0cd22c2c10f95414b10b96c5f6541d99745b2097b342"
+  },
+  {
+   "docket": "2026-5153",
+   "agency": "Pennsylvania State Police",
+   "county": "Commonwealth",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=323175",
+   "status": 200,
+   "sha256": "d18a467ab058a8e1ec7167fba5169bc99190b35f2048339039bfbd196c18886c"
+  },
+  {
+   "docket": "2026-5155",
+   "agency": "White Oak Borough",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=318959",
+   "status": 200,
+   "sha256": "b32689c8959b7ca269830072765541eb1177978170c58759b6adf0a1384ddc45"
+  },
+  {
+   "docket": "2026-5179",
+   "agency": "City of Philadelphia Police Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=322914",
+   "status": 200,
+   "sha256": "17893255450420d4bd941d47c85265d6dd05bf3b6d9c62ec94a1ca11386d0a58"
+  },
+  {
+   "docket": "2026-5213",
+   "agency": "Dauphin County",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=327787",
+   "status": 200,
+   "sha256": "dc5d02346af9d78949a302d77cd8e237c8369924edf80a5932bc76a25ea130b5"
+  },
+  {
+   "docket": "2026-5218",
+   "agency": "Upper Dauphin Area School District",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=319396",
+   "status": 200,
+   "sha256": "11a15d773293d2831990a0ab4602df1d85fc108e85eb9dd49e0c0d7fba0ffa55"
+  },
+  {
+   "docket": "2026-5222",
+   "agency": "Arnold City",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=319392",
+   "status": 200,
+   "sha256": "135ea88fbc0379d7d9913abef295cba94770a78cfb6356d2f27a03e7127a6674"
+  },
+  {
+   "docket": "2026-5223",
+   "agency": "Arnold City",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=319393",
+   "status": 200,
+   "sha256": "135ea88fbc0379d7d9913abef295cba94770a78cfb6356d2f27a03e7127a6674"
+  },
+  {
+   "docket": "2026-5224",
+   "agency": "Arnold City",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=319394",
+   "status": 200,
+   "sha256": "135ea88fbc0379d7d9913abef295cba94770a78cfb6356d2f27a03e7127a6674"
+  },
+  {
+   "docket": "2026-5242",
+   "agency": "City of Philadelphia Parks and Recreation Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=325973",
+   "status": 200,
+   "sha256": "6bdf8d72ed2451b726dcd4eb297ecc14713491924eb0442ebc0e024460e3c900"
+  },
+  {
+   "docket": "2026-5247",
+   "agency": "Moon Township",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=320069",
+   "status": 200,
+   "sha256": "f38bfcdf1b4329b58678948d5748881a1c59da931cf03211bf2fe4ed0ce68104"
+  },
+  {
+   "docket": "2026-5248",
+   "agency": "Penn-Trafford School District",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=320068",
+   "status": 200,
+   "sha256": "3be6524f09ffaa6fbf52aead84726509c6bc4456d74a7fe44a69faec688fd865"
+  },
+  {
+   "docket": "2026-5260",
+   "agency": "City of Philadelphia Law Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=320071",
+   "status": 200,
+   "sha256": "2e615e22bbf6ef77fe2fa1a67fab3a9ba4f6a48a2773be645a4b83d029632b22"
+  },
+  {
+   "docket": "2026-5285",
+   "agency": "City of Philadelphia Department of Streets",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=320073",
+   "status": 200,
+   "sha256": "cd1b2d70557a7d818b84cc255f4e5d5c3818571f2399b44853c40c843bc35bc9"
+  },
+  {
+   "docket": "2026-5291",
+   "agency": "Arnold City",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=320074",
+   "status": 200,
+   "sha256": "df01acb4181d7de0bb23181014001f22b9c14f4799250b0be328988b096915da"
+  },
+  {
+   "docket": "2026-5296",
+   "agency": "Upper Dauphin Area School District",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=320078",
+   "status": 200,
+   "sha256": "de8dc5a831dc15f9de6712f6c63df4e88e4dc8b7d3b181c954343fca25ed1b40"
+  },
+  {
+   "docket": "2026-5308",
+   "agency": "Brady Township (Clarion)",
+   "county": "Clarion",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=321000",
+   "status": 200,
+   "sha256": "c58d821d127d3b7ad053c5d2d0a973663348ec313958680c14984899cca529f0"
+  },
+  {
+   "docket": "2026-5323",
+   "agency": "River Valley School District",
+   "county": "Indiana",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=321022",
+   "status": 200,
+   "sha256": "4af86ec10a0d6e6c16888300c81cf8d2db4e551b4aa60190e12c1d1cfec05aff"
+  },
+  {
+   "docket": "2026-5335",
+   "agency": "Arnold City",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=321400",
+   "status": 200,
+   "sha256": "eac459d20c3dab3f3cc8ef0f2f59e644635f0909506ca1e3b3a7a07a19a359c8"
+  },
+  {
+   "docket": "2026-5401",
+   "agency": "City of Philadelphia Law Department",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=323896",
+   "status": 200,
+   "sha256": "44d0bbe7c112418999ade9ecd7829407111553416885937b95e01f77497cfdfc"
+  },
+  {
+   "docket": "2026-5415",
+   "agency": "Arnold City",
+   "county": "Westmoreland",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=322547",
+   "status": 200,
+   "sha256": "230c1def1c85a7b23153f9a7b0c375d317d98276fd8a5d24a8d25633f9115627"
+  },
+  {
+   "docket": "2026-5442",
+   "agency": "Gettysburg Borough",
+   "county": "Adams",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=323419",
+   "status": 200,
+   "sha256": "c888d060c833140a852e53af602a3e56d1f4f61fa9bf0093ed4f54424ce03820"
+  },
+  {
+   "docket": "2026-5461",
+   "agency": "York County",
+   "county": "York",
+   "excluded": "no Final Determination file",
+   "fileUrl": null,
+   "status": null,
+   "sha256": null
+  },
+  {
+   "docket": "2026-5490",
+   "agency": "Bentleyville Borough",
+   "county": "Washington",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=324478",
+   "status": 200,
+   "sha256": "df962c32ff9d83723d1a483b04f922fc1f2ec85a48ff495c7045283634597a44"
+  },
+  {
+   "docket": "2026-5559",
+   "agency": "Lehigh County Jail",
+   "county": "Lehigh",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=324820",
+   "status": 200,
+   "sha256": "9046018680f967312962b277dcc7002f0cd2e8c1c14c5e69d93cb0df8c212da0"
+  },
+  {
+   "docket": "2026-5570",
+   "agency": "Tilden Township",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=325767",
+   "status": 200,
+   "sha256": "ba9ca2a7bfb56c74ae4a4d923275608dce8267d3fc9fe25e827def97d3de4107"
+  },
+  {
+   "docket": "2026-5573",
+   "agency": "East Lansdowne Borough",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=325026",
+   "status": 200,
+   "sha256": "f056b622df7efdc016ea1de20eb8b82959a2361d86ec48528be3c8292e792fe8"
+  },
+  {
+   "docket": "2026-5625",
+   "agency": "Exeter Township (Berks)",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=325650",
+   "status": 200,
+   "sha256": "f76fcc3dca7978aa506ed5d5a44923c793e36fb1017da3c9cc94261e7bd2e6fa"
+  },
+  {
+   "docket": "2026-5627",
+   "agency": "Exeter Township (Berks)",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=325651",
+   "status": 200,
+   "sha256": "f76fcc3dca7978aa506ed5d5a44923c793e36fb1017da3c9cc94261e7bd2e6fa"
+  },
+  {
+   "docket": "2026-5628",
+   "agency": "Exeter Township (Berks)",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=325652",
+   "status": 200,
+   "sha256": "f76fcc3dca7978aa506ed5d5a44923c793e36fb1017da3c9cc94261e7bd2e6fa"
+  },
+  {
+   "docket": "2026-5629",
+   "agency": "Exeter Township (Berks)",
+   "county": "Berks",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=325654",
+   "status": 200,
+   "sha256": "f76fcc3dca7978aa506ed5d5a44923c793e36fb1017da3c9cc94261e7bd2e6fa"
+  },
+  {
+   "docket": "2026-5651",
+   "agency": "Delaware County Regional Water Quality Control Authority",
+   "county": "Delaware",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=325899",
+   "status": 200,
+   "sha256": "d75ce5e114865829f5cf687701c5d3a7fef165b58589efeb7fb81b923efb309a"
+  },
+  {
+   "docket": "2026-5733",
+   "agency": "Center Township (Indiana)",
+   "county": "Indiana",
+   "excluded": "file is not a PDF",
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=327926",
+   "status": 200,
+   "sha256": null
+  },
+  {
+   "docket": "2026-5745",
+   "agency": "Harrisburg City",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=327113",
+   "status": 200,
+   "sha256": "f795350b23268c7879fae0a677df2502d9421948659ea640f9772f0f37e4dda9"
+  },
+  {
+   "docket": "2026-5746",
+   "agency": "Masontown Borough",
+   "county": "Fayette",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=327115",
+   "status": 200,
+   "sha256": "f76514a09d05ac144fbf3ebee2e8f66f75a36ceeec714f1e5dbb1d6d6baaaaf2"
+  },
+  {
+   "docket": "2026-5797",
+   "agency": "City of Philadelphia Department of Prisons",
+   "county": "Philadelphia",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=328090",
+   "status": 200,
+   "sha256": "43d601560ab39ecd18a9446eac859fbe45445c19402278f30a08b426cf3afb5d"
+  },
+  {
+   "docket": "2026-5803",
+   "agency": "Bradford City Police Department",
+   "county": "Allegheny",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=327947",
+   "status": 200,
+   "sha256": "4d0ebcb2f049f44aec53546d5aafd9cd899edf808930b6bfbfccfc3b6ccb3dd1"
+  },
+  {
+   "docket": "2026-5837",
+   "agency": "Harrisburg City",
+   "county": "Dauphin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=328103",
+   "status": 200,
+   "sha256": "c3b9e7fd2f1ab7ffde4d8128300eccaea8e16cca433fe42a13bda19e5443dca9"
+  },
+  {
+   "docket": "2026-5852",
+   "agency": "Franklin County District Attorney's Office",
+   "county": "Franklin",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=328136",
+   "status": 200,
+   "sha256": "7a09a25f486a1d5b8240266c1e6c73976c390a8be1bf3c5469afa5ca3741edf6"
+  },
+  {
+   "docket": "2026-5858",
+   "agency": "Catasauqua Borough",
+   "county": "Lehigh",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=328194",
+   "status": 200,
+   "sha256": "7fe2b0c669245bbc2078966fa23026caf27351a21fb6351f922c1dcf7c9a1944"
+  },
+  {
+   "docket": "2026-5862",
+   "agency": "Bedford County",
+   "county": "Bedford",
+   "excluded": null,
+   "fileUrl": "https://www.openrecords.pa.gov/Appeals/DocketGetFile.cfm?id=328191",
+   "status": 200,
+   "sha256": "a8078ddd8741c42965f918364763701763dab1e5702438a936038d9851a0c162"
+  }
+ ]
+}

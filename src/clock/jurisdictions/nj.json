@@ -1,0 +1,292 @@
+{
+  "id": "nj",
+  "name": "New Jersey",
+  "law": "Open Public Records Act, N.J.S.A. 47:1A-1 et seq.",
+  "clock": {
+    "count": 7,
+    "unit": "business",
+    "words": "seven",
+    "unitWords": "business days",
+    "citation": "N.J.S.A. 47:1A-5(i)(1)",
+    "kind": "fixed",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "N.J.S.A. 47:1A-5(i)(1)",
+    "note": "The clock runs from the date the request is received (\"after receiving the request\"). OPRA has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. OPRA does not define business day; this table uses the State Agency Holiday Schedule as the closure list, less two State closures a local body can work through. The 7-day clock is the standard one. Commercial requests, and records that must be reviewed for compliance with P.L.2021, c.371, get 14 business days; that is shown as an event with its own rule, and the 7-day clock is kept as the earlier deadline."
+  },
+  "holidays": {
+    "citation": "N.J.S.A. 11A:6-24.1 (paid holidays for State government employees, as amended by P.L.2020, c.76); New Jersey State Agency Holiday Schedule",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans' Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Presidents Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Juneteenth",
+        "month": 6,
+        "weekday": 5,
+        "n": 3
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Columbus Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "easter": [],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "New Jersey State Agency holidays",
+    "note": "C.11A:6-24.1 lists the paid holidays for State government employees. Good Friday and any general election day are on that list, and state agencies close on them, but the list covers State employees only. N.J.S.A. 36:1-1 names both days, for bills, checks and notes. A city, county or school district can be open, so both are business days here. That gives the earlier deadline. An office that does close can enter it as a closure. The day after Thanksgiving is not on the list or the calendar, so it is a business day. Juneteenth is the third Friday in June by statute, and the calendar agrees for 2025 to 2027. A Saturday holiday moves to the Friday before and a Sunday holiday to the Monday after, as the calendar shows for Independence Day 2026 and 2027, Christmas 2027 and New Year's Day 2028. The Division of Revenue's bank holiday table is a different list (it shows Independence Day 2027 on July 4) and is not used."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "N.J.S.A. 47:1A-5(i)(1)",
+    "conditions": "A custodian who needs more time must notify the requestor of the additional response time within seven business days. The 14-business-day period for commercial requests and records under review is shown as an event. The statute sets no other day count.",
+    "notice": "Notice of the additional response time, within seven business days."
+  },
+  "events": [
+    {
+      "kind": "commercial request (14 business days)",
+      "words": "14 business days if the request is for a commercial purpose or if the records have to be reviewed by the public agency",
+      "citation": "N.J.S.A. 47:1A-5(i)(1)",
+      "rule": "commercial"
+    },
+    {
+      "kind": "notice of additional response time",
+      "words": "notify the requestor of the additional response time within seven business days",
+      "citation": "N.J.S.A. 47:1A-5(i)(1)",
+      "rule": "notice"
+    }
+  ],
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "N.J.S.A. 47:1A-5(i)(1)",
+      "quote": "a custodian of a government record shall grant access to a government record or deny a request for access to a government record as soon as possible, but not later than seven business days after receiving the request",
+      "urls": [
+        "https://pub.njleg.gov/Bills/2024/PL24/16_.HTM"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://pub.njleg.gov/Bills/2024/PL24/16_.HTM",
+            "found": true,
+            "sha256": "18ee1cc78d870014d5bf777fb951f2abd44d03915fcbfa2497b94f30807269fc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "commercial",
+      "citation": "N.J.S.A. 47:1A-5(i)(1)",
+      "quote": "or 14 business days if the request is for a commercial purpose or if the records have to be reviewed by the public agency",
+      "urls": [
+        "https://pub.njleg.gov/Bills/2024/PL24/16_.HTM"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://pub.njleg.gov/Bills/2024/PL24/16_.HTM",
+            "found": true,
+            "sha256": "18ee1cc78d870014d5bf777fb951f2abd44d03915fcbfa2497b94f30807269fc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "notice",
+      "citation": "N.J.S.A. 47:1A-5(i)(1)",
+      "quote": "the custodian shall notify the requestor of the additional response time within seven business days",
+      "urls": [
+        "https://pub.njleg.gov/Bills/2024/PL24/16_.HTM"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://pub.njleg.gov/Bills/2024/PL24/16_.HTM",
+            "found": true,
+            "sha256": "18ee1cc78d870014d5bf777fb951f2abd44d03915fcbfa2497b94f30807269fc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "N.J.S.A. 11A:6-24.1(a), as amended by P.L.2020, c.76",
+      "quote": "Paid holidays granted to all State government employees each calendar year shall be limited to the following:",
+      "urls": [
+        "https://njleg.state.nj.us/2020/Bills/AL20/76_.HTM"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://njleg.state.nj.us/2020/Bills/AL20/76_.HTM",
+            "found": true,
+            "sha256": "842a7f9429ecfc4472f3603270de89d71cd735a52af3c1e5d6f3485357fbd8a5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-list",
+      "citation": "N.J.S.A. 11A:6-24.1(a)(4), as amended by P.L.2020, c.76",
+      "quote": "the day designated and known as Good Friday",
+      "urls": [
+        "https://njleg.state.nj.us/2020/Bills/AL20/76_.HTM"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://njleg.state.nj.us/2020/Bills/AL20/76_.HTM",
+            "found": true,
+            "sha256": "842a7f9429ecfc4472f3603270de89d71cd735a52af3c1e5d6f3485357fbd8a5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "election-day",
+      "citation": "N.J.S.A. 11A:6-24.1(a)(13), as amended by P.L.2020, c.76",
+      "quote": "any general election day in this State",
+      "urls": [
+        "https://njleg.state.nj.us/2020/Bills/AL20/76_.HTM"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://njleg.state.nj.us/2020/Bills/AL20/76_.HTM",
+            "found": true,
+            "sha256": "842a7f9429ecfc4472f3603270de89d71cd735a52af3c1e5d6f3485357fbd8a5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2025",
+      "citation": "New Jersey, State Holidays, 2025 (State Agency Holiday Schedule)",
+      "quote": "State Holidays-2025 New Year's Day 01/01/2025 Wednesday Martin Luther King Jr. Day 01/20/2025 Monday Presidents Day 02/17/2025 Monday Good Friday 04/18/2025 Friday",
+      "urls": [
+        "https://www.nj.gov/nj/about/facts/holidays.shtml"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.nj.gov/nj/about/facts/holidays.shtml",
+            "found": true,
+            "sha256": "2b4199ce43899de2206e602e09f66b0d271418c3320c7b7519238c826355f4d9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2026",
+      "citation": "New Jersey, State Holidays, 2026 State Agency Holiday Schedule",
+      "quote": "2026 State Agency Holiday Schedule New Year's Day 01/01/2026 Thursday Martin Luther King Jr. Day 01/19/2026 Monday Presidents Day 02/16/2026 Monday Good Friday 04/03/2026 Friday",
+      "urls": [
+        "https://www.nj.gov/nj/about/facts/holidays.shtml"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.nj.gov/nj/about/facts/holidays.shtml",
+            "found": true,
+            "sha256": "2b4199ce43899de2206e602e09f66b0d271418c3320c7b7519238c826355f4d9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2027",
+      "citation": "New Jersey, State Holidays, 2027 (observed by State agencies)",
+      "quote": "The following holidays will be observed by State agencies in 2027 New Year's Day 01/01/2027 Friday Martin Luther King Jr. Day 01/18/2027 Monday Presidents Day 02/15/2027 Monday Good FriDay 03/26/2027 Friday",
+      "urls": [
+        "https://www.nj.gov/nj/about/facts/holidays.shtml"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.nj.gov/nj/about/facts/holidays.shtml",
+            "found": true,
+            "sha256": "2b4199ce43899de2206e602e09f66b0d271418c3320c7b7519238c826355f4d9"
+          }
+        ]
+      }
+    }
+  ]
+}

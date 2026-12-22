@@ -1,0 +1,20 @@
+[
+ {
+  "id": "H1",
+  "requestText": "Records about upgrading the audio and video equipment in the council chamber, including bids and streaming setup.",
+  "responsive": [
+   "P701",
+   "P702",
+   "P703"
+  ]
+ },
+ {
+  "id": "H2",
+  "requestText": "Records of any ransomware exercise or backup testing done by the city's IT staff this fall.",
+  "responsive": [
+   "P801",
+   "P802",
+   "P803"
+  ]
+ }
+]

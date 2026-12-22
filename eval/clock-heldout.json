@@ -1,0 +1,82 @@
+[
+ {
+  "received": "2026-03-04",
+  "due": "2026-03-11",
+  "why": "plain week"
+ },
+ {
+  "received": "2026-05-22",
+  "due": "2026-06-01",
+  "why": "Memorial Day"
+ },
+ {
+  "received": "2026-05-29",
+  "due": "2026-06-08",
+  "why": "June 3"
+ },
+ {
+  "received": "2026-07-03",
+  "due": "2026-07-10",
+  "why": "received Fri Jul 3, July 4 on Saturday"
+ },
+ {
+  "received": "2026-09-04",
+  "due": "2026-09-14",
+  "why": "Labor Day"
+ },
+ {
+  "received": "2026-10-09",
+  "due": "2026-10-19",
+  "why": "Columbus Day"
+ },
+ {
+  "received": "2026-11-10",
+  "due": "2026-11-18",
+  "why": "Veterans Day"
+ },
+ {
+  "received": "2026-11-25",
+  "due": "2026-12-03",
+  "why": "Thanksgiving"
+ },
+ {
+  "received": "2026-12-31",
+  "due": "2027-01-08",
+  "why": "New Year"
+ },
+ {
+  "received": "2027-01-14",
+  "due": "2027-01-25",
+  "why": "MLK and Lee Day"
+ },
+ {
+  "received": "2027-01-16",
+  "due": "2027-01-26",
+  "why": "received Saturday before MLK and Lee Day"
+ },
+ {
+  "received": "2025-09-01",
+  "due": "2025-09-08",
+  "why": "received on Labor Day 2025"
+ },
+ {
+  "received": "2025-06-27",
+  "due": "2025-07-07",
+  "why": "July 4 2025"
+ },
+ {
+  "received": "2025-11-26",
+  "due": "2025-12-04",
+  "why": "Thanksgiving 2025"
+ },
+ {
+  "received": "2026-02-11",
+  "due": "2026-02-20",
+  "why": "Lincoln and Washington"
+ },
+ {
+  "received": "2026-01-28",
+  "due": "2026-02-05",
+  "why": "Roosevelt Day"
+ }
+]

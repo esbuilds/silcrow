@@ -1,0 +1,77 @@
+{
+  "id": "in",
+  "name": "Indiana",
+  "law": "Access to Public Records Act, Indiana Code 5-14-3",
+  "clock": {
+    "count": 7,
+    "unit": "calendar",
+    "words": "seven (7)",
+    "unitWords": "calendar days",
+    "citation": "Indiana Code 5-14-3-9(c)",
+    "requires": "decide-and-notify"
+  },
+  "events": [
+    {
+      "kind": "deemed denial (in person or by telephone)",
+      "words": "twenty-four (24) hours",
+      "citation": "Indiana Code 5-14-3-9(b)(2)",
+      "rule": "deemed24"
+    }
+  ],
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Indiana Code 5-14-3-9(c)",
+    "note": "The statute counts the seven days from the date the agency receives the request and has no after-hours or closed-day rule, so the clock counts from the date received, which gives the earlier deadline. This clock is a deemed-denial date for a written request made by mail, by facsimile or through an electronic portal under section 3.3, not a response deadline. The statute sets no fixed response time for other requests: a request not denied must be answered 'within a reasonable time after the request is received' (IC 5-14-3-3). Email is not one of the three channels named in 9(c), so the seven-day date is not stated for email requests; a clerk should treat an email request as having no statutory day count. The 24-hour deemed denial in 9(b)(2) is for requests made in person or by telephone and is an event, not a counted due date, because 24 hours is not a calendar date count."
+  },
+  "holidays": {
+    "citation": "Not used: the clock counts calendar days",
+    "fixed": [],
+    "nth": [],
+    "easter": [],
+    "published": [],
+    "words": "Indiana state holidays",
+    "note": "The seven-day clock counts calendar days, so no holiday table is used."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Indiana Code 5-14-3-9(c)",
+      "quote": "If a person requests a copy or copies of a public record by mail, by facsimile, or through an electronic portal under section 3.3 of this chapter, a denial of disclosure does not occur until seven (7) days have elapsed from the date the public agency receives the request.",
+      "urls": [
+        "https://iga.in.gov/ic/2026/Title_5/Article_14/Chapter_3.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://iga.in.gov/ic/2026/Title_5/Article_14/Chapter_3.pdf",
+            "found": true,
+            "sha256": "dfd5c14c01bbdaf81f67cdd0df93513ba47e4fad9ce6dd782f625213c67e3df8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deemed24",
+      "citation": "Indiana Code 5-14-3-9(b)(2)",
+      "quote": "(2) twenty-four (24) hours elapse after any employee of the public agency refuses to permit inspection and copying of a public record when a request has been made;",
+      "urls": [
+        "https://iga.in.gov/ic/2026/Title_5/Article_14/Chapter_3.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://iga.in.gov/ic/2026/Title_5/Article_14/Chapter_3.pdf",
+            "found": true,
+            "sha256": "dfd5c14c01bbdaf81f67cdd0df93513ba47e4fad9ce6dd782f625213c67e3df8"
+          }
+        ]
+      }
+    }
+  ]
+}

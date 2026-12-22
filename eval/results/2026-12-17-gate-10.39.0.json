@@ -1,0 +1,90 @@
+{
+ "gate": "G6",
+ "at": "2026-12-17T21:06:57.881Z",
+ "version": "10.39.0",
+ "commit": "5c32bb1",
+ "site": "https://one-atlas-zize.atlassian.net",
+ "request": {
+  "key": "REC-75",
+  "status": "Resolved"
+ },
+ "checks": {
+  "queries": {
+   "ok": true,
+   "logPage": {
+    "id": "10223619",
+    "title": "Search record REC-75, 2026-12-17 21:06:13"
+   },
+   "persisted": {
+    "ran": 13,
+    "distinct": [
+     "userCreatedWhiteboards",
+     "assignedToRemoteLinks",
+     "userCreatedDatabases",
+     "reportedToRemoteLinks",
+     "userContributedWhiteboards",
+     "userContributedDatabases",
+     "connectorDocuments",
+     "reportedToLinkingPages",
+     "assignedToLinkingPages",
+     "userCreatedPages",
+     "userMentionedPages",
+     "userContributedPages",
+     "pageByAri"
+    ],
+    "rows": 136,
+    "errors": [],
+    "retried": []
+   },
+   "curated": {
+    "ran": 2,
+    "distinct": [
+     "atlassianUserReportedJiraWorkItems",
+     "atlassianUserAssignedJiraWorkItems"
+    ],
+    "rows": 9,
+    "errors": [],
+    "retried": []
+   },
+   "other": [
+    "Jira search (check)"
+   ]
+  },
+  "mcpTools": {
+   "ok": true,
+   "count": 10,
+   "names": [
+    "get-request",
+    "propose-scope",
+    "draft-decisions",
+    "explain-record",
+    "get-search-evidence",
+    "list-unresolved-leads",
+    "get-decision-coverage",
+    "get-request-clock",
+    "list-open-requests",
+    "verify-search-record"
+   ],
+   "source": "manifest.yml rovo:mcp responsive-mcp"
+  },
+  "validator": {
+   "ok": true,
+   "on": [
+    {
+     "workflow": "REC: Service Request Fulfilment workflow for Jira Service Management",
+     "transition": "Resolve this issue"
+    }
+   ],
+   "extension": "ari:cloud:ecosystem::extension/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928/static/responsive-validator"
+  },
+  "unauthorizedDecisionRefused": {
+   "ok": true,
+   "how": "test/authz.test.js: a resolver call without Resolve issues on the request gets { error } and never reaches the handler",
+   "tests": 3,
+   "pass": 3,
+   "fail": 0,
+   "live": "not run: no account on the site lacks Resolve issues"
+  }
+ },
+ "ok": true
+}

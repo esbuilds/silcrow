@@ -1,0 +1,11 @@
+{
+  "id": "id",
+  "what": "Days Idaho state offices close, from the Secretary of State's state holiday list, with the Saturday-to-Friday observance applied per Idaho Code 73-108. Only 2026 is copied so far; 2024, 2025 and 2027 are not yet matched to an official page.",
+  "years": {
+    "2026": {
+      "source": "Idaho Secretary of State, State Holidays (2026 list), with the observed Friday for Independence Day (Idaho Code 73-108)",
+      "url": "https://sos.idaho.gov/state-holidays/",
+      "dates": ["2026-01-01", "2026-01-19", "2026-02-16", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-10-12", "2026-11-11", "2026-11-26", "2026-12-25"]
+    }
+  }
+}

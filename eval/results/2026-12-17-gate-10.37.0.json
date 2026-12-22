@@ -1,0 +1,90 @@
+{
+ "gate": "G6",
+ "at": "2026-12-17T16:22:43.474Z",
+ "version": "10.37.0",
+ "commit": "1bf44c3",
+ "site": "https://one-atlas-zize.atlassian.net",
+ "request": {
+  "key": "REC-73",
+  "status": "Resolved"
+ },
+ "checks": {
+  "queries": {
+   "ok": true,
+   "logPage": {
+    "id": "9994241",
+    "title": "Search record REC-73, 2026-12-17 16:21:56"
+   },
+   "persisted": {
+    "ran": 13,
+    "distinct": [
+     "userCreatedWhiteboards",
+     "reportedToLinkingPages",
+     "reportedToRemoteLinks",
+     "userCreatedDatabases",
+     "userContributedWhiteboards",
+     "assignedToRemoteLinks",
+     "connectorDocuments",
+     "userContributedDatabases",
+     "assignedToLinkingPages",
+     "userCreatedPages",
+     "userContributedPages",
+     "userMentionedPages",
+     "pageByAri"
+    ],
+    "rows": 130,
+    "errors": [],
+    "retried": []
+   },
+   "curated": {
+    "ran": 2,
+    "distinct": [
+     "atlassianUserAssignedJiraWorkItems",
+     "atlassianUserReportedJiraWorkItems"
+    ],
+    "rows": 9,
+    "errors": [],
+    "retried": []
+   },
+   "other": [
+    "Jira search (check)"
+   ]
+  },
+  "mcpTools": {
+   "ok": true,
+   "count": 10,
+   "names": [
+    "get-request",
+    "propose-scope",
+    "draft-decisions",
+    "explain-record",
+    "get-search-evidence",
+    "list-unresolved-leads",
+    "get-decision-coverage",
+    "get-request-clock",
+    "list-open-requests",
+    "verify-search-record"
+   ],
+   "source": "manifest.yml rovo:mcp responsive-mcp"
+  },
+  "validator": {
+   "ok": true,
+   "on": [
+    {
+     "workflow": "REC: Service Request Fulfilment workflow for Jira Service Management",
+     "transition": "Resolve this issue"
+    }
+   ],
+   "extension": "ari:cloud:ecosystem::extension/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928/static/responsive-validator"
+  },
+  "unauthorizedDecisionRefused": {
+   "ok": true,
+   "how": "test/authz.test.js: a resolver call without Resolve issues on the request gets { error } and never reaches the handler",
+   "tests": 3,
+   "pass": 3,
+   "fail": 0,
+   "live": "not run: no account on the site lacks Resolve issues"
+  }
+ },
+ "ok": true
+}

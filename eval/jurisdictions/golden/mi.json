@@ -1,0 +1,16 @@
+{
+  "id": "mi",
+  "rule": "MCL 15.235(2): \"a public body shall, subject to subsection (10), respond to a request for a public record within 5 business days after the public body receives the request\". Counted by hand from the State of Michigan closure calendar (eval/jurisdictions/calendars/mi.json), less the days in its openForLocalBodies; the day of receipt is day zero, and the statute gives no closed-day roll-forward. No email receipt day added here.",
+  "cases": [
+    { "received": "2026-10-30", "due": "2026-11-06", "why": "Fri receipt; General Election Day (Tue Nov 3) is a State closure that a local body can work through, so it counts as day two; Fri Nov 6 is day five" },
+    { "received": "2026-11-25", "due": "2026-12-03", "why": "Wed receipt; Thanksgiving (Thu Nov 26) is closed; Fri Nov 27 is a State closure that a local body can work through, so it is day one; Thu Dec 3 is day five" },
+    { "received": "2026-12-21", "due": "2026-12-29", "why": "Mon receipt; Christmas Eve (Thu Dec 24) is a State closure that a local body can work through, so it is day three; Christmas (Fri Dec 25) is closed; Tue Dec 29 is day five" },
+    { "received": "2026-06-15", "due": "2026-06-23", "why": "Mon receipt; Juneteenth (Fri Jun 19) is closed, so Mon Jun 22 is day four" },
+    { "received": "2026-07-01", "due": "2026-07-09", "why": "Wed receipt; July 4 falls on Saturday, so offices close Fri Jul 3, which is skipped" },
+    { "received": "2026-02-10", "due": "2026-02-18", "why": "Tue receipt; Lincoln's Birthday (Thu Feb 12) is a legal holiday under MCL 435.101 but offices are open, so it counts; Presidents' Day (Mon Feb 16) is closed and skipped" },
+    { "received": "2026-12-30", "due": "2027-01-07", "why": "Wed receipt; New Year's Eve (Thu Dec 31) is a State closure that a local body can work through, so it is day one; New Year's Day (Fri Jan 1) is closed; Thu Jan 7 is day five" }
+  ],
+  "extended": [
+    { "received": "2026-10-05", "due": "2026-10-26", "why": "Mon receipt; five business days end Mon Oct 12 (Columbus Day is open for state offices); a 10-business-day extension notice adds Oct 13 through Oct 26" }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "sd",
+  "name": "South Dakota",
+  "law": "South Dakota Open Records, SDCL 1-27-1 et seq. (written request procedure at SDCL 1-27-37)",
+  "clock": {
+    "count": 10,
+    "unit": "business",
+    "words": "ten",
+    "unitWords": "business days",
+    "citation": "SDCL 1-27-37(1)",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "SDCL 1-27-37",
+    "note": "SDCL 1-27-37 counts ten business days from receipt of the request and has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. The respond-by sentence in subsection (1) may be met by granting, denying, or acknowledging receipt with an estimate of the time needed. Subsection (3) lets the officer ask for clarification; if the requester does not answer within ten business days, the request is deemed withdrawn. That is a withdrawal, not a pause of the clock, and it is not modeled as a toll. The statute does not say the clock stops while clarification is pending, so no toll is listed."
+  },
+  "holidays": {
+    "citation": "SDCL 1-5-1; state employee handbook, Holidays",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Presidents' Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Native Americans' Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "easter": [],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "note": "The statute also makes legal any day appointed by the President or the Governor for a public fast, thanksgiving or holiday. Those one-off days are not in the table; the statute does not list them and no official list is published here. Statehood Day (November 2) is a working holiday, not a closure, so it is a business day.",
+    "words": "South Dakota state holidays"
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "SDCL 1-27-37(2)",
+    "conditions": "Additional time under subsection (1)(c) may be based on the need to clarify the nature and scope of the request, locate and assemble the information, notify affected third persons or agencies, or decide whether any information is exempt. The statute sets no count.",
+    "notice": "A written acknowledgment that the request was received, with an estimate of the time reasonably required to respond."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "SDCL 1-27-37(1)",
+      "quote": "The public record officer shall promptly respond to the written request but in no event later than ten business days from receipt of the request.",
+      "urls": [
+        "https://sdlegislature.gov/api/Statutes/1-27-37.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://sdlegislature.gov/api/Statutes/1-27-37.html",
+            "found": true,
+            "sha256": "d1e97784a0e6485a23ed4750a6e4e7356435174fce2d2ac4d4a8d54315df7e93"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "SDCL 1-5-1",
+      "quote": "The first day of every week, known as Sunday; the first day of January, commonly known as New Year's Day; the third Monday in January, commonly known as Martin Luther King, Jr. Day; the third Monday in February, the anniversary of the birthdays of Lincoln and Washington; the last Monday of May, commonly known as Memorial Day; the nineteenth day of June, commonly known as Juneteenth; the fourth day of July, commonly known as Independence Day; the first Monday in September, commonly known as Labor Day; the second Monday in October, commonly known as Native Americans' Day; the eleventh day of November, known as Veterans' Day; the fourth Thursday in November, commonly known as Thanksgiving Day; and the twenty - fifth day of December, commonly known as Christmas Day; and every day appointed by the President of the United States, or by the Governor of this state for a public fast, thanksgiving, or holiday shall be observed in this state as a legal holiday.",
+      "urls": [
+        "https://sdlegislature.gov/api/Statutes/1-5-1.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://sdlegislature.gov/api/Statutes/1-5-1.html",
+            "found": true,
+            "sha256": "fb71db44d2c150628d5cd2ab79fa9a5c9efc38aa829adba6b34443014e4ae821"
+          }
+        ]
+      }
+    },
+    {
+      "id": "observed",
+      "citation": "SDCL 1-5-1",
+      "quote": "If the first day of January, the nineteenth day of June, the fourth day of July, the eleventh day of November, or the twenty - fifth day of December falls upon a Sunday, the Monday following is a legal holiday and shall be so observed; and if any such day falls upon a Saturday, the preceding Friday is a legal holiday and shall be so observed.",
+      "urls": [
+        "https://sdlegislature.gov/api/Statutes/1-5-1.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://sdlegislature.gov/api/Statutes/1-5-1.html",
+            "found": true,
+            "sha256": "fb71db44d2c150628d5cd2ab79fa9a5c9efc38aa829adba6b34443014e4ae821"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "State Employee Handbook (Bureau of Human Resources and Administration), Holidays",
+      "quote": "The State of South Dakota recognizes the following holidays:",
+      "urls": [
+        "https://bhraonline.sd.gov/handbook.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://bhraonline.sd.gov/handbook.pdf",
+            "found": true,
+            "sha256": "503515d63253b7f009b6eaf3a5df670f8742ee8411d2bfe62a8644b1c9098532"
+          }
+        ]
+      }
+    }
+  ]
+}

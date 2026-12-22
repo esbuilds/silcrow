@@ -1,0 +1,1053 @@
+[
+ {
+  "at": "2026-12-05T18:25:37.681Z",
+  "index": 0,
+  "rep": 0,
+  "id": "P303",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1588,
+  "usage": {
+   "input_tokens": 868,
+   "output_tokens": 259
+  },
+  "replyChars": 203,
+  "parsed": true,
+  "listed": 2,
+  "phrases": [
+   {
+    "kind": "a home address: where the person lives",
+    "count": 1,
+    "at": [
+     [
+      94,
+      31
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a home address: where the person lives",
+    "count": 1,
+    "at": [
+     [
+      146,
+      27
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [],
+   "dropped": 2
+  }
+ },
+ {
+  "at": "2026-12-05T18:25:40.358Z",
+  "index": 1,
+  "rep": 0,
+  "id": "P403",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 734,
+  "usage": {
+   "input_tokens": 842,
+   "output_tokens": 10
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:25:46.033Z",
+  "index": 2,
+  "rep": 0,
+  "id": "P201",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1112,
+  "usage": {
+   "input_tokens": 796,
+   "output_tokens": 91
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:25:49.616Z",
+  "index": 3,
+  "rep": 0,
+  "id": "P602",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1166,
+  "usage": {
+   "input_tokens": 797,
+   "output_tokens": 118
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:25:54.755Z",
+  "index": 4,
+  "rep": 0,
+  "id": "W12",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1233,
+  "usage": {
+   "input_tokens": 1153,
+   "output_tokens": 168
+  },
+  "replyChars": 135,
+  "parsed": true,
+  "listed": 1,
+  "phrases": [
+   {
+    "kind": "a phone number: the person's own number, such as a home, cell or callback number",
+    "count": 1,
+    "at": [
+     [
+      401,
+      14
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [],
+   "dropped": 1
+  }
+ },
+ {
+  "at": "2026-12-05T18:25:56.365Z",
+  "index": 5,
+  "rep": 0,
+  "id": "W11",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 992,
+  "usage": {
+   "input_tokens": 1045,
+   "output_tokens": 90
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:25:58.636Z",
+  "index": 6,
+  "rep": 0,
+  "id": "X1",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1815,
+  "usage": {
+   "input_tokens": 914,
+   "output_tokens": 336
+  },
+  "replyChars": 401,
+  "parsed": true,
+  "listed": 4,
+  "phrases": [
+   {
+    "kind": "a date of birth",
+    "count": 1,
+    "at": [
+     [
+      40,
+      10
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a home address: where the person lives",
+    "count": 1,
+    "at": [
+     [
+      156,
+      38
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a phone number: the person's own number, such as a home, cell or callback number",
+    "count": 1,
+    "at": [
+     [
+      209,
+      14
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "an email address: the person's own, not a work address",
+    "count": 1,
+    "at": [
+     [
+      227,
+      27
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [
+    [
+     40,
+     10
+    ]
+   ],
+   "dropped": 3
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:01.093Z",
+  "index": 7,
+  "rep": 0,
+  "id": "X2",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 2033,
+  "usage": {
+   "input_tokens": 907,
+   "output_tokens": 387
+  },
+  "replyChars": 258,
+  "parsed": true,
+  "listed": 4,
+  "phrases": [
+   {
+    "kind": "a Social Security number",
+    "count": 1,
+    "at": [
+     [
+      78,
+      11
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a driver's license number",
+    "count": 1,
+    "at": [
+     [
+      133,
+      11
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a financial account number",
+    "count": 1,
+    "at": [
+     [
+      200,
+      10
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a phone number",
+    "count": 1,
+    "at": [
+     [
+      271,
+      12
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [
+    [
+     78,
+     11
+    ],
+    [
+     133,
+     11
+    ],
+    [
+     200,
+     10
+    ],
+    [
+     271,
+     12
+    ]
+   ],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:02.738Z",
+  "index": 8,
+  "rep": 0,
+  "id": "X3",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1108,
+  "usage": {
+   "input_tokens": 1018,
+   "output_tokens": 120
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:05.514Z",
+  "index": 9,
+  "rep": 0,
+  "id": "X4",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 2185,
+  "usage": {
+   "input_tokens": 905,
+   "output_tokens": 395
+  },
+  "replyChars": 395,
+  "parsed": true,
+  "listed": 4,
+  "phrases": [
+   {
+    "kind": "a phone number: the person's own number, such as a home, cell or callback number",
+    "count": 1,
+    "at": [
+     [
+      109,
+      12
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a home address: where the person lives",
+    "count": 1,
+    "at": [
+     [
+      69,
+      14
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a home address: where the person lives",
+    "count": 1,
+    "at": [
+     [
+      188,
+      14
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "an email address: the person's own, not a work address",
+    "count": 1,
+    "at": [
+     [
+      219,
+      20
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [],
+   "dropped": 4
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:07.024Z",
+  "index": 10,
+  "rep": 0,
+  "id": "X5",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 933,
+  "usage": {
+   "input_tokens": 849,
+   "output_tokens": 73
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:09.277Z",
+  "index": 11,
+  "rep": 0,
+  "id": "X6",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1701,
+  "usage": {
+   "input_tokens": 877,
+   "output_tokens": 292
+  },
+  "replyChars": 186,
+  "parsed": true,
+  "listed": 3,
+  "phrases": [
+   {
+    "kind": "a home address",
+    "count": 1,
+    "at": [
+     [
+      57,
+      29
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a phone number",
+    "count": 1,
+    "at": [
+     [
+      145,
+      10
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a license plate",
+    "count": 1,
+    "at": [
+     [
+      186,
+      7
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [
+    [
+     57,
+     29
+    ],
+    [
+     145,
+     10
+    ],
+    [
+     186,
+     7
+    ]
+   ],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:11.315Z",
+  "index": 0,
+  "rep": 1,
+  "id": "P303",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1579,
+  "usage": {
+   "input_tokens": 868,
+   "output_tokens": 262
+  },
+  "replyChars": 203,
+  "parsed": true,
+  "listed": 2,
+  "phrases": [
+   {
+    "kind": "a home address: where the person lives",
+    "count": 1,
+    "at": [
+     [
+      94,
+      31
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a home address: where the person lives",
+    "count": 1,
+    "at": [
+     [
+      146,
+      27
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [],
+   "dropped": 2
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:12.656Z",
+  "index": 1,
+  "rep": 1,
+  "id": "P403",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 842,
+  "usage": {
+   "input_tokens": 842,
+   "output_tokens": 71
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:14.262Z",
+  "index": 2,
+  "rep": 1,
+  "id": "P201",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1175,
+  "usage": {
+   "input_tokens": 796,
+   "output_tokens": 68
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:16.211Z",
+  "index": 3,
+  "rep": 1,
+  "id": "P602",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1545,
+  "usage": {
+   "input_tokens": 797,
+   "output_tokens": 183
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:19.111Z",
+  "index": 4,
+  "rep": 1,
+  "id": "W12",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1338,
+  "usage": {
+   "input_tokens": 1153,
+   "output_tokens": 176
+  },
+  "replyChars": 135,
+  "parsed": true,
+  "listed": 1,
+  "phrases": [
+   {
+    "kind": "a phone number: the person's own number, such as a home, cell or callback number",
+    "count": 1,
+    "at": [
+     [
+      401,
+      14
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [],
+   "dropped": 1
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:23.394Z",
+  "index": 0,
+  "rep": 2,
+  "id": "P303",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1623,
+  "usage": {
+   "input_tokens": 868,
+   "output_tokens": 258
+  },
+  "replyChars": 203,
+  "parsed": true,
+  "listed": 2,
+  "phrases": [
+   {
+    "kind": "a home address: where the person lives",
+    "count": 1,
+    "at": [
+     [
+      94,
+      31
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a home address: where the person lives",
+    "count": 1,
+    "at": [
+     [
+      146,
+      27
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [],
+   "dropped": 2
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:24.944Z",
+  "index": 1,
+  "rep": 2,
+  "id": "P403",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 853,
+  "usage": {
+   "input_tokens": 842,
+   "output_tokens": 49
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:27.489Z",
+  "index": 2,
+  "rep": 2,
+  "id": "P201",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 972,
+  "usage": {
+   "input_tokens": 796,
+   "output_tokens": 68
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:29.269Z",
+  "index": 3,
+  "rep": 2,
+  "id": "P602",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1293,
+  "usage": {
+   "input_tokens": 797,
+   "output_tokens": 153
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:30.841Z",
+  "index": 4,
+  "rep": 2,
+  "id": "W12",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1119,
+  "usage": {
+   "input_tokens": 1153,
+   "output_tokens": 136
+  },
+  "replyChars": 135,
+  "parsed": true,
+  "listed": 1,
+  "phrases": [
+   {
+    "kind": "a phone number: the person's own number, such as a home, cell or callback number",
+    "count": 1,
+    "at": [
+     [
+      401,
+      14
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [],
+   "dropped": 1
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:38.565Z",
+  "index": 0,
+  "rep": 3,
+  "id": "P303",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 5267,
+  "usage": {
+   "input_tokens": 868,
+   "output_tokens": 256
+  },
+  "replyChars": 203,
+  "parsed": true,
+  "listed": 2,
+  "phrases": [
+   {
+    "kind": "a home address: where the person lives",
+    "count": 1,
+    "at": [
+     [
+      94,
+      31
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a home address: where the person lives",
+    "count": 1,
+    "at": [
+     [
+      146,
+      27
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [],
+   "dropped": 2
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:39.990Z",
+  "index": 1,
+  "rep": 3,
+  "id": "P403",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 912,
+  "usage": {
+   "input_tokens": 842,
+   "output_tokens": 48
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:41.635Z",
+  "index": 2,
+  "rep": 3,
+  "id": "P201",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 964,
+  "usage": {
+   "input_tokens": 796,
+   "output_tokens": 79
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:43.398Z",
+  "index": 3,
+  "rep": 3,
+  "id": "P602",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1342,
+  "usage": {
+   "input_tokens": 797,
+   "output_tokens": 179
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:44.959Z",
+  "index": 4,
+  "rep": 3,
+  "id": "W12",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1119,
+  "usage": {
+   "input_tokens": 1153,
+   "output_tokens": 164
+  },
+  "replyChars": 135,
+  "parsed": true,
+  "listed": 1,
+  "phrases": [
+   {
+    "kind": "a phone number: the person's own number, such as a home, cell or callback number",
+    "count": 1,
+    "at": [
+     [
+      401,
+      14
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [],
+   "dropped": 1
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:46.917Z",
+  "index": 0,
+  "rep": 4,
+  "id": "P303",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1530,
+  "usage": {
+   "input_tokens": 868,
+   "output_tokens": 251
+  },
+  "replyChars": 203,
+  "parsed": true,
+  "listed": 2,
+  "phrases": [
+   {
+    "kind": "a home address: where the person lives",
+    "count": 1,
+    "at": [
+     [
+      94,
+      31
+     ]
+    ],
+    "inTitle": false
+   },
+   {
+    "kind": "a home address: where the person lives",
+    "count": 1,
+    "at": [
+     [
+      146,
+      27
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [],
+   "dropped": 2
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:48.280Z",
+  "index": 1,
+  "rep": 4,
+  "id": "P403",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 854,
+  "usage": {
+   "input_tokens": 842,
+   "output_tokens": 58
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:49.722Z",
+  "index": 2,
+  "rep": 4,
+  "id": "P201",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 969,
+  "usage": {
+   "input_tokens": 796,
+   "output_tokens": 83
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:51.408Z",
+  "index": 3,
+  "rep": 4,
+  "id": "P602",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1248,
+  "usage": {
+   "input_tokens": 797,
+   "output_tokens": 126
+  },
+  "replyChars": 15,
+  "parsed": true,
+  "listed": 0,
+  "phrases": [],
+  "product": {
+   "kept": [],
+   "dropped": 0
+  }
+ },
+ {
+  "at": "2026-12-05T18:26:53.156Z",
+  "index": 4,
+  "rep": 4,
+  "id": "W12",
+  "promptVersion": "r1",
+  "model": "claude-haiku-5-5",
+  "modelMs": 1253,
+  "usage": {
+   "input_tokens": 1153,
+   "output_tokens": 169
+  },
+  "replyChars": 135,
+  "parsed": true,
+  "listed": 1,
+  "phrases": [
+   {
+    "kind": "a phone number: the person's own number, such as a home, cell or callback number",
+    "count": 1,
+    "at": [
+     [
+      401,
+      14
+     ]
+    ],
+    "inTitle": false
+   }
+  ],
+  "product": {
+   "kept": [],
+   "dropped": 1
+  }
+ }
+]

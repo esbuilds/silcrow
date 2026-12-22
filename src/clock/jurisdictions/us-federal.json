@@ -1,0 +1,586 @@
+{
+  "id": "us-federal",
+  "name": "Federal (FOIA)",
+  "law": "Freedom of Information Act, 5 U.S.C. 552",
+  "clock": {
+    "count": 20,
+    "unit": "business",
+    "words": "20",
+    "unitWords": "working days",
+    "citation": "5 U.S.C. 552(a)(6)(A)(i)",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "5 U.S.C. 552(a)(6)(A)(i)",
+    "note": "The statute counts from \"the receipt\" and sets no after-hours rule, so the clock counts from the date received, which gives the earlier deadline. A request sent to the wrong part of an agency starts the clock when the right part receives it, and no later than ten days after a part designated to receive requests does. The agency may pause the clock once while it waits for information it asked the requester for, and while it clarifies fees with the requester (5 U.S.C. 552(a)(6)(A)(ii)). Enter the received date that applies."
+  },
+  "holidays": {
+    "citation": "5 U.S.C. 6103(a), (b)(1); Executive Order 11582, sec. 3(a)",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth National Independence Day",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Birthday of Martin Luther King, Jr.",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Washington's Birthday",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Columbus Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "note": "Days a President closes offices by order (Christmas Eve, a day of mourning) aren't legal public holidays under 5 U.S.C. 6103(a), so the clock counts them, which gives the earlier deadline. Inauguration Day (6103(c)) covers only the Washington, D.C. area and isn't counted.",
+    "words": "federal legal public holidays"
+  },
+  "extension": {
+    "count": 10,
+    "unit": "business",
+    "citation": "5 U.S.C. 552(a)(6)(B)(i)",
+    "conditions": "Unusual circumstances: records in other offices, a voluminous amount of records, or consultation with another agency (552(a)(6)(B)(iii)).",
+    "notice": "Written notice to the requester setting forth the unusual circumstances and the date a determination is expected to be dispatched."
+  },
+  "tolls": [
+    "information",
+    "fees"
+  ],
+  "exemptions": "foia",
+  "text": {
+    "agencyWho": "a federal agency",
+    "recordCite": "5 U.S.C. 552(f)(2)",
+    "appeal": "If you disagree with this determination, you may appeal to the head of the agency within the period the agency sets, which is not less than 90 days after the date of this response, and you may seek dispute resolution services from the agency's FOIA Public Liaison or the Office of Government Information Services (5 U.S.C. 552(a)(6)(A)(i)(III)).",
+    "separation": "5 U.S.C. 552(b): \"Any reasonably segregable portion of a record shall be provided to any person requesting such record after deletion of the portions which are exempt under this subsection.\"",
+    "draftPlace": "You draft records decisions for a clerk at a federal agency answering a request under the Freedom of Information Act (5 U.S.C. 552). You see one record at a time. The clerk reviews every draft and makes the decision. The reason and the quote are shown only to the clerk. For a withholding, the explanation is sent to the requester in the response letter if the clerk agrees.",
+    "draftPresumption": "Under the Freedom of Information Act an agency withholds information only if it reasonably foresees that disclosure would harm an interest an exemption protects, or the law prohibits disclosure (5 U.S.C. 552(a)(8)(A)). Withhold only when the record's own text clearly fits the statute text of one exemption. If it doesn't clearly fit, release.",
+    "recordPhrase": "covers information \"maintained by an agency in any format, including an electronic format.\""
+  },
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "5 U.S.C. 552(a)(6)(A)(i)",
+      "quote": "determine within 20 days (excepting Saturdays, Sundays, and legal public holidays) after the receipt of any such request whether to comply with such request and shall immediately notify the person making such request of",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "5 U.S.C. 552(a)(6)(B)(i)",
+      "quote": "No such notice shall specify a date that would result in an extension for more than ten working days, except as provided in clause (ii) of this subparagraph.",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "5 U.S.C. 6103(a)",
+      "quote": "The following are legal public holidays: New Year's Day, January 1. Birthday of Martin Luther King, Jr., the third Monday in January. Washington's Birthday, the third Monday in February. Memorial Day, the last Monday in May. Juneteenth National Independence Day, June 19. Independence Day, July 4. Labor Day, the first Monday in September. Columbus Day, the second Monday in October. Veterans Day, November 11. Thanksgiving Day, the fourth Thursday in November. Christmas Day, December 25.",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partIII-subpartE-chap61-subchapI-sec6103.htm",
+        "https://www.law.cornell.edu/uscode/text/5/6103"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partIII-subpartE-chap61-subchapI-sec6103.htm",
+            "found": true,
+            "sha256": "0c3ef0793a5a8106354d3d3f3d4dc0e9aa9de7803325d01ca95048ff9c4cd806"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/6103",
+            "found": true,
+            "sha256": "f3a1e6815a51b9f803da5a2816f5d7108d8e68202853fae04968e5f35305fb9d"
+          }
+        ]
+      }
+    },
+    {
+      "id": "observed-saturday",
+      "citation": "5 U.S.C. 6103(b)(1)",
+      "quote": "Instead of a holiday that occurs on a Saturday, the Friday immediately before is a legal public holiday for",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partIII-subpartE-chap61-subchapI-sec6103.htm",
+        "https://www.law.cornell.edu/uscode/text/5/6103"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partIII-subpartE-chap61-subchapI-sec6103.htm",
+            "found": true,
+            "sha256": "0c3ef0793a5a8106354d3d3f3d4dc0e9aa9de7803325d01ca95048ff9c4cd806"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/6103",
+            "found": true,
+            "sha256": "f3a1e6815a51b9f803da5a2816f5d7108d8e68202853fae04968e5f35305fb9d"
+          }
+        ]
+      }
+    },
+    {
+      "id": "observed-sunday",
+      "citation": "Executive Order 11582, sec. 3(a)",
+      "quote": "shall be excused from work on the next workday of his basic workweek whenever a holiday falls on Sunday.",
+      "urls": [
+        "https://www.archives.gov/federal-register/codification/executive-order/11582.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.archives.gov/federal-register/codification/executive-order/11582.html",
+            "found": true,
+            "sha256": "500649aa00b22fd8d7ca39f86e1cb6fceebb1cf84aede5473d63885de485967f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b1",
+      "citation": "5 U.S.C. 552(b)(1)",
+      "quote": "(A) specifically authorized under criteria established by an Executive order to be kept secret in the interest of national defense or foreign policy and (B) are in fact properly classified pursuant to such Executive order;",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b2",
+      "citation": "5 U.S.C. 552(b)(2)",
+      "quote": "related solely to the internal personnel rules and practices of an agency;",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b3",
+      "citation": "5 U.S.C. 552(b)(3)",
+      "quote": "specifically exempted from disclosure by statute (other than section 552b of this title), if that statute--(A)(i) requires that the matters be withheld from the public in such a manner as to leave no discretion on the issue; or (ii) establishes particular criteria for withholding or refers to particular types of matters to be withheld; and (B) if enacted after the date of enactment of the OPEN FOIA Act of 2009, specifically cites to this paragraph.",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b4",
+      "citation": "5 U.S.C. 552(b)(4)",
+      "quote": "trade secrets and commercial or financial information obtained from a person and privileged or confidential;",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b5",
+      "citation": "5 U.S.C. 552(b)(5)",
+      "quote": "inter-agency or intra-agency memorandums or letters that would not be available by law to a party other than an agency in litigation with the agency, provided that the deliberative process privilege shall not apply to records created 25 years or more before the date on which the records were requested;",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b6",
+      "citation": "5 U.S.C. 552(b)(6)",
+      "quote": "personnel and medical files and similar files the disclosure of which would constitute a clearly unwarranted invasion of personal privacy;",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b7",
+      "citation": "5 U.S.C. 552(b)(7)",
+      "quote": "records or information compiled for law enforcement purposes, but only to the extent that the production of such law enforcement records or information (A) could reasonably be expected to interfere with enforcement proceedings, (B) would deprive a person of a right to a fair trial or an impartial adjudication, (C) could reasonably be expected to constitute an unwarranted invasion of personal privacy, (D) could reasonably be expected to disclose the identity of a confidential source, including a State, local, or foreign agency or authority or any private institution which furnished information on a confidential basis, and, in the case of a record or information compiled by criminal law enforcement authority in the course of a criminal investigation or by an agency conducting a lawful national security intelligence investigation, information furnished by a confidential source, (E) would disclose techniques and procedures for law enforcement investigations or prosecutions, or would disclose guidelines for law enforcement investigations or prosecutions if such disclosure could reasonably be expected to risk circumvention of the law, or (F) could reasonably be expected to endanger the life or physical safety of any individual;",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b8",
+      "citation": "5 U.S.C. 552(b)(8)",
+      "quote": "contained in or related to examination, operating, or condition reports prepared by, on behalf of, or for the use of an agency responsible for the regulation or supervision of financial institutions; or",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exemption-b9",
+      "citation": "5 U.S.C. 552(b)(9)",
+      "quote": "geological and geophysical information and data, including maps, concerning wells.",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "segregable",
+      "citation": "5 U.S.C. 552(b)",
+      "quote": "Any reasonably segregable portion of a record shall be provided to any person requesting such record after deletion of the portions which are exempt under this subsection.",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "record",
+      "citation": "5 U.S.C. 552(f)(2)(A)",
+      "quote": "any information that would be an agency record subject to the requirements of this section when maintained by an agency in any format, including an electronic format;",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "appeal",
+      "citation": "5 U.S.C. 552(a)(6)(A)(i)(III)",
+      "quote": "the right of such person to appeal to the head of the agency, within a period determined by the head of the agency that is not less than 90 days after the date of such adverse determination;",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "foreseeable-harm",
+      "citation": "5 U.S.C. 552(a)(8)(A)(i)",
+      "quote": "the agency reasonably foresees that disclosure would harm an interest protected by an exemption described in subsection (b); or",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "receipt",
+      "citation": "5 U.S.C. 552(a)(6)(A)(ii)",
+      "quote": "The 20-day period under clause (i) shall commence on the date on which the request is first received by the appropriate component of the agency, but in any event not later than ten days after the request is first received by any component of the agency that is designated in the agency's regulations under this section to receive requests under this section.",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+        "https://www.law.cornell.edu/uscode/text/5/552"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:00:42.528Z",
+        "results": [
+          {
+            "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+            "found": true,
+            "sha256": "8f49ae74e3f35df541b2f42369dc427beb675d4f8000a1e0c0da7ca17c619173"
+          },
+          {
+            "url": "https://www.law.cornell.edu/uscode/text/5/552",
+            "found": true,
+            "sha256": "72af192b5f0ac7d338ab1b454b51348ab08b3d05bfdb194eea78360ebaf94d27"
+          }
+        ]
+      }
+    }
+  ]
+}

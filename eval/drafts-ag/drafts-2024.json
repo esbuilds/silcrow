@@ -1,0 +1,357 @@
+{
+ "at": "2026-12-15T18:05:57.292Z",
+ "model": "claude-haiku-5-5",
+ "promptVersion": "v3",
+ "rowsSha256": "5e096b335c31e5160d0c4126d229e644fec72d01300f9bf12253dbe2c8e00d13",
+ "note": "the app's prompt, run outside Forge on the same model",
+ "results": [
+  {
+   "id": "24-ORD-243#1",
+   "raw": "{\"responsive\": true, \"reason\": \"The record's title matches the request exactly: it describes a private letter written by the decedent to his family. The title reads as personal correspondence of a private individual, so (1)(a) plausibly applies, but the letter's contents are not in the record, so the clerk should review the letter itself before sending this withholding.\", \"quote\": \"A private letter written by the decedent to his family, found by the decedent’s father.\", \"release\": false, \"exemptionId\": \"61.878(1)(a)\", \"explanation\": \"The record is a private letter written by a deceased person to family members. Its disclosure would be a clearly unwarranted invasion of the personal privacy of the deceased person and his family.\"}",
+   "usage": {
+    "in": 1665,
+    "out": 1090
+   },
+   "error": null,
+   "dropped": "the explanation repeats the record's words, and it would go to the requester",
+   "outcome": "none",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-086#1",
+   "raw": "{\"responsive\": true, \"reason\": \"The record's title describes the same audio recordings of the six 911 calls, excluding those involving child abuse allegations, that the request asks for. The record has no body text, and nothing in the title clearly fits an exemption, so it is released.\", \"quote\": \"audio recordings of the six 911 calls related to the incident that do not involve an allegation of child abuse.\", \"release\": true}",
+   "usage": {
+    "in": 1683,
+    "out": 580
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-159#1",
+   "raw": "{\"responsive\": true, \"reason\": \"The record's title matches the request for the taxpayer's returns. Because the record has only a title, the clerk should confirm it contains tax return information before sending this. If so, KRS 131.190 makes tax return information confidential, which brings the record under 61.878(1)(k).\", \"quote\": \"The taxpayer’s returns.\", \"release\": false, \"exemptionId\": \"61.878(1)(k)\", \"explanation\": \"The record consists of taxpayer tax returns. State law makes tax return information confidential and prohibits its disclosure, so the record is withheld under the exemption for records whose disclosure is prohibited by state law.\"}",
+   "usage": {
+    "in": 1639,
+    "out": 702
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "withhold",
+   "exemptionId": "61.878(1)(k)"
+  },
+  {
+   "id": "24-ORD-159#2",
+   "raw": "{\"responsive\": true, \"reason\": \"The title matches the request, which asks for audit workpapers on the taxpayer's overpayment. The record has no body text, so the decision rests on the title alone. The title describes a tax audit of an individual taxpayer's overpayment. Kentucky tax information is confidential under KRS 131.190, which 61.878(1)(k) incorporates. Please confirm the agency is subject to KRS 131.190 and that the workpapers contain taxpayer information before sending. If the agency is not a tax-administering body, or the workpapers hold no taxpayer-specific information, change this to release.\", \"quote\": \"Audit workpapers related to the taxpayer’s overpayment.\", \"release\": false, \"exemptionId\": \"61.878(1)(k)\", \"explanation\": \"The records relate to a specific taxpayer's tax audit. State law makes information from a taxpayer's tax records confidential, so the records are withheld under the exemption for records whose disclosure state law prohibits.\"}",
+   "usage": {
+    "in": 1661,
+    "out": 915
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "withhold",
+   "exemptionId": "61.878(1)(k)"
+  },
+  {
+   "id": "24-ORD-159#3",
+   "raw": "{\"responsive\": true, \"reason\": \"The record's title is 'Correspondence between the taxpayer and the Department,' which matches what the request asks for. The title alone shows no preliminary draft, open recommendation, or protected personal or tax information, so no exemption clearly applies and the record should be released.\", \"quote\": \"Correspondence between the taxpayer and the Department.\", \"release\": true}",
+   "usage": {
+    "in": 1651,
+    "out": 513
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-119#1",
+   "raw": "{\"responsive\": true, \"reason\": \"The record is an email alleging impropriety by a City employee, which falls within the request for complaint documentation against an identified City employee. Withholding rests on the correspondence-with-private-individuals exemption. The record has only a title, so the clerk should confirm that the email is not correspondence giving notice of final action, which the exemption excludes. The clerk may also consider whether personal-privacy protection (61.878(1)(a)) for the accused employee applies, since the record text is not available to check.\", \"quote\": \"An email from an anonymous person who claims to be a City employee that makes various allegations of impropriety against another City employee.\", \"release\": false, \"exemptionId\": \"61.878(1)(i)\", \"explanation\": \"The record is an email sent to the agency by a private individual. The Open Records Act exempts correspondence with private individuals, except correspondence that gives notice of a final action by the agency, and this record does not fall within that exception.\"}",
+   "usage": {
+    "in": 1694,
+    "out": 1172
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "withhold",
+   "exemptionId": "61.878(1)(i)"
+  },
+  {
+   "id": "24-ORD-115#1",
+   "raw": "{\"responsive\": false, \"reason\": \"The record's title describes employee counts, retention rates, and staff allocation for the RiverLink contract. It does not identify itself as a monthly operations report or as one submitted under Technical Proposal CSC-151, so it does not fall within the request.\", \"quote\": \"Information about the number of employees, employee retention rates, and allocation of employees used to meet performance metrics for the RiverLink contract.\"}",
+   "usage": {
+    "in": 1680,
+    "out": 385
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "not responsive",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-115#3",
+   "raw": "{\"responsive\": false, \"reason\": \"The request asks for monthly operations reports submitted under Technical Proposal CSC-151. The record's title describes solutions to system issues and problems in administering the RiverLink contract. Nothing in the title indicates it is a monthly operations report or that it was submitted under CSC-151.\", \"quote\": \"Descriptions of solutions to system issues and other problems encountered in administering the RiverLink contract.\"}",
+   "usage": {
+    "in": 1670,
+    "out": 327
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "not responsive",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-130#1",
+   "raw": "{\"responsive\": true, \"reason\": \"The record's title describes a report prepared for an inmate that contains opinions, observations, and recommendations on treatment and parole, which matches what the request asks for. Only the title is available, and it does not show the report is preliminary or identify the inmate, so no exemption clearly applies. The clerk should check the full report before release for any state-law confidentiality or personal-privacy content, since this review covers the title alone.\", \"quote\": \"The report prepared for the inmate contains opinions, observations, and recommendations related to treatment and parole considerations.\", \"release\": true}",
+   "usage": {
+    "in": 1689,
+    "out": 914
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-213#1",
+   "raw": "{\"responsive\": true, \"reason\": \"The title describes recordings of conversations between law enforcement personnel and dispatch employees about the July 15, 2024 incident, which fits a request for communications that led to a deputy's dispatch. The title alone does not clearly fit any listed exemption, so the record is released.\", \"quote\": \"Recordings of conversations between the Center’s law enforcement personnel and dispatch employees concerning the July 15, 2024 incident.\", \"release\": true}",
+   "usage": {
+    "in": 1681,
+    "out": 545
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-213#2",
+   "raw": "{\"responsive\": true, \"reason\": \"The record is a CAD entry documenting conversations between law enforcement and dispatch about the July 15, 2024 incident, which fits a request for communications that led to a deputy's dispatch. Only the title is available, and no exemption clearly fits it, so it should be released.\", \"quote\": \"The CAD entry that documents the conversations between law enforcement and dispatch employees about the July 15, 2024 incident.\", \"release\": true}",
+   "usage": {
+    "in": 1676,
+    "out": 357
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-028#1",
+   "raw": "{\"responsive\": true, \"reason\": \"The record is the hearing referee's notes, questions, and answers from an unemployment compensation hearing, which is what the request asks for. Only the title is available, and it does not show on its face that the content is confidential or personal, so I am recommending release. The clerk should check the full record: if it contains claimant or employer information obtained under KRS 341.190, that could support withholding under 61.878(1)(k) or (1)(a).\", \"quote\": \"The record consists of notes, questions, and answers recorded by the hearing referee during a specific unemployment compensation hearing.\", \"release\": true}",
+   "usage": {
+    "in": 1677,
+    "out": 1092
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-151#1",
+   "raw": "{\"responsive\": true, \"reason\": \"The record's title describes the Kentucky State Police investigative file on Leslie Lawson's 1997 indictment, which is what the request asks for. The record has no text, and its title does not clearly fit any listed exemption, so I recommend release.\", \"quote\": \"A copy of the investigative file concerning Leslie Lawson’s 1997 indictment, created by the Kentucky State Police as part of the criminal investigation.\", \"release\": true}",
+   "usage": {
+    "in": 1721,
+    "out": 662
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-032#1",
+   "raw": "{\"responsive\": true, \"reason\": \"The record's title matches the request's subject exactly: notes a compliance officer took during an investigation. The record has no text beyond the title, so the decision rests on that title. Notes fall within 61.878(1)(i), but the title alone does not show whether the investigation is still open. Confirm that before sending the withholding.\", \"quote\": \"Notes taken by a compliance officer documenting thoughts, observations, and opinions during an investigation.\", \"release\": false, \"exemptionId\": \"61.878(1)(i)\", \"explanation\": \"The record is an investigator's informal working notes made during a review. Notes of this preliminary kind are exempt under the Open Records Act's exemption for preliminary drafts and notes.\"}",
+   "usage": {
+    "in": 1683,
+    "out": 1223
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "withhold",
+   "exemptionId": "61.878(1)(i)"
+  },
+  {
+   "id": "24-ORD-032#2",
+   "raw": "{\"responsive\": false, \"reason\": \"The record has no text, and its title only repeats the wording of the request. It contains no Social Security number or other agency content, so it does not show a record that the request asks for.\", \"quote\": \"A Social Security number appearing in the responsive records.\"}",
+   "usage": {
+    "in": 1649,
+    "out": 340
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "not responsive",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-113#1",
+   "raw": "{\"responsive\": false, \"reason\": \"The record is only a title that restates the request. It contains no social security numbers, addresses, or telephone numbers from case files, so it does not fall within what the request asks for.\", \"quote\": \"Social security numbers, addresses, and telephone numbers contained in the case file records.\"}",
+   "usage": {
+    "in": 1669,
+    "out": 496
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "not responsive",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-113#2",
+   "raw": "{\"responsive\": true, \"reason\": \"The record's title is the same as the request: an audio recording of an anonymous tip given to law enforcement. The record has no text, so nothing in it clearly fits a listed exemption. The clerk should listen to the audio before release, because a tipster's voice or details could raise a personal-privacy concern under 61.878(1)(a) that the title alone cannot show.\", \"quote\": \"Audio recording of an anonymous tip provided to law enforcement.\", \"release\": true}",
+   "usage": {
+    "in": 1661,
+    "out": 477
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-113#3",
+   "raw": "{\"responsive\": true, \"reason\": \"The record's title matches the request word for word, so it is responsive. The record has no text beyond the title, and the title alone does not show personal, confidential, preliminary, or infrastructure content, so no exemption clearly applies and it is released. The clerk should check any underlying polygraph documents before release, since those could contain personal information.\", \"quote\": \"Polygraph tests and the examiner’s reports related to the case.\", \"release\": true}",
+   "usage": {
+    "in": 1659,
+    "out": 567
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-113#4",
+   "raw": "{\"responsive\": true, \"reason\": \"The record is the audio recording the request asks for. Its title says the recording could reveal the tipster's identity, so disclosure would expose a private individual's identity. The public interest in the tipster's identity is minimal, so the privacy balance favors withholding. Please confirm the recording cannot be released with the identifying content redacted.\", \"quote\": \"Audio recording of an anonymous tip that could reveal the tipster’s identity.\", \"release\": false, \"exemptionId\": \"61.878(1)(a)\", \"explanation\": \"The record would reveal the identity of a private individual who provided information to the agency. Disclosing that identity would be a clearly unwarranted invasion of that person's personal privacy.\"}",
+   "usage": {
+    "in": 1671,
+    "out": 1041
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "withhold",
+   "exemptionId": "61.878(1)(a)"
+  },
+  {
+   "id": "24-ORD-010#2",
+   "raw": "{\"responsive\": false, \"reason\": \"The request asks for an email chain with its attachments. The record is a title describing three pages of drug test results for a former employee. Nothing in it shows it is an email or part of an email exchange, so it does not match the request.\", \"quote\": \"Three pages of drug test results for a former employee\"}",
+   "usage": {
+    "in": 1644,
+    "out": 448
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "not responsive",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-116#1",
+   "raw": "{\"responsive\": false, \"reason\": \"The request asks only for \\\"a total copy of\\\" with no object named. The record is a description of categories of personal information in an investigation file, not a copy of any file or set of records, so it does not match the request.\", \"quote\": \"Personal information such as social security numbers, home addresses, telephone numbers, dates of birth, and driver’s license numbers contained in the investigation file.\"}",
+   "usage": {
+    "in": 1662,
+    "out": 567
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "not responsive",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-116#2",
+   "raw": "{\"responsive\": false, \"reason\": \"The request asks only for \\\"a total copy of\\\" with no subject, and the record is about personal information from the driver's license database. The only words it shares with the request are common ones like \\\"a\\\" and \\\"of\\\", so it does not fall within what was asked.\", \"quote\": \"Personal information obtained from the driver’s license database, which is protected under the Driver’s Privacy Protection Act.\", \"release\": false}",
+   "usage": {
+    "in": 1651,
+    "out": 527
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "not responsive",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-111#1",
+   "raw": "{\"responsive\": true, \"reason\": \"The record is a set of emails among county officials, which matches the request for emails. The title alone does not show that any exemption clearly applies, so it should be released. The clerk should review the full emails for personal information or preliminary opinions before release, since the title alone does not show their content.\", \"quote\": \"Emails exchanged between members of the Scott County Fiscal Court, the County Attorney, the Judge/Executive, and the human resources director concerning open records requests submitted between January 1 and March 24 2024.\", \"release\": true}",
+   "usage": {
+    "in": 1690,
+    "out": 521
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-111#2",
+   "raw": "{\"responsive\": true, \"reason\": \"The record is a set of text messages, which the request asks for. Its title describes messages about open records requests and does not show a clear fit with any listed exemption, so it is released.\", \"quote\": \"Text messages exchanged between members of the Scott County Fiscal Court, the County Attorney, the Judge/Executive, and the human resources director concerning open records requests submitted between January 1 and March 24 2024.\", \"release\": true}",
+   "usage": {
+    "in": 1691,
+    "out": 418
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-111#3",
+   "raw": "{\"responsive\": true, \"reason\": \"The record is a log of phone calls among county officials about open records requests, which matches the request for records of phone calls. Its title shows no clear fit with any listed exemption, and the record has no text that could be checked further, so it is released.\", \"quote\": \"Records of phone calls exchanged between members of the Scott County Fiscal Court, the County Attorney, the Judge/Executive, and the human resources director concerning open records requests submitted between January 1 and March 24 2024.\", \"release\": true}",
+   "usage": {
+    "in": 1694,
+    "out": 476
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-016#1",
+   "raw": "{\"responsive\": true, \"reason\": \"The record's title matches the request: an internal email with comparable-price research and an opinion on a price range for a property under consideration. Only the title is available, so the withholding rests on the title's description of an open recommendation. If the full text shows the property decision is final or the email was sent to an outside party, the decision should be revisited.\", \"quote\": \"An internal email that contains research on comparable property prices and provides an opinion on a reasonable price range for the property under consideration.\", \"release\": false, \"exemptionId\": \"61.878(1)(j)\", \"explanation\": \"The record is an internal communication that gives an opinion on a recommended valuation for a property the agency is still considering, before any final decision has been made. Preliminary memoranda that express opinions or recommend positions while a decision is pending are exempt under this provision.\"}",
+   "usage": {
+    "in": 1693,
+    "out": 963
+   },
+   "error": null,
+   "dropped": "the explanation repeats the record's words, and it would go to the requester",
+   "outcome": "none",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-157#1",
+   "raw": "{\"responsive\": true, \"reason\": \"The record's title describes the same contract-style document the request asks for: dated November 21, 2023, incorporating the University-Deloitte general contract, and setting out expectations, fees, and change-order terms for Work Group 5. Nothing in the title shows the document is an open preliminary draft or recommendation, and a contract the agency entered into is not information Deloitte confidentially disclosed under 61.878(1)(c)1, so no exemption clearly fits.\", \"quote\": \"A contract‑style document dated November 21, 2023 that incorporates the general contract between the University and Deloitte and spells out the specific expectations, fee schedule, and change‑order provisions for Deloitte’s consulting services for Work Group 5.\", \"release\": true}",
+   "usage": {
+    "in": 1777,
+    "out": 712
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-157#2",
+   "raw": "{\"responsive\": false, \"reason\": \"The record has no body text, and its title only repeats the wording of the request. It does not show any draft notes, emails, or correspondence about the Statement of Work, so it is not a record the request asks for.\", \"quote\": \"Draft notes, emails, and other correspondence that represent tentative versions or suggestions for the Statement of Work describing the University’s expectations for Deloitte’s support activities.\"}",
+   "usage": {
+    "in": 1731,
+    "out": 494
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "not responsive",
+   "exemptionId": null
+  },
+  {
+   "id": "24-ORD-002#1",
+   "raw": "{\"responsive\": true, \"reason\": \"The record is a completed interview questionnaire worksheet with the interviewers' notes on each answer, which matches the request for the three panelists' notes on the questionnaire form. The record does not clearly meet any exemption: it is not a preliminary draft or recommendation, and the privacy exemption would need a clearly unwarranted invasion, which the text does not show. The clerk may still want to check whether applicant identities on the sheet need redaction under 61.878(1)(a).\", \"quote\": \"The completed interview questionnaire worksheet containing the interview questions, the interviewers’ notes on each answer, and their assessments of the applicant’s responses\", \"release\": true}",
+   "usage": {
+    "in": 1679,
+    "out": 1019
+   },
+   "error": null,
+   "dropped": null,
+   "outcome": "release",
+   "exemptionId": null
+  }
+ ]
+}

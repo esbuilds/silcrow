@@ -1,0 +1,103 @@
+{
+ "gate": "G6",
+ "at": "2026-12-16T16:30:10.167Z",
+ "version": "10.30.0",
+ "commit": "dcbd5d6",
+ "site": "https://one-atlas-zize.atlassian.net",
+ "request": {
+  "key": "REC-63",
+  "status": "Resolved"
+ },
+ "checks": {
+  "queries": {
+   "ok": false,
+   "logPage": {
+    "id": "7766017",
+    "title": "Search record REC-63, 2026-12-16 16:21:54"
+   },
+   "persisted": {
+    "ran": 20,
+    "distinct": [
+     "assignedToRemoteLinks",
+     "reportedToLinkingPages",
+     "assignedToLinkingPages",
+     "userCreatedWhiteboards",
+     "reportedToRemoteLinks",
+     "userContributedWhiteboards",
+     "connectorDocuments",
+     "userCreatedDatabases",
+     "userContributedDatabases",
+     "pageByAri"
+    ],
+    "rows": 52,
+    "errors": [
+     "reportedToLinkingPages: PERMISSION_RATE_LIMITED, The field at path '/graphStore/cypherQueryV2' was declared as a non null type, but the code involved in retrieving data has wrongly returned a null value.  The graphql specification requires that the parent field be set to null, or if that is non nullable that it bubble up null to its parent and so on. The non-nullable type is 'GraphStoreCypherQueryV2Connection' within parent type 'GraphStore'",
+     "reportedToRemoteLinks: PERMISSION_RATE_LIMITED, The field at path '/graphStore/cypherQueryV2' was declared as a non null type, but the code involved in retrieving data has wrongly returned a null value.  The graphql specification requires that the parent field be set to null, or if that is non nullable that it bubble up null to its parent and so on. The non-nullable type is 'GraphStoreCypherQueryV2Connection' within parent type 'GraphStore'",
+     "userContributedWhiteboards: PERMISSION_RATE_LIMITED, The field at path '/graphStore/cypherQueryV2' was declared as a non null type, but the code involved in retrieving data has wrongly returned a null value.  The graphql specification requires that the parent field be set to null, or if that is non nullable that it bubble up null to its parent and so on. The non-nullable type is 'GraphStoreCypherQueryV2Connection' within parent type 'GraphStore'",
+     "connectorDocuments: PERMISSION_RATE_LIMITED, The field at path '/graphStore/cypherQueryV2' was declared as a non null type, but the code involved in retrieving data has wrongly returned a null value.  The graphql specification requires that the parent field be set to null, or if that is non nullable that it bubble up null to its parent and so on. The non-nullable type is 'GraphStoreCypherQueryV2Connection' within parent type 'GraphStore'",
+     "userCreatedDatabases: PERMISSION_RATE_LIMITED, The field at path '/graphStore/cypherQueryV2' was declared as a non null type, but the code involved in retrieving data has wrongly returned a null value.  The graphql specification requires that the parent field be set to null, or if that is non nullable that it bubble up null to its parent and so on. The non-nullable type is 'GraphStoreCypherQueryV2Connection' within parent type 'GraphStore'"
+    ],
+    "retried": [
+     "assignedToRemoteLinks (PERMISSION_RATE_LIMITED)",
+     "reportedToLinkingPages (PERMISSION_RATE_LIMITED)",
+     "assignedToLinkingPages (PERMISSION_RATE_LIMITED)",
+     "userCreatedWhiteboards (PERMISSION_RATE_LIMITED)",
+     "userContributedDatabases (PERMISSION_RATE_LIMITED)",
+     "pageByAri (PERMISSION_RATE_LIMITED)"
+    ]
+   },
+   "curated": {
+    "ran": 4,
+    "distinct": [
+     "atlassianUserAssignedJiraWorkItems",
+     "atlassianUserReportedJiraWorkItems"
+    ],
+    "rows": 3,
+    "errors": [
+     "atlassianUserReportedJiraWorkItems: PERMISSION_RATE_LIMITED, The field at path '/graphStore/cypherQueryV2' was declared as a non null type, but the code involved in retrieving data has wrongly returned a null value.  The graphql specification requires that the parent field be set to null, or if that is non nullable that it bubble up null to its parent and so on. The non-nullable type is 'GraphStoreCypherQueryV2Connection' within parent type 'GraphStore'"
+    ],
+    "retried": []
+   },
+   "other": [
+    "Jira search (check)",
+    "Jira search (check)"
+   ]
+  },
+  "mcpTools": {
+   "ok": true,
+   "count": 10,
+   "names": [
+    "get-request",
+    "propose-scope",
+    "draft-decisions",
+    "explain-record",
+    "get-search-evidence",
+    "list-unresolved-leads",
+    "get-decision-coverage",
+    "get-request-clock",
+    "list-open-requests",
+    "verify-search-record"
+   ],
+   "source": "manifest.yml rovo:mcp responsive-mcp"
+  },
+  "validator": {
+   "ok": true,
+   "on": [
+    {
+     "workflow": "REC: Service Request Fulfilment workflow for Jira Service Management",
+     "transition": "Resolve this issue"
+    }
+   ],
+   "extension": "ari:cloud:ecosystem::extension/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928/static/responsive-validator"
+  },
+  "unauthorizedDecisionRefused": {
+   "ok": true,
+   "how": "test/authz.test.js: a resolver call without Resolve issues on the request gets { error } and never reaches the handler",
+   "tests": 3,
+   "pass": 3,
+   "fail": 0,
+   "live": "not run: no account on the site lacks Resolve issues"
+  }
+ },
+ "ok": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "vt",
+  "rule": "1 V.S.A. 318(a)(1)(A): \"promptly\" means not more than three business days from receipt of a request. Counted by hand from the State Holiday Schedule (eval/jurisdictions/calendars/vt.json); the day of receipt is day zero.",
+  "cases": [
+    { "received": "2026-02-13", "due": "2026-02-19", "why": "Fri receipt; Presidents' Day (Mon Feb 16) skipped" },
+    { "received": "2026-03-02", "due": "2026-03-06", "why": "Town Meeting Day (Tue Mar 3) skipped" },
+    { "received": "2026-05-22", "due": "2026-05-28", "why": "Memorial Day (Mon May 25) skipped" },
+    { "received": "2026-06-18", "due": "2026-06-23", "why": "Juneteenth 2026 is not on the schedule for every unit, so Fri Jun 19 counts as a business day" },
+    { "received": "2027-12-29", "due": "2028-01-04", "why": "Year end: Fri Dec 31, 2027 is the observed New Year's Day 2028 and is skipped; Sat and Sun are not counted" }
+  ]
+}

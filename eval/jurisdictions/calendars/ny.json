@@ -1,0 +1,30 @@
+{
+  "id": "ny",
+  "what": "Legal holidays from the New York State Department of Civil Service calendars, which say they are the ones contained in the General Construction Law. Copied by hand on 2026-12-17. Flag Day, the second Sunday in June, is left out because it's always a Sunday and no office closes for it.",
+  "years": {
+    "2024": {
+      "source": "2024 Calendar of Legal Holidays",
+      "url": "https://www.cs.ny.gov/attendance_leave/2024_legal_holidays.cfm",
+      "dates": ["2024-01-01", "2024-01-15", "2024-02-12", "2024-02-19", "2024-05-27", "2024-06-19", "2024-07-04", "2024-09-02", "2024-10-14", "2024-11-05", "2024-11-11", "2024-11-28", "2024-12-25"]
+    },
+    "2025": {
+      "source": "2025 Calendar of Legal Holidays",
+      "url": "https://www.cs.ny.gov/attendance_leave/2025_legal_holidays.cfm",
+      "dates": ["2025-01-01", "2025-01-20", "2025-02-12", "2025-02-17", "2025-05-26", "2025-06-19", "2025-07-04", "2025-09-01", "2025-10-13", "2025-11-04", "2025-11-11", "2025-11-27", "2025-12-25"]
+    },
+    "2026": {
+      "source": "2026 Calendar of Legal Holidays",
+      "url": "https://www.cs.ny.gov/attendance_leave/2026_legal_holidays.cfm",
+      "dates": ["2026-01-01", "2026-01-19", "2026-02-12", "2026-02-16", "2026-05-25", "2026-06-19", "2026-07-04", "2026-09-07", "2026-10-12", "2026-11-03", "2026-11-11", "2026-11-26", "2026-12-25"]
+    },
+    "2027": {
+      "source": "2027 Calendar of Legal Holidays. July 4 is a Sunday, observed Monday, July 5.",
+      "url": "https://www.cs.ny.gov/attendance_leave/2027_legal_holidays.cfm",
+      "dates": ["2027-01-01", "2027-01-18", "2027-02-12", "2027-02-15", "2027-05-31", "2027-06-19", "2027-07-05", "2027-09-06", "2027-10-11", "2027-11-02", "2027-11-11", "2027-11-25", "2027-12-25"]
+    }
+  },
+  "openForLocalBodies": {
+    "dates": ["2024-01-15", "2024-02-12", "2024-11-05", "2025-01-20", "2025-02-12", "2025-11-04", "2026-01-19", "2026-02-12", "2026-11-03", "2027-01-18", "2027-02-12", "2027-11-02"],
+    "why": "Martin Luther King, Jr. Day, Lincoln's Birthday and Election Day are on the calendar, and an office can be open on them. The Committee on Open Government counted the first as a business day in FOIL-AO-19879 (received Friday, January 17, 2025; fifth business day Thursday, January 23). The State makes the other two floating holidays for some of its staff. The clock counts all three, which gives the earlier date."
+  }
+}

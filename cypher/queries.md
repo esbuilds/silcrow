@@ -1,0 +1,31 @@
+# Persisted Cypher queries
+
+Owned by app id `ari:cloud:ecosystem::app/a0699bfb-8fb1-490e-a831-baca3c72cc20`, so they run on every site the app is installed on. Registered with `register.js` from a logged-in browser tab (the TWG Labs URL in the docs returned 404). Keys live in `src/graph/keys.js`.
+
+| Name | Cypher | Params |
+|---|---|---|
+| assignedToLinkingPages | `MATCH (u:AtlassianUser {ari: $userId})-[:atlassian_user_assigned_jira_work_item]->(i:JiraWorkItem)<-[:content_entity_links_entity]-(p:ConfluencePage) RETURN i, p` | userId ARI |
+| assignedToRemoteLinks | `MATCH (u:AtlassianUser {ari: $userId})-[:atlassian_user_assigned_jira_work_item]->(i:JiraWorkItem)-[:jira_work_item_links_jira_work_item_remote_link]->(r:JiraWorkItemRemoteLink) RETURN i, r` | userId ARI |
+| reportedToLinkingPages | `MATCH (u:AtlassianUser {ari: $userId})-[:atlassian_user_reported_jira_work_item]->(i:JiraWorkItem)<-[:content_entity_links_entity]-(p:ConfluencePage) RETURN i, p` | userId ARI |
+| reportedToRemoteLinks | `MATCH (u:AtlassianUser {ari: $userId})-[:atlassian_user_reported_jira_work_item]->(i:JiraWorkItem)-[:jira_work_item_links_jira_work_item_remote_link]->(r:JiraWorkItemRemoteLink) RETURN i, r` | userId ARI |
+| pageByAri | `MATCH (p:ConfluencePage {ari: $pageAri}) RETURN p` | pageAri ARI |
+| pageToAssignees | `MATCH (p:ConfluencePage {ari: $pageAri})-[:content_entity_links_entity]->(i:JiraWorkItem)<-[:atlassian_user_assigned_jira_work_item]-(u:AtlassianUser) RETURN i, u` | pageAri ARI |
+| pageToReporters | `MATCH (p:ConfluencePage {ari: $pageAri})-[:content_entity_links_entity]->(i:JiraWorkItem)<-[:atlassian_user_reported_jira_work_item]-(u:AtlassianUser) RETURN i, u` | pageAri ARI |
+| connectorDocuments | `MATCH (d:ExternalDocument) RETURN d` (registered 2026-11-28 as key ff3143ed, version 1. The text was recovered Dec 11 from the session log of that registration; its SHA-256, 750da71b...7d629a6, matches the contentHash the registry returned. It returns every ExternalDocument the clerk can see, including the documents `graph:connector` loads, and the app keeps titles that share the requester's words. Result wrapper: `... on ExternalDocument { id displayName url }` in `src/graph/client.js`.) | none (the app passes `{}`, `src/retrieval/run.js`) |
+| userCreatedWhiteboards | `MATCH (u:AtlassianUser {ari: $userId})-[:atlassian_user_created_confluence_whiteboard]->(w:ConfluenceWhiteboard) RETURN w` | userId ARI |
+| userContributedWhiteboards | `MATCH (u:AtlassianUser {ari: $userId})-[:atlassian_user_contributed_to_confluence_whiteboard]->(w:ConfluenceWhiteboard) RETURN w` | userId ARI |
+| userCreatedDatabases | `MATCH (u:AtlassianUser {ari: $userId})-[:atlassian_user_created_confluence_database]->(w:ConfluenceDatabase) RETURN w` | userId ARI |
+| userContributedDatabases | `MATCH (u:AtlassianUser {ari: $userId})-[:atlassian_user_contributed_to_confluence_database]->(w:ConfluenceDatabase) RETURN w` | userId ARI |
+| workItemMessages (85236de6) | `MATCH (i:JiraWorkItem {ari: $issueAri})<-[:external_message_mentions_jira_work_item]-(m:ExternalMessage) RETURN m` | issueAri ARI |
+| workItemConversations (54967976) | `MATCH (i:JiraWorkItem {ari: $issueAri})<-[:external_conversation_mentions_jira_work_item]-(c:ExternalConversation) RETURN c` | issueAri ARI |
+| userCreatedPages (b170cf1f) | `MATCH (u:AtlassianUser {ari: $userId})-[:atlassian_user_created_confluence_page]->(p:ConfluencePage) RETURN p` | userId ARI |
+| userContributedPages (ba2c5f60) | `MATCH (u:AtlassianUser {ari: $userId})-[:atlassian_user_contributed_to_confluence_page]->(p:ConfluencePage) RETURN p` | userId ARI |
+| userMentionedPages (c3659e79) | `MATCH (u:AtlassianUser {ari: $userId})-[:atlassian_user_mentioned_in_confluence_page]->(p:ConfluencePage) RETURN p` | userId ARI |
+
+The last three (registered 2026-12-17 from a browser session on our development site, version 1; each contentHash the registry returned is the SHA-256 of the text above) start from the person, so they reach pages no work item links. They need only `read:graph:user:atlassian` and `read:graph:page:confluence`. A probe that day on our development site, as a signed-in person, found that archived pages come back with status ARCHIVED; the result wrapper is `PERSON_QUERY` in `src/graph/client.js`.
+
+The two mail walks (registered 2026-12-04 from a browser session on our development site, 201, v1, active) start from a work item, not a person: the search runs them once per custodian work item, after the assigned and reported queries, and only while the app's connector is connected (`src/retrieval/mail.js`). A message or conversation reaches a work item through the `issueIdOrKeys` association the connector sets. On our development site the rows came back 5 minutes after ingest. They need `read:graph:message:external` and `read:graph:conversation:external`. The result wrapper is `MAIL_QUERY` in `src/graph/client.js`; its fields were checked one by one on our development site on Dec 4 (ExternalMessage: id, description, createdAt, lastUpdatedAt, containerId and externalId answer, displayName is null, url is undefined and fails the query). A third, userCreatedMessages (c1bc544e, from the person over `atlassian_user_created_messages`), was registered the same day and returned 0 rows at 5 minutes, as the document walk from a person did on Nov 28; it is not used.
+
+The four whiteboard and database queries (registered 2026-12-03 from our development site, 201, active) start from the person only. `content_entity_links_entity` does not start from a whiteboard or a database, so they can't be reached through work items. On our development site the rows came back about 11 minutes after the objects were made. The result wrapper is `FORMS_QUERY` in `src/graph/client.js`. The whiteboard text is as registered; the database rows are recorded as "the same with the type swapped" from our notes of that day, so their return variable may differ from what was registered. The app reads the first column whatever its name.
+
+`pageToAssignees` and `pageToReporters` walk the same edges backwards, from a keyword hit to the people who worked on what it links ("Who worked on this?", `src/retrieval/people.js`). They read no user fields: the person's account id comes from the user node's id, and the name from Jira's user API as the clerk.

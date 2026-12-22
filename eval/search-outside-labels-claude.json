@@ -1,0 +1,61 @@
+[
+ {
+  "id": "R1",
+  "requestText": "Under KRS 61.870 to 61.884, I request all records about the online permit portal outage in September 2026, including incident notes, vendor communications, and any after-action review.",
+  "responsive": [
+   "P101",
+   "P103",
+   "P104",
+   "P105"
+  ]
+ },
+ {
+  "id": "R2",
+  "requestText": "Please provide records about drainage work and flooding on Elm Street since September 2026, including change orders, inspections, and invoices.",
+  "responsive": [
+   "P201",
+   "P202",
+   "P204",
+   "P205"
+  ]
+ },
+ {
+  "id": "R3",
+  "requestText": "All records about the SecureEntry badge system vendor: the contract, service problems, credits, and quotes, September 2026 to date.",
+  "responsive": [
+   "P301",
+   "P302",
+   "P303",
+   "P304"
+  ]
+ },
+ {
+  "id": "R4",
+  "requestText": "Records about traffic signal timing on Main Street, including complaints and any changes made this fall.",
+  "responsive": [
+   "P401",
+   "P402",
+   "P403",
+   "P405"
+  ]
+ },
+ {
+  "id": "R5",
+  "requestText": "Records about GPS tracking of city snow plows: the rollout, the public map, and how long location data is kept.",
+  "responsive": [
+   "P501",
+   "P502",
+   "P503",
+   "P504"
+  ]
+ },
+ {
+  "id": "R6",
+  "requestText": "Any audit or review of city fuel card use in 2026, including statements and interviews.",
+  "responsive": [
+   "P601",
+   "P602",
+   "P603"
+  ]
+ }
+]

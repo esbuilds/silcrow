@@ -1,0 +1,5502 @@
+{
+ "at": "2026-12-15T16:37:51.329Z",
+ "protocol": "eval/search-outside-PROTOCOL.md",
+ "ask": "You are helping a records officer at the City of Ashford, Kentucky, Public Works IT (a fictional agency) answer an open records request. Below are the request and every record the office holds: Jira work items (tickets), Confluence pages (wiki pages) and emails. All of them date from September 2026 to February 2027 unless their own text says otherwise.\n\nFor each record, decide whether it is responsive: whether it is a record the request asks for, read the way a careful public records officer would read it. A record is responsive if its subject is what the request asks about, including the kinds of records the request lists. A record that only shares a word, a person or a place with the request, but is about something else, is not responsive.\n\nJudge every record on its own text. Return JSON only, in this shape, with exactly one entry per record id, in id order:\n{\"verdicts\":[{\"id\":\"D001\",\"responsive\":true,\"reason\":\"one short sentence\"}]}",
+ "idMap": {
+  "D001": "P402",
+  "D002": "P704",
+  "D003": "P103",
+  "D004": "F20",
+  "D005": "W15",
+  "D006": "F08",
+  "D007": "W40",
+  "D008": "P403",
+  "D009": "W30",
+  "D010": "P104",
+  "D011": "P803",
+  "D012": "F13",
+  "D013": "W39",
+  "D014": "F24",
+  "D015": "P304",
+  "D016": "F07",
+  "D017": "F03",
+  "D018": "F23",
+  "D019": "F17",
+  "D020": "P305",
+  "D021": "F06",
+  "D022": "P105",
+  "D023": "P503",
+  "D024": "P401",
+  "D025": "W22",
+  "D026": "W17",
+  "D027": "F22",
+  "D028": "W42",
+  "D029": "W09",
+  "D030": "W38",
+  "D031": "W29",
+  "D032": "W26",
+  "D033": "F14",
+  "D034": "W12",
+  "D035": "P701",
+  "D036": "P705",
+  "D037": "W33",
+  "D038": "P203",
+  "D039": "W41",
+  "D040": "W36",
+  "D041": "W06",
+  "D042": "P602",
+  "D043": "P202",
+  "D044": "F19",
+  "D045": "P204",
+  "D046": "W28",
+  "D047": "W34",
+  "D048": "P702",
+  "D049": "P802",
+  "D050": "W10",
+  "D051": "MAIL-2026-0303-1",
+  "D052": "W02",
+  "D053": "W19",
+  "D054": "P601",
+  "D055": "P106",
+  "D056": "W14",
+  "D057": "W21",
+  "D058": "F21",
+  "D059": "W11",
+  "D060": "P604",
+  "D061": "W13",
+  "D062": "P302",
+  "D063": "W04",
+  "D064": "W03",
+  "D065": "P207",
+  "D066": "P201",
+  "D067": "P107",
+  "D068": "P504",
+  "D069": "F09",
+  "D070": "P206",
+  "D071": "W27",
+  "D072": "P301",
+  "D073": "P404",
+  "D074": "P102",
+  "D075": "W07",
+  "D076": "P505",
+  "D077": "W01",
+  "D078": "P502",
+  "D079": "P405",
+  "D080": "W25",
+  "D081": "P205",
+  "D082": "P804",
+  "D083": "MAIL-2026-1103-1",
+  "D084": "P303",
+  "D085": "W18",
+  "D086": "W20",
+  "D087": "P703",
+  "D088": "F05",
+  "D089": "P603",
+  "D090": "F15",
+  "D091": "W37",
+  "D092": "F04",
+  "D093": "W08",
+  "D094": "P501",
+  "D095": "F11",
+  "D096": "F12",
+  "D097": "W05",
+  "D098": "W23",
+  "D099": "P801",
+  "D100": "W35",
+  "D101": "MAIL-2026-0921-1",
+  "D102": "F02",
+  "D103": "F16",
+  "D104": "F01",
+  "D105": "W31",
+  "D106": "W32",
+  "D107": "W24",
+  "D108": "W16",
+  "D109": "F18",
+  "D110": "F10",
+  "D111": "P101"
+ },
+ "models": {
+  "claude": {
+   "name": "claude-opus-5-5",
+   "requests": {
+    "R1": {
+     "calls": 1,
+     "errors": [],
+     "verdicts": [
+      {
+       "ref": "P402",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Traffic signal retiming notes, not the permit portal outage."
+      },
+      {
+       "ref": "P704",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Carpet cleaning scheduling is unrelated."
+      },
+      {
+       "ref": "P103",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Notes moving the database cutover because of the September 16 503 errors, which ties them to the outage."
+      },
+      {
+       "ref": "F20",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Email distribution list owners are unrelated."
+      },
+      {
+       "ref": "W15",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Plow map ticket is unrelated."
+      },
+      {
+       "ref": "F08",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Seasonal account onboarding is unrelated."
+      },
+      {
+       "ref": "W40",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "UPS battery replacement is unrelated."
+      },
+      {
+       "ref": "P403",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Traffic complaint reply draft is unrelated."
+      },
+      {
+       "ref": "W30",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Monitor arm request is unrelated."
+      },
+      {
+       "ref": "P104",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Health check change record describes nodes pulled from rotation under load, which matches the cause of the peak-hour 503 outage."
+      },
+      {
+       "ref": "P803",
+       "kind": "page",
+       "responsive": false,
+       "reason": "File server restore test is unrelated."
+      },
+      {
+       "ref": "F13",
+       "kind": "page",
+       "responsive": false,
+       "reason": "New hire orientation is unrelated."
+      },
+      {
+       "ref": "W39",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Distribution list cleanup is unrelated."
+      },
+      {
+       "ref": "F24",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Desk move procedure is unrelated."
+      },
+      {
+       "ref": "P304",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Credits owed by the access vendor, not the hosting vendor tied to the outage."
+      },
+      {
+       "ref": "F07",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Intranet certificate renewal is unrelated."
+      },
+      {
+       "ref": "F03",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Printer list is unrelated."
+      },
+      {
+       "ref": "F23",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Generic vendor contact list, not about the outage."
+      },
+      {
+       "ref": "F17",
+       "kind": "page",
+       "responsive": false,
+       "reason": "General retention schedule is unrelated."
+      },
+      {
+       "ref": "P305",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Parking lot restriping is unrelated."
+      },
+      {
+       "ref": "F06",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Shared drive quotas are unrelated."
+      },
+      {
+       "ref": "P105",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Hosting vendor call the day after the outage about the memory failure and a service credit is a vendor communication about the outage."
+      },
+      {
+       "ref": "P503",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Plow tracker requirements are unrelated."
+      },
+      {
+       "ref": "P401",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal timing plan is unrelated."
+      },
+      {
+       "ref": "W22",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Backup restore test is unrelated."
+      },
+      {
+       "ref": "W17",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fuel card reconciliation is unrelated."
+      },
+      {
+       "ref": "F22",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Budget draft is unrelated."
+      },
+      {
+       "ref": "W42",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fax line retirement is unrelated."
+      },
+      {
+       "ref": "W09",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge reader replacement is unrelated."
+      },
+      {
+       "ref": "W38",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "VPN token replacement is unrelated."
+      },
+      {
+       "ref": "W29",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Desk phone move is unrelated."
+      },
+      {
+       "ref": "W26",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Wi-Fi password rotation is unrelated."
+      },
+      {
+       "ref": "F14",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Network closet map is unrelated."
+      },
+      {
+       "ref": "W12",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Traffic signal complaint is unrelated."
+      },
+      {
+       "ref": "P701",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AV upgrade scope is unrelated."
+      },
+      {
+       "ref": "P705",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AV help card is unrelated."
+      },
+      {
+       "ref": "W33",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Meter reader tablet is unrelated."
+      },
+      {
+       "ref": "P203",
+       "kind": "page",
+       "responsive": false,
+       "reason": "GIS layer notes are unrelated."
+      },
+      {
+       "ref": "W41",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Permit counter kiosk lockdown is not about the portal outage."
+      },
+      {
+       "ref": "W36",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "GIS export archiving is unrelated."
+      },
+      {
+       "ref": "W06",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "GIS layer update is unrelated."
+      },
+      {
+       "ref": "P602",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel reconciliation is unrelated."
+      },
+      {
+       "ref": "P202",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Parcel change order is unrelated."
+      },
+      {
+       "ref": "F19",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Server closet power is unrelated."
+      },
+      {
+       "ref": "P204",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Parcel inspection notes are unrelated."
+      },
+      {
+       "ref": "W28",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Shared drive quota is unrelated."
+      },
+      {
+       "ref": "W34",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Email signature template is unrelated."
+      },
+      {
+       "ref": "P702",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Microphone bids are unrelated."
+      },
+      {
+       "ref": "P802",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Ransomware exercise injects are unrelated."
+      },
+      {
+       "ref": "W10",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge access audit is unrelated."
+      },
+      {
+       "ref": "MAIL-2026-0303-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Signal retiming email is unrelated."
+      },
+      {
+       "ref": "W02",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Database cutover ticket does not itself reference the outage."
+      },
+      {
+       "ref": "W19",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Microphone replacement is unrelated."
+      },
+      {
+       "ref": "P601",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel card audit is unrelated."
+      },
+      {
+       "ref": "P106",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge printer notes are unrelated."
+      },
+      {
+       "ref": "W14",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "AVL install is unrelated."
+      },
+      {
+       "ref": "W21",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Emergency exercise planning is unrelated."
+      },
+      {
+       "ref": "F21",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fax inventory is unrelated."
+      },
+      {
+       "ref": "W11",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Signal retiming is unrelated."
+      },
+      {
+       "ref": "P604",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tire inventory is unrelated."
+      },
+      {
+       "ref": "W13",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Controller firmware is unrelated."
+      },
+      {
+       "ref": "P302",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge reader quote is unrelated."
+      },
+      {
+       "ref": "W04",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Post-incident review of online permits is the after-action review requested."
+      },
+      {
+       "ref": "W03",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Ticket for the misconfigured load balancer health check, the apparent cause of the outage."
+      },
+      {
+       "ref": "P207",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tree trimming notice is unrelated."
+      },
+      {
+       "ref": "P201",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Drainage complaints are unrelated."
+      },
+      {
+       "ref": "P107",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Lunch rotation is unrelated."
+      },
+      {
+       "ref": "P504",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Vehicle data retention is unrelated."
+      },
+      {
+       "ref": "F09",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tablet setup is unrelated."
+      },
+      {
+       "ref": "P206",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Paving schedule is unrelated."
+      },
+      {
+       "ref": "W27",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Patch ticket is unrelated."
+      },
+      {
+       "ref": "P301",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge contract renewal is unrelated."
+      },
+      {
+       "ref": "P404",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Firmware release notes are unrelated."
+      },
+      {
+       "ref": "P102",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Generic staff guidance for any portal outage, not about the September 2026 incident."
+      },
+      {
+       "ref": "W07",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Contractor invoice reconciliation is unrelated."
+      },
+      {
+       "ref": "P505",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Wash bay maintenance is unrelated."
+      },
+      {
+       "ref": "W01",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Ticket for the permit portal returning 503 errors is incident documentation."
+      },
+      {
+       "ref": "P502",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AVL schedule is unrelated."
+      },
+      {
+       "ref": "P405",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal timing study is unrelated."
+      },
+      {
+       "ref": "W25",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Printer jam is unrelated."
+      },
+      {
+       "ref": "P205",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Contractor invoices are unrelated."
+      },
+      {
+       "ref": "P804",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Phone tree is unrelated."
+      },
+      {
+       "ref": "MAIL-2026-1103-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Firmware window email is unrelated."
+      },
+      {
+       "ref": "P303",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge access audit is unrelated."
+      },
+      {
+       "ref": "W18",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fuel transactions are unrelated."
+      },
+      {
+       "ref": "W20",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Council streaming is unrelated."
+      },
+      {
+       "ref": "P703",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Encoder settings are unrelated."
+      },
+      {
+       "ref": "F05",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Patch report is unrelated."
+      },
+      {
+       "ref": "P603",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel card interview is unrelated."
+      },
+      {
+       "ref": "F15",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Software request process is unrelated."
+      },
+      {
+       "ref": "W37",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge photo is unrelated."
+      },
+      {
+       "ref": "F04",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Garage Wi-Fi notes are unrelated."
+      },
+      {
+       "ref": "W08",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge support contract is unrelated."
+      },
+      {
+       "ref": "P501",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Plow GPS rollout is unrelated."
+      },
+      {
+       "ref": "F11",
+       "kind": "page",
+       "responsive": false,
+       "reason": "On-call schedule is unrelated."
+      },
+      {
+       "ref": "F12",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Password policy is unrelated."
+      },
+      {
+       "ref": "W05",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Change order review is unrelated."
+      },
+      {
+       "ref": "W23",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Voicemail PIN reset is unrelated."
+      },
+      {
+       "ref": "P801",
+       "kind": "page",
+       "responsive": false,
+       "reason": "After-action report for a ransomware exercise, not the portal outage."
+      },
+      {
+       "ref": "W35",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Conference display issue is unrelated."
+      },
+      {
+       "ref": "MAIL-2026-0921-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Traffic complaint email is unrelated."
+      },
+      {
+       "ref": "F02",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Laptop imaging is unrelated."
+      },
+      {
+       "ref": "F16",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Phone stipend is unrelated."
+      },
+      {
+       "ref": "F01",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Voicemail steps are unrelated."
+      },
+      {
+       "ref": "W31",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Intranet SSL renewal is unrelated."
+      },
+      {
+       "ref": "W32",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Seasonal accounts are unrelated."
+      },
+      {
+       "ref": "W24",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Laptop request is unrelated."
+      },
+      {
+       "ref": "W16",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Vehicle data retention is unrelated."
+      },
+      {
+       "ref": "F18",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Conference room equipment is unrelated."
+      },
+      {
+       "ref": "F10",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Kiosk settings are not about the portal outage."
+      },
+      {
+       "ref": "P101",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Timeline of the September 16 permit portal outage is incident documentation."
+      }
+     ]
+    },
+    "R2": {
+     "calls": 1,
+     "errors": [],
+     "verdicts": [
+      {
+       "ref": "P402",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Traffic signal retiming notes, not drainage or flooding."
+      },
+      {
+       "ref": "P704",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Carpet cleaning schedule."
+      },
+      {
+       "ref": "P103",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Database cutover notes."
+      },
+      {
+       "ref": "F20",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Email distribution list owners."
+      },
+      {
+       "ref": "W15",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Plow location map ticket."
+      },
+      {
+       "ref": "F08",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Seasonal account onboarding."
+      },
+      {
+       "ref": "W40",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "UPS battery replacement."
+      },
+      {
+       "ref": "P403",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal complaint reply draft, not drainage."
+      },
+      {
+       "ref": "W30",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Monitor arm request."
+      },
+      {
+       "ref": "P104",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Load balancer health check record."
+      },
+      {
+       "ref": "P803",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Backup restore test results."
+      },
+      {
+       "ref": "F13",
+       "kind": "page",
+       "responsive": false,
+       "reason": "New hire IT orientation."
+      },
+      {
+       "ref": "W39",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Distribution list cleanup."
+      },
+      {
+       "ref": "F24",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Desk move procedure."
+      },
+      {
+       "ref": "P304",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Access vendor penalty memo."
+      },
+      {
+       "ref": "F07",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Certificate renewal."
+      },
+      {
+       "ref": "F03",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Printer fleet list."
+      },
+      {
+       "ref": "F23",
+       "kind": "page",
+       "responsive": false,
+       "reason": "IT vendor contact list."
+      },
+      {
+       "ref": "F17",
+       "kind": "page",
+       "responsive": false,
+       "reason": "General IT records retention overview."
+      },
+      {
+       "ref": "P305",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Parking lot restriping."
+      },
+      {
+       "ref": "F06",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Shared drive quotas."
+      },
+      {
+       "ref": "P105",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Hosting vendor call about memory outage."
+      },
+      {
+       "ref": "P503",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Plow tracker map requirements."
+      },
+      {
+       "ref": "P401",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Main Street signal timing plan."
+      },
+      {
+       "ref": "W22",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Backup restore test ticket."
+      },
+      {
+       "ref": "W17",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fuel card reconciliation."
+      },
+      {
+       "ref": "F22",
+       "kind": "page",
+       "responsive": false,
+       "reason": "IT budget draft."
+      },
+      {
+       "ref": "W42",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fax line retirement."
+      },
+      {
+       "ref": "W09",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge reader replacement."
+      },
+      {
+       "ref": "W38",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "VPN token replacement."
+      },
+      {
+       "ref": "W29",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Desk phone move."
+      },
+      {
+       "ref": "W26",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Wi-Fi password rotation."
+      },
+      {
+       "ref": "F14",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Network closet map."
+      },
+      {
+       "ref": "W12",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Signal timing complaint, not drainage."
+      },
+      {
+       "ref": "P701",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Council chamber AV scope."
+      },
+      {
+       "ref": "P705",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AV help card."
+      },
+      {
+       "ref": "W33",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Meter reader tablet."
+      },
+      {
+       "ref": "P203",
+       "kind": "page",
+       "responsive": false,
+       "reason": "GIS mapping update that only references the change order, not the drainage work itself."
+      },
+      {
+       "ref": "W41",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Kiosk browser lockdown."
+      },
+      {
+       "ref": "W36",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Archiving GIS exports."
+      },
+      {
+       "ref": "W06",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "GIS layer maintenance ticket, not drainage work."
+      },
+      {
+       "ref": "P602",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel statement reconciliation."
+      },
+      {
+       "ref": "P202",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Change order adding culvert drainage work; the text does not state the location, so confirm it is on Elm Street."
+      },
+      {
+       "ref": "F19",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Server closet power circuits."
+      },
+      {
+       "ref": "P204",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Inspection notes on a culvert that backed up in a storm; the exemption label is a separate question from responsiveness, and the location is not stated in the text."
+      },
+      {
+       "ref": "W28",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Shared drive quota ticket."
+      },
+      {
+       "ref": "W34",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Email signature template."
+      },
+      {
+       "ref": "P702",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Microphone bid comparison."
+      },
+      {
+       "ref": "P802",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Ransomware exercise injects."
+      },
+      {
+       "ref": "W10",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge access audit."
+      },
+      {
+       "ref": "MAIL-2026-0303-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Signal retiming email."
+      },
+      {
+       "ref": "W02",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Database cutover ticket."
+      },
+      {
+       "ref": "W19",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Microphone replacement."
+      },
+      {
+       "ref": "P601",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel card audit."
+      },
+      {
+       "ref": "P106",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge printer notes."
+      },
+      {
+       "ref": "W14",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "AVL install ticket."
+      },
+      {
+       "ref": "W21",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Emergency exercise planning."
+      },
+      {
+       "ref": "F21",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fax line inventory."
+      },
+      {
+       "ref": "W11",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Signal retiming ticket."
+      },
+      {
+       "ref": "P604",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tire inventory."
+      },
+      {
+       "ref": "W13",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Controller firmware update."
+      },
+      {
+       "ref": "P302",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge reader quote."
+      },
+      {
+       "ref": "W04",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Permit outage review."
+      },
+      {
+       "ref": "W03",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Load balancer ticket."
+      },
+      {
+       "ref": "P207",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tree trimming notice that only mentions the Elm Street ditch."
+      },
+      {
+       "ref": "P201",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Log of resident complaints about Elm Street drainage."
+      },
+      {
+       "ref": "P107",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Team lunch rotation."
+      },
+      {
+       "ref": "P504",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Vehicle location retention."
+      },
+      {
+       "ref": "F09",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tablet setup."
+      },
+      {
+       "ref": "P206",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Oak Avenue paving."
+      },
+      {
+       "ref": "W27",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Patching ticket."
+      },
+      {
+       "ref": "P301",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge contract renewal memo."
+      },
+      {
+       "ref": "P404",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Firmware release notes."
+      },
+      {
+       "ref": "P102",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Permit outage FAQ."
+      },
+      {
+       "ref": "W07",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "General invoice reconciliation ticket with no drainage content."
+      },
+      {
+       "ref": "P505",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Truck wash maintenance."
+      },
+      {
+       "ref": "W01",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Permit portal 503 ticket."
+      },
+      {
+       "ref": "P502",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AVL install schedule."
+      },
+      {
+       "ref": "P405",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal timing study."
+      },
+      {
+       "ref": "W25",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Printer jam."
+      },
+      {
+       "ref": "P205",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Invoices including culvert work billed under the drainage change order; location is not stated in the text."
+      },
+      {
+       "ref": "P804",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Help desk phone tree."
+      },
+      {
+       "ref": "MAIL-2026-1103-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Firmware window email."
+      },
+      {
+       "ref": "P303",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge access audit."
+      },
+      {
+       "ref": "W18",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fuel transaction investigation."
+      },
+      {
+       "ref": "W20",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Council streaming."
+      },
+      {
+       "ref": "P703",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Encoder settings."
+      },
+      {
+       "ref": "F05",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Patch report."
+      },
+      {
+       "ref": "P603",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel card interview notes."
+      },
+      {
+       "ref": "F15",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Software request process."
+      },
+      {
+       "ref": "W37",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge photo."
+      },
+      {
+       "ref": "F04",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Garage Wi-Fi notes."
+      },
+      {
+       "ref": "W08",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge contract renewal."
+      },
+      {
+       "ref": "P501",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Plow GPS plan."
+      },
+      {
+       "ref": "F11",
+       "kind": "page",
+       "responsive": false,
+       "reason": "On-call schedule."
+      },
+      {
+       "ref": "F12",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Password policy."
+      },
+      {
+       "ref": "W05",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Review of the culvert drainage change order; location is not stated in the text."
+      },
+      {
+       "ref": "W23",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Voicemail PIN reset."
+      },
+      {
+       "ref": "P801",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Ransomware after-action report."
+      },
+      {
+       "ref": "W35",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Conference display issue."
+      },
+      {
+       "ref": "MAIL-2026-0921-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Signal complaint email."
+      },
+      {
+       "ref": "F02",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Laptop imaging."
+      },
+      {
+       "ref": "F16",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Phone stipend."
+      },
+      {
+       "ref": "F01",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Voicemail steps."
+      },
+      {
+       "ref": "W31",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "SSL renewal."
+      },
+      {
+       "ref": "W32",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Leaf crew accounts."
+      },
+      {
+       "ref": "W24",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Laptop request."
+      },
+      {
+       "ref": "W16",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Vehicle data retention."
+      },
+      {
+       "ref": "F18",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Conference room equipment."
+      },
+      {
+       "ref": "F10",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Kiosk settings."
+      },
+      {
+       "ref": "P101",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Permit outage timeline."
+      }
+     ]
+    },
+    "R3": {
+     "calls": 1,
+     "errors": [],
+     "verdicts": [
+      {
+       "ref": "P402",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal retiming notes, unrelated to the badge vendor."
+      },
+      {
+       "ref": "P704",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Carpet cleaning, unrelated."
+      },
+      {
+       "ref": "P103",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Database cutover notes, not the badge vendor."
+      },
+      {
+       "ref": "F20",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Email distribution lists, unrelated."
+      },
+      {
+       "ref": "W15",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Plow map, unrelated."
+      },
+      {
+       "ref": "F08",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Seasonal accounts, unrelated."
+      },
+      {
+       "ref": "W40",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "UPS battery replacement, unrelated."
+      },
+      {
+       "ref": "P403",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Traffic complaint reply draft, unrelated."
+      },
+      {
+       "ref": "W30",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Monitor arm request, unrelated."
+      },
+      {
+       "ref": "P104",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Load balancer health check, unrelated."
+      },
+      {
+       "ref": "P803",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Backup restore test, unrelated."
+      },
+      {
+       "ref": "F13",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Mentions badges only in passing as part of new hire orientation, not the vendor."
+      },
+      {
+       "ref": "W39",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Distribution list cleanup, unrelated."
+      },
+      {
+       "ref": "F24",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Desk move procedure, unrelated."
+      },
+      {
+       "ref": "P304",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Memo on late-response credits owed by the access vendor under the contract."
+      },
+      {
+       "ref": "F07",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Intranet certificate vendor, not the badge vendor."
+      },
+      {
+       "ref": "F03",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Printer fleet list, unrelated."
+      },
+      {
+       "ref": "F23",
+       "kind": "page",
+       "responsive": false,
+       "reason": "General vendor contact list, not specific to the badge vendor."
+      },
+      {
+       "ref": "F17",
+       "kind": "page",
+       "responsive": false,
+       "reason": "General retention schedule, unrelated."
+      },
+      {
+       "ref": "P305",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Parking lot restriping, unrelated."
+      },
+      {
+       "ref": "F06",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Shared drive quotas, unrelated."
+      },
+      {
+       "ref": "P105",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Service credit from the hosting vendor, not the badge vendor."
+      },
+      {
+       "ref": "P503",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Plow tracker requirements, unrelated."
+      },
+      {
+       "ref": "P401",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal timing plan, unrelated."
+      },
+      {
+       "ref": "W22",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Backup restore test, unrelated."
+      },
+      {
+       "ref": "W17",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fuel card reconciliation, unrelated."
+      },
+      {
+       "ref": "F22",
+       "kind": "page",
+       "responsive": false,
+       "reason": "General IT budget draft, not specific to the badge vendor."
+      },
+      {
+       "ref": "W42",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fax line retirement, unrelated."
+      },
+      {
+       "ref": "W09",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Failing badge readers are a service problem with the badge system."
+      },
+      {
+       "ref": "W38",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "VPN token replacement, unrelated."
+      },
+      {
+       "ref": "W29",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Desk phone move, unrelated."
+      },
+      {
+       "ref": "W26",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Wi-Fi password rotation, unrelated."
+      },
+      {
+       "ref": "F14",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Network closet map, unrelated."
+      },
+      {
+       "ref": "W12",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Traffic signal complaint, unrelated."
+      },
+      {
+       "ref": "P701",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AV upgrade scope, unrelated."
+      },
+      {
+       "ref": "P705",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AV help card, unrelated."
+      },
+      {
+       "ref": "W33",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Meter reader tablet, unrelated."
+      },
+      {
+       "ref": "P203",
+       "kind": "page",
+       "responsive": false,
+       "reason": "GIS layer notes, unrelated."
+      },
+      {
+       "ref": "W41",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Kiosk lockdown, unrelated."
+      },
+      {
+       "ref": "W36",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "GIS export archiving, unrelated."
+      },
+      {
+       "ref": "W06",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "GIS layer update, unrelated."
+      },
+      {
+       "ref": "P602",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel statement reconciliation, unrelated."
+      },
+      {
+       "ref": "P202",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Culvert change order, unrelated."
+      },
+      {
+       "ref": "F19",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Server closet power, unrelated."
+      },
+      {
+       "ref": "P204",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Culvert inspection notes, unrelated to the badge vendor."
+      },
+      {
+       "ref": "W28",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Shared drive quota, unrelated."
+      },
+      {
+       "ref": "W34",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Email signature template, unrelated."
+      },
+      {
+       "ref": "P702",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Microphone bids, not the badge vendor."
+      },
+      {
+       "ref": "P802",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Ransomware exercise injects, unrelated."
+      },
+      {
+       "ref": "W10",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Internal badge access audit task, not about the vendor."
+      },
+      {
+       "ref": "MAIL-2026-0303-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Signal retiming email, unrelated."
+      },
+      {
+       "ref": "W02",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Permit database cutover, unrelated."
+      },
+      {
+       "ref": "W19",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Microphone replacement, unrelated."
+      },
+      {
+       "ref": "P601",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel card audit, unrelated."
+      },
+      {
+       "ref": "P106",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge printer supplies, not shown to involve the SecureEntry vendor."
+      },
+      {
+       "ref": "W14",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "AVL installation, unrelated."
+      },
+      {
+       "ref": "W21",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Emergency exercise planning, unrelated."
+      },
+      {
+       "ref": "F21",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fax line inventory, unrelated."
+      },
+      {
+       "ref": "W11",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Signal retiming, unrelated."
+      },
+      {
+       "ref": "P604",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tire inventory, unrelated."
+      },
+      {
+       "ref": "W13",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Signal controller firmware, unrelated."
+      },
+      {
+       "ref": "P302",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Vendor quote for Annex badge readers under the agreement."
+      },
+      {
+       "ref": "W04",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Permit outage review, unrelated."
+      },
+      {
+       "ref": "W03",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Load balancer issue, unrelated."
+      },
+      {
+       "ref": "P207",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tree trimming notice, unrelated."
+      },
+      {
+       "ref": "P201",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Drainage complaints, unrelated."
+      },
+      {
+       "ref": "P107",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Lunch rotation, unrelated."
+      },
+      {
+       "ref": "P504",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Vehicle location retention, unrelated."
+      },
+      {
+       "ref": "F09",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tablet setup, unrelated."
+      },
+      {
+       "ref": "P206",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Paving schedule, unrelated."
+      },
+      {
+       "ref": "W27",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Patching, unrelated."
+      },
+      {
+       "ref": "P301",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Memo recommending renewal of the SecureEntry badge contract."
+      },
+      {
+       "ref": "P404",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Controller firmware notes, unrelated."
+      },
+      {
+       "ref": "P102",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Permit outage FAQ, unrelated."
+      },
+      {
+       "ref": "W07",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Contractor invoices, unrelated."
+      },
+      {
+       "ref": "P505",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Truck wash maintenance, unrelated."
+      },
+      {
+       "ref": "W01",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Permit portal errors, unrelated."
+      },
+      {
+       "ref": "P502",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AVL install schedule, unrelated."
+      },
+      {
+       "ref": "P405",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal timing study, unrelated."
+      },
+      {
+       "ref": "W25",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Printer jam, unrelated."
+      },
+      {
+       "ref": "P205",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Contractor invoices, unrelated."
+      },
+      {
+       "ref": "P804",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Help desk phone tree, unrelated."
+      },
+      {
+       "ref": "MAIL-2026-1103-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Controller firmware email, unrelated."
+      },
+      {
+       "ref": "P303",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Badge system failure that led to a vendor support ticket, which is a service problem."
+      },
+      {
+       "ref": "W18",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fuel transactions, unrelated."
+      },
+      {
+       "ref": "W20",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Meeting streaming, unrelated."
+      },
+      {
+       "ref": "P703",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Encoder settings, unrelated."
+      },
+      {
+       "ref": "F05",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Patch report, unrelated."
+      },
+      {
+       "ref": "P603",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel card interview, unrelated."
+      },
+      {
+       "ref": "F15",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Software request process, unrelated."
+      },
+      {
+       "ref": "W37",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Routine new-hire badge photo, not about the vendor."
+      },
+      {
+       "ref": "F04",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Wi-Fi notes, unrelated."
+      },
+      {
+       "ref": "W08",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Renewal of the badge system support contract."
+      },
+      {
+       "ref": "P501",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Plow GPS rollout, unrelated."
+      },
+      {
+       "ref": "F11",
+       "kind": "page",
+       "responsive": false,
+       "reason": "On-call schedule, unrelated."
+      },
+      {
+       "ref": "F12",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Password policy, unrelated."
+      },
+      {
+       "ref": "W05",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Change order review, unrelated."
+      },
+      {
+       "ref": "W23",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Voicemail PIN reset, unrelated."
+      },
+      {
+       "ref": "P801",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tabletop exercise report, unrelated."
+      },
+      {
+       "ref": "W35",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Display issue, unrelated."
+      },
+      {
+       "ref": "MAIL-2026-0921-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Traffic complaint email, unrelated."
+      },
+      {
+       "ref": "F02",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Laptop imaging, unrelated."
+      },
+      {
+       "ref": "F16",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Phone stipend, unrelated."
+      },
+      {
+       "ref": "F01",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Voicemail steps, unrelated."
+      },
+      {
+       "ref": "W31",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "SSL renewal, unrelated."
+      },
+      {
+       "ref": "W32",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Seasonal accounts, unrelated."
+      },
+      {
+       "ref": "W24",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Laptop request, unrelated."
+      },
+      {
+       "ref": "W16",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Vehicle data retention, unrelated."
+      },
+      {
+       "ref": "F18",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Conference room equipment, unrelated."
+      },
+      {
+       "ref": "F10",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Kiosk settings, unrelated."
+      },
+      {
+       "ref": "P101",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Permit outage timeline, unrelated."
+      }
+     ]
+    },
+    "R4": {
+     "calls": 1,
+     "errors": [],
+     "verdicts": [
+      {
+       "ref": "P402",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Field notes on the corridor retiming that cut the cycle length between 3rd and 9th, the same Main Street change recorded in D059."
+      },
+      {
+       "ref": "P704",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About chamber carpet cleaning."
+      },
+      {
+       "ref": "P103",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a database cutover."
+      },
+      {
+       "ref": "F20",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About email distribution lists."
+      },
+      {
+       "ref": "W15",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a plow location map."
+      },
+      {
+       "ref": "F08",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About seasonal account onboarding."
+      },
+      {
+       "ref": "W40",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a UPS battery replacement."
+      },
+      {
+       "ref": "P403",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Draft reply to a complaint about the long red at 5th and Main, describing the cycle change."
+      },
+      {
+       "ref": "W30",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a monitor arm request."
+      },
+      {
+       "ref": "P104",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a load balancer health check."
+      },
+      {
+       "ref": "P803",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a backup restore test."
+      },
+      {
+       "ref": "F13",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About new hire IT orientation."
+      },
+      {
+       "ref": "W39",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About distribution list cleanup."
+      },
+      {
+       "ref": "F24",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a desk move procedure."
+      },
+      {
+       "ref": "P304",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About access vendor penalties."
+      },
+      {
+       "ref": "F07",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About an intranet certificate renewal."
+      },
+      {
+       "ref": "F03",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About the printer fleet."
+      },
+      {
+       "ref": "F23",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About vendor contacts."
+      },
+      {
+       "ref": "F17",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About records retention."
+      },
+      {
+       "ref": "P305",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About parking lot restriping."
+      },
+      {
+       "ref": "F06",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About shared drive quotas."
+      },
+      {
+       "ref": "P105",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a hosting vendor outage call."
+      },
+      {
+       "ref": "P503",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About plow tracker map requirements."
+      },
+      {
+       "ref": "P401",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Main Street signal timing plan."
+      },
+      {
+       "ref": "W22",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a backup restore test."
+      },
+      {
+       "ref": "W17",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About fuel card reconciliation."
+      },
+      {
+       "ref": "F22",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About the IT budget."
+      },
+      {
+       "ref": "W42",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About retiring a fax line."
+      },
+      {
+       "ref": "W09",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About badge readers."
+      },
+      {
+       "ref": "W38",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a VPN token replacement."
+      },
+      {
+       "ref": "W29",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a desk phone move."
+      },
+      {
+       "ref": "W26",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a Wi-Fi password rotation."
+      },
+      {
+       "ref": "F14",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About network closets."
+      },
+      {
+       "ref": "W12",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Citizen complaint ticket about the long red at 5th and Main and the resulting cycle change."
+      },
+      {
+       "ref": "P701",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About council chamber AV."
+      },
+      {
+       "ref": "P705",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About council chamber AV."
+      },
+      {
+       "ref": "W33",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About meter reader tablets."
+      },
+      {
+       "ref": "P203",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About the storm sewer GIS layer."
+      },
+      {
+       "ref": "W41",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About kiosk browser lockdown."
+      },
+      {
+       "ref": "W36",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About archiving GIS exports."
+      },
+      {
+       "ref": "W06",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About the storm sewer GIS layer."
+      },
+      {
+       "ref": "P602",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About fuel statements."
+      },
+      {
+       "ref": "P202",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a culvert change order."
+      },
+      {
+       "ref": "F19",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About server closet power."
+      },
+      {
+       "ref": "P204",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a culvert inspection, not traffic signals."
+      },
+      {
+       "ref": "W28",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a shared drive quota."
+      },
+      {
+       "ref": "W34",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About an email signature template."
+      },
+      {
+       "ref": "P702",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About microphone bids."
+      },
+      {
+       "ref": "P802",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a ransomware exercise."
+      },
+      {
+       "ref": "W10",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a badge access audit."
+      },
+      {
+       "ref": "MAIL-2026-0303-1",
+       "kind": "email",
+       "responsive": true,
+       "reason": "Email agreeing to retime the Main Street corridor cycle from 120 to 90 seconds."
+      },
+      {
+       "ref": "W02",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a permit database cutover."
+      },
+      {
+       "ref": "W19",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About council chamber microphones."
+      },
+      {
+       "ref": "P601",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a fuel card audit."
+      },
+      {
+       "ref": "P106",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About badge printer supplies."
+      },
+      {
+       "ref": "W14",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About AVL units on plow trucks."
+      },
+      {
+       "ref": "W21",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About an emergency exercise."
+      },
+      {
+       "ref": "F21",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About fax lines."
+      },
+      {
+       "ref": "W11",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Ticket for retiming signals on the Main corridor, with the October changes and a field check."
+      },
+      {
+       "ref": "P604",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About fleet tires."
+      },
+      {
+       "ref": "W13",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Controller firmware update, not a timing change."
+      },
+      {
+       "ref": "P302",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a badge reader quote."
+      },
+      {
+       "ref": "W04",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a permit portal incident."
+      },
+      {
+       "ref": "W03",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a load balancer misconfiguration."
+      },
+      {
+       "ref": "P207",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About Elm Street tree trimming."
+      },
+      {
+       "ref": "P201",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About Elm Street drainage complaints."
+      },
+      {
+       "ref": "P107",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About the team lunch rotation."
+      },
+      {
+       "ref": "P504",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About vehicle location data retention."
+      },
+      {
+       "ref": "F09",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About tablet setup."
+      },
+      {
+       "ref": "P206",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About Oak Avenue paving."
+      },
+      {
+       "ref": "W27",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About monthly patching."
+      },
+      {
+       "ref": "P301",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a badge contract renewal."
+      },
+      {
+       "ref": "P404",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Firmware release notes stating no change to phase logic."
+      },
+      {
+       "ref": "P102",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a permit portal outage."
+      },
+      {
+       "ref": "W07",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About contractor invoices."
+      },
+      {
+       "ref": "P505",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About truck wash maintenance."
+      },
+      {
+       "ref": "W01",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About permit portal errors."
+      },
+      {
+       "ref": "P502",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About the AVL install schedule."
+      },
+      {
+       "ref": "P405",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Consultant study of Main Street signal timing."
+      },
+      {
+       "ref": "W25",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a printer jam."
+      },
+      {
+       "ref": "P205",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About contractor invoices."
+      },
+      {
+       "ref": "P804",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About the help desk phone tree."
+      },
+      {
+       "ref": "MAIL-2026-1103-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "About a controller firmware window with security fixes only, not timing."
+      },
+      {
+       "ref": "P303",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a badge access audit."
+      },
+      {
+       "ref": "W18",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About duplicate fuel transactions."
+      },
+      {
+       "ref": "W20",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About council meeting streaming."
+      },
+      {
+       "ref": "P703",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About streaming encoder settings."
+      },
+      {
+       "ref": "F05",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About patching."
+      },
+      {
+       "ref": "P603",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a fuel card interview."
+      },
+      {
+       "ref": "F15",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About the software request process."
+      },
+      {
+       "ref": "W37",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a badge photo."
+      },
+      {
+       "ref": "F04",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About garage Wi-Fi."
+      },
+      {
+       "ref": "W08",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a badge support contract."
+      },
+      {
+       "ref": "P501",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About plow GPS."
+      },
+      {
+       "ref": "F11",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About the on-call schedule."
+      },
+      {
+       "ref": "F12",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About the password policy."
+      },
+      {
+       "ref": "W05",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a culvert change order."
+      },
+      {
+       "ref": "W23",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a voicemail PIN reset."
+      },
+      {
+       "ref": "P801",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a ransomware exercise."
+      },
+      {
+       "ref": "W35",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a conference room display."
+      },
+      {
+       "ref": "MAIL-2026-0921-1",
+       "kind": "email",
+       "responsive": true,
+       "reason": "Email about resident complaints on the long red at 5th and Main and the cycle adjustment."
+      },
+      {
+       "ref": "F02",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About laptop imaging."
+      },
+      {
+       "ref": "F16",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About phone stipends."
+      },
+      {
+       "ref": "F01",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About voicemail PIN reset steps."
+      },
+      {
+       "ref": "W31",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About an SSL certificate renewal."
+      },
+      {
+       "ref": "W32",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About seasonal accounts."
+      },
+      {
+       "ref": "W24",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a new laptop."
+      },
+      {
+       "ref": "W16",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About vehicle location data retention."
+      },
+      {
+       "ref": "F18",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About conference room equipment."
+      },
+      {
+       "ref": "F10",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About kiosk settings."
+      },
+      {
+       "ref": "P101",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a permit portal outage."
+      }
+     ]
+    },
+    "R5": {
+     "calls": 1,
+     "errors": [],
+     "verdicts": [
+      {
+       "ref": "P402",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Traffic signal retiming notes, not plow GPS tracking."
+      },
+      {
+       "ref": "P704",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Carpet cleaning, unrelated."
+      },
+      {
+       "ref": "P103",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Database cutover notes, unrelated."
+      },
+      {
+       "ref": "F20",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Email distribution list owners, unrelated."
+      },
+      {
+       "ref": "W15",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Ticket for the public map of plow locations."
+      },
+      {
+       "ref": "F08",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Seasonal leaf crew accounts, unrelated."
+      },
+      {
+       "ref": "W40",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "UPS battery replacement, unrelated."
+      },
+      {
+       "ref": "P403",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal complaint reply draft, unrelated."
+      },
+      {
+       "ref": "W30",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Monitor arm request, unrelated."
+      },
+      {
+       "ref": "P104",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Load balancer health check record, unrelated."
+      },
+      {
+       "ref": "P803",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Backup restore test, unrelated."
+      },
+      {
+       "ref": "F13",
+       "kind": "page",
+       "responsive": false,
+       "reason": "New hire IT orientation, unrelated."
+      },
+      {
+       "ref": "W39",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Distribution list cleanup, unrelated."
+      },
+      {
+       "ref": "F24",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Desk move procedure, unrelated."
+      },
+      {
+       "ref": "P304",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Access vendor penalty memo, unrelated."
+      },
+      {
+       "ref": "F07",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Intranet certificate renewal, unrelated."
+      },
+      {
+       "ref": "F03",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Printer fleet list, unrelated."
+      },
+      {
+       "ref": "F23",
+       "kind": "page",
+       "responsive": false,
+       "reason": "IT vendor contact list, unrelated."
+      },
+      {
+       "ref": "F17",
+       "kind": "page",
+       "responsive": false,
+       "reason": "General IT retention schedule, not specific to plow location data."
+      },
+      {
+       "ref": "P305",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Parking lot restriping, unrelated."
+      },
+      {
+       "ref": "F06",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Shared drive quotas, unrelated."
+      },
+      {
+       "ref": "P105",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Hosting vendor outage call, unrelated."
+      },
+      {
+       "ref": "P503",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Requirements for the public plow tracker map."
+      },
+      {
+       "ref": "P401",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal timing plan, unrelated."
+      },
+      {
+       "ref": "W22",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Backup restore test ticket, unrelated."
+      },
+      {
+       "ref": "W17",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fuel card reconciliation, unrelated."
+      },
+      {
+       "ref": "F22",
+       "kind": "page",
+       "responsive": false,
+       "reason": "IT budget draft, not about plow GPS."
+      },
+      {
+       "ref": "W42",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fax line retirement, unrelated."
+      },
+      {
+       "ref": "W09",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge reader replacement, unrelated."
+      },
+      {
+       "ref": "W38",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "VPN token replacement, unrelated."
+      },
+      {
+       "ref": "W29",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Desk phone move, unrelated."
+      },
+      {
+       "ref": "W26",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Garage Wi-Fi password rotation, unrelated."
+      },
+      {
+       "ref": "F14",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Network closet map, not the plow map."
+      },
+      {
+       "ref": "W12",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Signal timing complaint, unrelated."
+      },
+      {
+       "ref": "P701",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Council chamber AV scope, unrelated."
+      },
+      {
+       "ref": "P705",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AV help card, unrelated."
+      },
+      {
+       "ref": "W33",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Meter reader tablet, unrelated."
+      },
+      {
+       "ref": "P203",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Storm sewer GIS notes, unrelated."
+      },
+      {
+       "ref": "W41",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Kiosk lockdown, unrelated."
+      },
+      {
+       "ref": "W36",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "GIS export archiving, unrelated."
+      },
+      {
+       "ref": "W06",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Storm sewer GIS update, unrelated."
+      },
+      {
+       "ref": "P602",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel statement reconciliation, unrelated."
+      },
+      {
+       "ref": "P202",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Parcel change order, unrelated."
+      },
+      {
+       "ref": "F19",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Server closet power, unrelated."
+      },
+      {
+       "ref": "P204",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Culvert inspector notes, unrelated."
+      },
+      {
+       "ref": "W28",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Shared drive quota ticket, unrelated."
+      },
+      {
+       "ref": "W34",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Email signature template, unrelated."
+      },
+      {
+       "ref": "P702",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Microphone bids, unrelated."
+      },
+      {
+       "ref": "P802",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Ransomware exercise injects, unrelated."
+      },
+      {
+       "ref": "W10",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge access audit, unrelated."
+      },
+      {
+       "ref": "MAIL-2026-0303-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Signal retiming email, unrelated."
+      },
+      {
+       "ref": "W02",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Permit database cutover, unrelated."
+      },
+      {
+       "ref": "W19",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Microphone replacement, unrelated."
+      },
+      {
+       "ref": "P601",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel card audit, unrelated."
+      },
+      {
+       "ref": "P106",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge printer notes, unrelated."
+      },
+      {
+       "ref": "W14",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Ticket to install vehicle location units on plow trucks, part of the rollout."
+      },
+      {
+       "ref": "W21",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Emergency exercise planning, unrelated."
+      },
+      {
+       "ref": "F21",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fax line inventory, unrelated."
+      },
+      {
+       "ref": "W11",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Signal retiming ticket, unrelated."
+      },
+      {
+       "ref": "P604",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fleet tire inventory, not GPS tracking."
+      },
+      {
+       "ref": "W13",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Signal controller firmware, unrelated."
+      },
+      {
+       "ref": "P302",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge reader quote, unrelated."
+      },
+      {
+       "ref": "W04",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Permit outage review, unrelated."
+      },
+      {
+       "ref": "W03",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Load balancer misconfiguration, unrelated."
+      },
+      {
+       "ref": "P207",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tree trimming notice, unrelated."
+      },
+      {
+       "ref": "P201",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Drainage complaint log, unrelated."
+      },
+      {
+       "ref": "P107",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Team lunch rotation, unrelated."
+      },
+      {
+       "ref": "P504",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Retention schedule for vehicle location data."
+      },
+      {
+       "ref": "F09",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Meter reader tablet setup, unrelated."
+      },
+      {
+       "ref": "P206",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Paving schedule, unrelated."
+      },
+      {
+       "ref": "W27",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Patching ticket, unrelated."
+      },
+      {
+       "ref": "P301",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge contract renewal, unrelated."
+      },
+      {
+       "ref": "P404",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Controller firmware notes, unrelated."
+      },
+      {
+       "ref": "P102",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Permit outage FAQ, unrelated."
+      },
+      {
+       "ref": "W07",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Contractor invoice reconciliation, unrelated."
+      },
+      {
+       "ref": "P505",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Truck wash maintenance, not GPS tracking."
+      },
+      {
+       "ref": "W01",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Permit portal errors, unrelated."
+      },
+      {
+       "ref": "P502",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Install schedule for vehicle location units in trucks, part of the rollout."
+      },
+      {
+       "ref": "P405",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal timing study, unrelated."
+      },
+      {
+       "ref": "W25",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Printer jam, unrelated."
+      },
+      {
+       "ref": "P205",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Contractor invoices, unrelated."
+      },
+      {
+       "ref": "P804",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Help desk phone tree, unrelated."
+      },
+      {
+       "ref": "MAIL-2026-1103-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Controller firmware email, unrelated."
+      },
+      {
+       "ref": "P303",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge access audit, unrelated."
+      },
+      {
+       "ref": "W18",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fuel transaction investigation, unrelated."
+      },
+      {
+       "ref": "W20",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Council meeting streaming, unrelated."
+      },
+      {
+       "ref": "P703",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Streaming encoder settings, unrelated."
+      },
+      {
+       "ref": "F05",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Patch report, unrelated."
+      },
+      {
+       "ref": "P603",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel card interview notes, unrelated."
+      },
+      {
+       "ref": "F15",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Software request process, unrelated."
+      },
+      {
+       "ref": "W37",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge photo, unrelated."
+      },
+      {
+       "ref": "F04",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Garage Wi-Fi notes, unrelated."
+      },
+      {
+       "ref": "W08",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge contract renewal, unrelated."
+      },
+      {
+       "ref": "P501",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Snow plow GPS rollout plan."
+      },
+      {
+       "ref": "F11",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Holiday on-call schedule, unrelated."
+      },
+      {
+       "ref": "F12",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Password policy, unrelated."
+      },
+      {
+       "ref": "W05",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Change order review, unrelated."
+      },
+      {
+       "ref": "W23",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Voicemail PIN reset, unrelated."
+      },
+      {
+       "ref": "P801",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tabletop exercise report, unrelated."
+      },
+      {
+       "ref": "W35",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Conference room display issue, unrelated."
+      },
+      {
+       "ref": "MAIL-2026-0921-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Signal complaint email, unrelated."
+      },
+      {
+       "ref": "F02",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Laptop imaging checklist, unrelated."
+      },
+      {
+       "ref": "F16",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Phone stipend, unrelated."
+      },
+      {
+       "ref": "F01",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Voicemail PIN steps, unrelated."
+      },
+      {
+       "ref": "W31",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "SSL certificate renewal, unrelated."
+      },
+      {
+       "ref": "W32",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Leaf crew accounts, unrelated."
+      },
+      {
+       "ref": "W24",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Laptop request, unrelated."
+      },
+      {
+       "ref": "W16",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Ticket on data retention for vehicle location data."
+      },
+      {
+       "ref": "F18",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Conference room equipment, unrelated."
+      },
+      {
+       "ref": "F10",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Kiosk lockdown settings, unrelated."
+      },
+      {
+       "ref": "P101",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Permit outage timeline, unrelated."
+      }
+     ]
+    },
+    "R6": {
+     "calls": 1,
+     "errors": [],
+     "verdicts": [
+      {
+       "ref": "P402",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Field notes on signal retiming, not fuel cards."
+      },
+      {
+       "ref": "P704",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About chamber carpet cleaning."
+      },
+      {
+       "ref": "P103",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a database cutover."
+      },
+      {
+       "ref": "F20",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About email distribution lists."
+      },
+      {
+       "ref": "W15",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a public plow map."
+      },
+      {
+       "ref": "F08",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About seasonal account onboarding."
+      },
+      {
+       "ref": "W40",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About UPS battery replacement."
+      },
+      {
+       "ref": "P403",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Draft reply to a traffic signal complaint."
+      },
+      {
+       "ref": "W30",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a monitor arm request."
+      },
+      {
+       "ref": "P104",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a load balancer health check."
+      },
+      {
+       "ref": "P803",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About backup restore test results."
+      },
+      {
+       "ref": "F13",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About new hire IT orientation."
+      },
+      {
+       "ref": "W39",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About distribution list cleanup."
+      },
+      {
+       "ref": "F24",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About the desk move procedure."
+      },
+      {
+       "ref": "P304",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About vendor penalty credits."
+      },
+      {
+       "ref": "F07",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About certificate renewal."
+      },
+      {
+       "ref": "F03",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About the printer fleet list."
+      },
+      {
+       "ref": "F23",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About vendor contacts."
+      },
+      {
+       "ref": "F17",
+       "kind": "page",
+       "responsive": false,
+       "reason": "General IT records retention schedule."
+      },
+      {
+       "ref": "P305",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About parking lot restriping."
+      },
+      {
+       "ref": "F06",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About shared drive quotas."
+      },
+      {
+       "ref": "P105",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a hosting vendor outage call."
+      },
+      {
+       "ref": "P503",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About plow tracker map requirements."
+      },
+      {
+       "ref": "P401",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About signal timing."
+      },
+      {
+       "ref": "W22",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a backup restore test."
+      },
+      {
+       "ref": "W17",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Reconciliation of Q3 fuel card statements is a review of fuel card use."
+      },
+      {
+       "ref": "F22",
+       "kind": "page",
+       "responsive": false,
+       "reason": "IT budget draft, not a fuel card review."
+      },
+      {
+       "ref": "W42",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a fax line."
+      },
+      {
+       "ref": "W09",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About badge readers."
+      },
+      {
+       "ref": "W38",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About VPN tokens."
+      },
+      {
+       "ref": "W29",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a desk phone move."
+      },
+      {
+       "ref": "W26",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a Wi-Fi password."
+      },
+      {
+       "ref": "F14",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About network closets."
+      },
+      {
+       "ref": "W12",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a traffic signal complaint."
+      },
+      {
+       "ref": "P701",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About an AV upgrade."
+      },
+      {
+       "ref": "P705",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AV help card."
+      },
+      {
+       "ref": "W33",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About meter reader tablets."
+      },
+      {
+       "ref": "P203",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a GIS layer."
+      },
+      {
+       "ref": "W41",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About kiosk lockdown."
+      },
+      {
+       "ref": "W36",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About GIS exports."
+      },
+      {
+       "ref": "W06",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a GIS layer update."
+      },
+      {
+       "ref": "P602",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Q3 fuel statement reconciliation finding over-limit transactions."
+      },
+      {
+       "ref": "P202",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a culvert change order."
+      },
+      {
+       "ref": "F19",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About server closet power."
+      },
+      {
+       "ref": "P204",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Inspector notes on a culvert, not fuel cards."
+      },
+      {
+       "ref": "W28",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a drive quota."
+      },
+      {
+       "ref": "W34",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About an email signature template."
+      },
+      {
+       "ref": "P702",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About microphone bids."
+      },
+      {
+       "ref": "P802",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a ransomware exercise."
+      },
+      {
+       "ref": "W10",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge access audit, not fuel cards."
+      },
+      {
+       "ref": "MAIL-2026-0303-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "About signal retiming."
+      },
+      {
+       "ref": "W02",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a database cutover."
+      },
+      {
+       "ref": "W19",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About microphones."
+      },
+      {
+       "ref": "P601",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Fuel card audit findings for Q3."
+      },
+      {
+       "ref": "P106",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a badge printer."
+      },
+      {
+       "ref": "W14",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About AVL installs."
+      },
+      {
+       "ref": "W21",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About exercise planning."
+      },
+      {
+       "ref": "F21",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About fax lines."
+      },
+      {
+       "ref": "W11",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About signal retiming."
+      },
+      {
+       "ref": "P604",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About tire inventory."
+      },
+      {
+       "ref": "W13",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About controller firmware."
+      },
+      {
+       "ref": "P302",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a badge reader quote."
+      },
+      {
+       "ref": "W04",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Post-incident review of permits, not fuel cards."
+      },
+      {
+       "ref": "W03",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a load balancer."
+      },
+      {
+       "ref": "P207",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About tree trimming."
+      },
+      {
+       "ref": "P201",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About drainage complaints."
+      },
+      {
+       "ref": "P107",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About team lunches."
+      },
+      {
+       "ref": "P504",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About location data retention."
+      },
+      {
+       "ref": "F09",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About tablet setup."
+      },
+      {
+       "ref": "P206",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About paving."
+      },
+      {
+       "ref": "W27",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About patching."
+      },
+      {
+       "ref": "P301",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a badge contract."
+      },
+      {
+       "ref": "P404",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Firmware release notes."
+      },
+      {
+       "ref": "P102",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a permit portal outage."
+      },
+      {
+       "ref": "W07",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Contractor invoice reconciliation, not fuel cards."
+      },
+      {
+       "ref": "P505",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About truck wash maintenance."
+      },
+      {
+       "ref": "W01",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About portal errors."
+      },
+      {
+       "ref": "P502",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About the AVL schedule."
+      },
+      {
+       "ref": "P405",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal timing study."
+      },
+      {
+       "ref": "W25",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a printer jam."
+      },
+      {
+       "ref": "P205",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About contractor invoices."
+      },
+      {
+       "ref": "P804",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About the help desk phone tree."
+      },
+      {
+       "ref": "MAIL-2026-1103-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "About a firmware window."
+      },
+      {
+       "ref": "P303",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge access audit, not fuel cards."
+      },
+      {
+       "ref": "W18",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Investigation of duplicate fuel transactions reviews fuel card use."
+      },
+      {
+       "ref": "W20",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About streaming meetings."
+      },
+      {
+       "ref": "P703",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About encoder settings."
+      },
+      {
+       "ref": "F05",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a patch report."
+      },
+      {
+       "ref": "P603",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Interview notes with the holder of fuel card 4471."
+      },
+      {
+       "ref": "F15",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About software requests."
+      },
+      {
+       "ref": "W37",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a badge photo."
+      },
+      {
+       "ref": "F04",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About garage Wi-Fi."
+      },
+      {
+       "ref": "W08",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a badge contract."
+      },
+      {
+       "ref": "P501",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About plow GPS."
+      },
+      {
+       "ref": "F11",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About on-call coverage."
+      },
+      {
+       "ref": "F12",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About password policy."
+      },
+      {
+       "ref": "W05",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Change order review, not fuel cards."
+      },
+      {
+       "ref": "W23",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a voicemail PIN."
+      },
+      {
+       "ref": "P801",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Exercise after-action report, not fuel cards."
+      },
+      {
+       "ref": "W35",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a display issue."
+      },
+      {
+       "ref": "MAIL-2026-0921-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "About signal complaints."
+      },
+      {
+       "ref": "F02",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About laptop imaging."
+      },
+      {
+       "ref": "F16",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About phone stipends."
+      },
+      {
+       "ref": "F01",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About voicemail PIN steps."
+      },
+      {
+       "ref": "W31",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About an SSL certificate."
+      },
+      {
+       "ref": "W32",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About seasonal accounts."
+      },
+      {
+       "ref": "W24",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About a laptop."
+      },
+      {
+       "ref": "W16",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "About location data retention."
+      },
+      {
+       "ref": "F18",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About conference room equipment."
+      },
+      {
+       "ref": "F10",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About kiosk settings."
+      },
+      {
+       "ref": "P101",
+       "kind": "page",
+       "responsive": false,
+       "reason": "About a portal outage timeline."
+      }
+     ]
+    },
+    "H1": {
+     "calls": 1,
+     "errors": [],
+     "verdicts": [
+      {
+       "ref": "P402",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Traffic signal retiming notes, not council chamber AV."
+      },
+      {
+       "ref": "P704",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Chamber carpet cleaning, not AV equipment."
+      },
+      {
+       "ref": "P103",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Database cutover notes."
+      },
+      {
+       "ref": "F20",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Email distribution list owners."
+      },
+      {
+       "ref": "W15",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Public plow location map."
+      },
+      {
+       "ref": "F08",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Seasonal account onboarding."
+      },
+      {
+       "ref": "W40",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "UPS battery replacement in the server closet."
+      },
+      {
+       "ref": "P403",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Traffic complaint reply draft."
+      },
+      {
+       "ref": "W30",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Monitor arm request."
+      },
+      {
+       "ref": "P104",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Load balancer health check change."
+      },
+      {
+       "ref": "P803",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Backup restore test."
+      },
+      {
+       "ref": "F13",
+       "kind": "page",
+       "responsive": false,
+       "reason": "New hire IT orientation."
+      },
+      {
+       "ref": "W39",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Distribution list cleanup."
+      },
+      {
+       "ref": "F24",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Desk move procedure."
+      },
+      {
+       "ref": "P304",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Access vendor penalty memo."
+      },
+      {
+       "ref": "F07",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Intranet certificate renewal."
+      },
+      {
+       "ref": "F03",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Printer fleet list."
+      },
+      {
+       "ref": "F23",
+       "kind": "page",
+       "responsive": false,
+       "reason": "General IT vendor contact list."
+      },
+      {
+       "ref": "F17",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Records retention overview."
+      },
+      {
+       "ref": "P305",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Parking lot restriping."
+      },
+      {
+       "ref": "F06",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Shared drive quotas."
+      },
+      {
+       "ref": "P105",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Hosting vendor call about an outage."
+      },
+      {
+       "ref": "P503",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Plow tracker map requirements."
+      },
+      {
+       "ref": "P401",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal timing plan."
+      },
+      {
+       "ref": "W22",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Backup restore test ticket."
+      },
+      {
+       "ref": "W17",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fuel card reconciliation."
+      },
+      {
+       "ref": "F22",
+       "kind": "page",
+       "responsive": false,
+       "reason": "General IT budget draft with no AV upgrade content."
+      },
+      {
+       "ref": "W42",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fax line retirement."
+      },
+      {
+       "ref": "W09",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge reader replacement."
+      },
+      {
+       "ref": "W38",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "VPN token replacement."
+      },
+      {
+       "ref": "W29",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Desk phone move."
+      },
+      {
+       "ref": "W26",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Garage Wi-Fi password."
+      },
+      {
+       "ref": "F14",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Network closet map."
+      },
+      {
+       "ref": "W12",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Traffic signal complaint."
+      },
+      {
+       "ref": "P701",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Scope document for the council chamber AV upgrade."
+      },
+      {
+       "ref": "P705",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Operating instructions for the chamber AV system, not about upgrading it."
+      },
+      {
+       "ref": "W33",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Meter reader tablet."
+      },
+      {
+       "ref": "P203",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Storm sewer GIS notes."
+      },
+      {
+       "ref": "W41",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Kiosk browser lockdown."
+      },
+      {
+       "ref": "W36",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "GIS export archiving."
+      },
+      {
+       "ref": "W06",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Storm sewer GIS update."
+      },
+      {
+       "ref": "P602",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel statement reconciliation."
+      },
+      {
+       "ref": "P202",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Culvert change order."
+      },
+      {
+       "ref": "F19",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Server closet power."
+      },
+      {
+       "ref": "P204",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Culvert inspection notes; the exemption label does not change that this is off topic."
+      },
+      {
+       "ref": "W28",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Shared drive quota."
+      },
+      {
+       "ref": "W34",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Email signature template."
+      },
+      {
+       "ref": "P702",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Bid comparison for chamber microphones, which the request specifically lists as bids."
+      },
+      {
+       "ref": "P802",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Ransomware exercise injects."
+      },
+      {
+       "ref": "W10",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge access audit."
+      },
+      {
+       "ref": "MAIL-2026-0303-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Signal retiming email."
+      },
+      {
+       "ref": "W02",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Database cutover."
+      },
+      {
+       "ref": "W19",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Ticket to replace the council chamber microphones."
+      },
+      {
+       "ref": "P601",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel card audit."
+      },
+      {
+       "ref": "P106",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge printer notes."
+      },
+      {
+       "ref": "W14",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "AVL units on plow trucks; AVL here means vehicle location, not audio-visual."
+      },
+      {
+       "ref": "W21",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Emergency exercise planning."
+      },
+      {
+       "ref": "F21",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fax line inventory."
+      },
+      {
+       "ref": "W11",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Signal retiming ticket."
+      },
+      {
+       "ref": "P604",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tire inventory."
+      },
+      {
+       "ref": "W13",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Signal controller firmware."
+      },
+      {
+       "ref": "P302",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge reader quote, not AV."
+      },
+      {
+       "ref": "W04",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Permit outage review."
+      },
+      {
+       "ref": "W03",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Load balancer health check."
+      },
+      {
+       "ref": "P207",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tree trimming notice."
+      },
+      {
+       "ref": "P201",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Drainage complaints."
+      },
+      {
+       "ref": "P107",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Lunch rotation."
+      },
+      {
+       "ref": "P504",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Vehicle location retention."
+      },
+      {
+       "ref": "F09",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tablet setup."
+      },
+      {
+       "ref": "P206",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Paving schedule."
+      },
+      {
+       "ref": "W27",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Patch Tuesday."
+      },
+      {
+       "ref": "P301",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge contract renewal."
+      },
+      {
+       "ref": "P404",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Controller firmware notes."
+      },
+      {
+       "ref": "P102",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Permit outage FAQ."
+      },
+      {
+       "ref": "W07",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Contractor invoice reconciliation."
+      },
+      {
+       "ref": "P505",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Truck wash maintenance."
+      },
+      {
+       "ref": "W01",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Permit portal errors."
+      },
+      {
+       "ref": "P502",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AVL truck install schedule; vehicle location, not audio-visual."
+      },
+      {
+       "ref": "P405",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal timing study."
+      },
+      {
+       "ref": "W25",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Printer jam."
+      },
+      {
+       "ref": "P205",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Contractor invoices."
+      },
+      {
+       "ref": "P804",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Help desk phone tree."
+      },
+      {
+       "ref": "MAIL-2026-1103-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Controller firmware email."
+      },
+      {
+       "ref": "P303",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge access audit."
+      },
+      {
+       "ref": "W18",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Duplicate fuel transactions."
+      },
+      {
+       "ref": "W20",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Ticket to stream council meetings online, part of the streaming setup."
+      },
+      {
+       "ref": "P703",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Streaming encoder settings, part of the streaming setup."
+      },
+      {
+       "ref": "F05",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Patch report."
+      },
+      {
+       "ref": "P603",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel card interview."
+      },
+      {
+       "ref": "F15",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Software request process."
+      },
+      {
+       "ref": "W37",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge photo."
+      },
+      {
+       "ref": "F04",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Garage Wi-Fi."
+      },
+      {
+       "ref": "W08",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge support contract."
+      },
+      {
+       "ref": "P501",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Plow GPS rollout."
+      },
+      {
+       "ref": "F11",
+       "kind": "page",
+       "responsive": false,
+       "reason": "On-call schedule."
+      },
+      {
+       "ref": "F12",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Password policy."
+      },
+      {
+       "ref": "W05",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Change order review."
+      },
+      {
+       "ref": "W23",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Voicemail PIN reset."
+      },
+      {
+       "ref": "P801",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Ransomware exercise report."
+      },
+      {
+       "ref": "W35",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Conference room display issue, not the council chamber."
+      },
+      {
+       "ref": "MAIL-2026-0921-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Traffic complaint email."
+      },
+      {
+       "ref": "F02",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Laptop imaging."
+      },
+      {
+       "ref": "F16",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Phone stipend."
+      },
+      {
+       "ref": "F01",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Voicemail PIN steps."
+      },
+      {
+       "ref": "W31",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "SSL certificate renewal."
+      },
+      {
+       "ref": "W32",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Seasonal accounts."
+      },
+      {
+       "ref": "W24",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Laptop request."
+      },
+      {
+       "ref": "W16",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Vehicle location retention."
+      },
+      {
+       "ref": "F18",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Conference room equipment list, not the council chamber."
+      },
+      {
+       "ref": "F10",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Kiosk lockdown settings."
+      },
+      {
+       "ref": "P101",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Permit portal outage timeline."
+      }
+     ]
+    },
+    "H2": {
+     "calls": 1,
+     "errors": [],
+     "verdicts": [
+      {
+       "ref": "P402",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Traffic signal retiming notes, not a ransomware exercise or backup test."
+      },
+      {
+       "ref": "P704",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Carpet cleaning scheduling is unrelated."
+      },
+      {
+       "ref": "P103",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Database cutover and rollback plan, not a backup test or ransomware exercise."
+      },
+      {
+       "ref": "F20",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Email distribution list owners are unrelated."
+      },
+      {
+       "ref": "W15",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Plow location map ticket is unrelated."
+      },
+      {
+       "ref": "F08",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Seasonal account onboarding is unrelated."
+      },
+      {
+       "ref": "W40",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "UPS battery replacement is hardware maintenance, not backup testing."
+      },
+      {
+       "ref": "P403",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Traffic complaint reply draft is unrelated."
+      },
+      {
+       "ref": "W30",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Monitor arm request is unrelated."
+      },
+      {
+       "ref": "P104",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Load balancer health check change is unrelated."
+      },
+      {
+       "ref": "P803",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Results of a backup restore test of the file server."
+      },
+      {
+       "ref": "F13",
+       "kind": "page",
+       "responsive": false,
+       "reason": "New hire orientation is unrelated."
+      },
+      {
+       "ref": "W39",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Distribution list cleanup is unrelated."
+      },
+      {
+       "ref": "F24",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Desk move procedure is unrelated."
+      },
+      {
+       "ref": "P304",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Vendor penalty memo is unrelated."
+      },
+      {
+       "ref": "F07",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Certificate renewal is unrelated."
+      },
+      {
+       "ref": "F03",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Printer fleet list is unrelated."
+      },
+      {
+       "ref": "F23",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Vendor contact list is unrelated."
+      },
+      {
+       "ref": "F17",
+       "kind": "page",
+       "responsive": false,
+       "reason": "General retention schedule, not backup testing."
+      },
+      {
+       "ref": "P305",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Parking lot restriping is unrelated."
+      },
+      {
+       "ref": "F06",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Shared drive quotas are unrelated."
+      },
+      {
+       "ref": "P105",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Hosting vendor outage call is unrelated."
+      },
+      {
+       "ref": "P503",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Plow tracker requirements are unrelated."
+      },
+      {
+       "ref": "P401",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal timing plan is unrelated."
+      },
+      {
+       "ref": "W22",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "Ticket for an offline backup restore test."
+      },
+      {
+       "ref": "W17",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fuel card reconciliation is unrelated."
+      },
+      {
+       "ref": "F22",
+       "kind": "page",
+       "responsive": false,
+       "reason": "IT budget draft is unrelated."
+      },
+      {
+       "ref": "W42",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fax line retirement is unrelated."
+      },
+      {
+       "ref": "W09",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge reader replacement is unrelated."
+      },
+      {
+       "ref": "W38",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "VPN token replacement is unrelated."
+      },
+      {
+       "ref": "W29",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Desk phone move is unrelated."
+      },
+      {
+       "ref": "W26",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Wi-Fi password rotation is unrelated."
+      },
+      {
+       "ref": "F14",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Network closet map is unrelated."
+      },
+      {
+       "ref": "W12",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Traffic signal complaint is unrelated."
+      },
+      {
+       "ref": "P701",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AV upgrade scope is unrelated."
+      },
+      {
+       "ref": "P705",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AV help card is unrelated."
+      },
+      {
+       "ref": "W33",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Meter reader tablet is unrelated."
+      },
+      {
+       "ref": "P203",
+       "kind": "page",
+       "responsive": false,
+       "reason": "GIS layer notes are unrelated."
+      },
+      {
+       "ref": "W41",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Kiosk lockdown is unrelated."
+      },
+      {
+       "ref": "W36",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Archiving GIS exports is not backup testing."
+      },
+      {
+       "ref": "W06",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "GIS layer update is unrelated."
+      },
+      {
+       "ref": "P602",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel statement reconciliation is unrelated."
+      },
+      {
+       "ref": "P202",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Culvert change order is unrelated."
+      },
+      {
+       "ref": "F19",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Server closet power circuits are unrelated."
+      },
+      {
+       "ref": "P204",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Culvert inspection notes are unrelated."
+      },
+      {
+       "ref": "W28",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Drive quota ticket is unrelated."
+      },
+      {
+       "ref": "W34",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Email signature template is unrelated."
+      },
+      {
+       "ref": "P702",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Microphone bids are unrelated."
+      },
+      {
+       "ref": "P802",
+       "kind": "page",
+       "responsive": true,
+       "reason": "Injects and timeline for a ransomware exercise."
+      },
+      {
+       "ref": "W10",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge access audit is unrelated."
+      },
+      {
+       "ref": "MAIL-2026-0303-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Signal retiming email is unrelated."
+      },
+      {
+       "ref": "W02",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Database cutover is not backup testing."
+      },
+      {
+       "ref": "W19",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Microphone replacement is unrelated."
+      },
+      {
+       "ref": "P601",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel card audit is unrelated."
+      },
+      {
+       "ref": "P106",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge printer notes are unrelated."
+      },
+      {
+       "ref": "W14",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "AVL install is unrelated."
+      },
+      {
+       "ref": "W21",
+       "kind": "workItem",
+       "responsive": true,
+       "reason": "IT ticket planning an exercise with county emergency management, which the after-action report shows was the ransomware tabletop."
+      },
+      {
+       "ref": "F21",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fax line inventory is unrelated."
+      },
+      {
+       "ref": "W11",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Signal retiming is unrelated."
+      },
+      {
+       "ref": "P604",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tire inventory is unrelated."
+      },
+      {
+       "ref": "W13",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Controller firmware update is unrelated."
+      },
+      {
+       "ref": "P302",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge reader quote is unrelated."
+      },
+      {
+       "ref": "W04",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Permit outage review is not a ransomware exercise or backup test."
+      },
+      {
+       "ref": "W03",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Health check misconfiguration is unrelated."
+      },
+      {
+       "ref": "P207",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tree trimming notice is unrelated."
+      },
+      {
+       "ref": "P201",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Drainage complaint log is unrelated."
+      },
+      {
+       "ref": "P107",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Lunch rotation is unrelated."
+      },
+      {
+       "ref": "P504",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Vehicle data retention is unrelated."
+      },
+      {
+       "ref": "F09",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Tablet setup is unrelated."
+      },
+      {
+       "ref": "P206",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Paving schedule is unrelated."
+      },
+      {
+       "ref": "W27",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Monthly patching is not a ransomware exercise or backup test."
+      },
+      {
+       "ref": "P301",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge contract memo is unrelated."
+      },
+      {
+       "ref": "P404",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Firmware release notes are unrelated."
+      },
+      {
+       "ref": "P102",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Portal outage FAQ is unrelated."
+      },
+      {
+       "ref": "W07",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Invoice reconciliation is unrelated."
+      },
+      {
+       "ref": "P505",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Wash bay maintenance is unrelated."
+      },
+      {
+       "ref": "W01",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Portal 503 errors are unrelated."
+      },
+      {
+       "ref": "P502",
+       "kind": "page",
+       "responsive": false,
+       "reason": "AVL schedule is unrelated."
+      },
+      {
+       "ref": "P405",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Signal timing study is unrelated."
+      },
+      {
+       "ref": "W25",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Printer jam is unrelated."
+      },
+      {
+       "ref": "P205",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Contractor invoices are unrelated."
+      },
+      {
+       "ref": "P804",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Help desk phone tree is unrelated."
+      },
+      {
+       "ref": "MAIL-2026-1103-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Firmware window email is unrelated."
+      },
+      {
+       "ref": "P303",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Badge access audit is unrelated."
+      },
+      {
+       "ref": "W18",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Fuel transactions are unrelated."
+      },
+      {
+       "ref": "W20",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Meeting streaming is unrelated."
+      },
+      {
+       "ref": "P703",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Encoder settings are unrelated."
+      },
+      {
+       "ref": "F05",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Patch report is not a ransomware exercise or backup test."
+      },
+      {
+       "ref": "P603",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Fuel card interview is unrelated."
+      },
+      {
+       "ref": "F15",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Software request process is unrelated."
+      },
+      {
+       "ref": "W37",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge photo is unrelated."
+      },
+      {
+       "ref": "F04",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Wi-Fi notes are unrelated."
+      },
+      {
+       "ref": "W08",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Badge contract renewal is unrelated."
+      },
+      {
+       "ref": "P501",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Plow GPS plan is unrelated."
+      },
+      {
+       "ref": "F11",
+       "kind": "page",
+       "responsive": false,
+       "reason": "On-call schedule is unrelated."
+      },
+      {
+       "ref": "F12",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Password policy is unrelated."
+      },
+      {
+       "ref": "W05",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Change order review is unrelated."
+      },
+      {
+       "ref": "W23",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Voicemail PIN reset is unrelated."
+      },
+      {
+       "ref": "P801",
+       "kind": "page",
+       "responsive": true,
+       "reason": "After-action report for the ransomware tabletop exercise."
+      },
+      {
+       "ref": "W35",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Display issue is unrelated."
+      },
+      {
+       "ref": "MAIL-2026-0921-1",
+       "kind": "email",
+       "responsive": false,
+       "reason": "Traffic complaint email is unrelated."
+      },
+      {
+       "ref": "F02",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Laptop imaging is unrelated."
+      },
+      {
+       "ref": "F16",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Phone stipend is unrelated."
+      },
+      {
+       "ref": "F01",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Voicemail steps are unrelated."
+      },
+      {
+       "ref": "W31",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "SSL renewal is unrelated."
+      },
+      {
+       "ref": "W32",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Seasonal accounts are unrelated."
+      },
+      {
+       "ref": "W24",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Laptop request is unrelated."
+      },
+      {
+       "ref": "W16",
+       "kind": "workItem",
+       "responsive": false,
+       "reason": "Vehicle data retention is unrelated."
+      },
+      {
+       "ref": "F18",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Conference room equipment is unrelated."
+      },
+      {
+       "ref": "F10",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Kiosk settings are unrelated."
+      },
+      {
+       "ref": "P101",
+       "kind": "page",
+       "responsive": false,
+       "reason": "Portal outage timeline is not a ransomware exercise or backup test."
+      }
+     ]
+    }
+   }
+  }
+ },
+ "claudeAt": "2026-12-15T18:16:10.289Z"
+}

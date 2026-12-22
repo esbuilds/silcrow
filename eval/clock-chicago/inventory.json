@@ -1,0 +1,96 @@
+{
+ "fetchedAt": "2026-12-17T14:52:55.554Z",
+ "from": "2023-01-01",
+ "datasets": [
+  {
+   "id": "7zkx-3pp7",
+   "dept": "Human Resources",
+   "url": "https://data.cityofchicago.org/d/7zkx-3pp7",
+   "rows": 1813
+  },
+  {
+   "id": "wjkc-agnm",
+   "dept": "Police",
+   "url": "https://data.cityofchicago.org/d/wjkc-agnm",
+   "rows": 46967
+  },
+  {
+   "id": "7avf-ek45",
+   "dept": "Finance",
+   "url": "https://data.cityofchicago.org/d/7avf-ek45",
+   "rows": 7940
+  },
+  {
+   "id": "5ztz-espx",
+   "dept": "Planning and Development",
+   "url": "https://data.cityofchicago.org/d/5ztz-espx",
+   "rows": 6806
+  },
+  {
+   "id": "ybhx-inqb",
+   "dept": "Business Affairs & Consumer Protection",
+   "url": "https://data.cityofchicago.org/d/ybhx-inqb",
+   "rows": 2882
+  },
+  {
+   "id": "4h87-zdcp",
+   "dept": "Health",
+   "url": "https://data.cityofchicago.org/d/4h87-zdcp",
+   "rows": 2733
+  },
+  {
+   "id": "u9qt-tv7d",
+   "dept": "Transportation",
+   "url": "https://data.cityofchicago.org/d/u9qt-tv7d",
+   "rows": 2439
+  },
+  {
+   "id": "p4j4-pzyn",
+   "dept": "Water",
+   "url": "https://data.cityofchicago.org/d/p4j4-pzyn",
+   "rows": 1935
+  },
+  {
+   "id": "72qm-3bwf",
+   "dept": "City Clerk",
+   "url": "https://data.cityofchicago.org/d/72qm-3bwf",
+   "rows": 1255
+  },
+  {
+   "id": "bcyv-67qk",
+   "dept": "Procurement Services",
+   "url": "https://data.cityofchicago.org/d/bcyv-67qk",
+   "rows": 584
+  },
+  {
+   "id": "9hg4-5wbw",
+   "dept": "Housing",
+   "url": "https://data.cityofchicago.org/d/9hg4-5wbw",
+   "rows": 355
+  },
+  {
+   "id": "ngnv-dvxx",
+   "dept": "Public Building Commission",
+   "url": "https://data.cityofchicago.org/d/ngnv-dvxx",
+   "rows": 206
+  },
+  {
+   "id": "fhb6-wwuu",
+   "dept": "Ethics",
+   "url": "https://data.cityofchicago.org/d/fhb6-wwuu",
+   "rows": 184
+  },
+  {
+   "id": "n379-5uzu",
+   "dept": "Chicago Public Library",
+   "url": "https://data.cityofchicago.org/d/n379-5uzu",
+   "rows": 73
+  },
+  {
+   "id": "ikdf-ernx",
+   "dept": "Cultural Affairs & Special Events",
+   "url": "https://data.cityofchicago.org/d/ikdf-ernx",
+   "rows": 492
+  }
+ ]
+}

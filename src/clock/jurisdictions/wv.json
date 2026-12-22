@@ -1,0 +1,191 @@
+{
+  "id": "wv",
+  "name": "West Virginia",
+  "law": "West Virginia Freedom of Information Act, W. Va. Code 29B-1-1 to 29B-1-7",
+  "clock": {
+    "count": 5,
+    "unit": "business",
+    "words": "five",
+    "unitWords": "business days",
+    "citation": "W. Va. Code 29B-1-3(d)",
+    "requires": "decide-and-notify",
+    "kind": "fixed"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "W. Va. Code 29B-1-3(d)",
+    "note": "The five days run from the custodian's receipt of the demand, and the statute has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. Saturdays, Sundays and legal holidays are not counted, as the statute says."
+  },
+  "holidays": {
+    "citation": "W. Va. Code 2-2-1(a)",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "West Virginia Day",
+        "month": 6,
+        "day": 20
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans' Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King's Birthday",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Presidents' Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Columbus Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      },
+      {
+        "name": "Lincoln's Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4,
+        "offset": 1
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [
+      "2026-05-12",
+      "2026-11-03"
+    ],
+    "note": "The fixed and weekday entries come from W. Va. Code 2-2-1(a), and 2-2-1(b) moves a holiday that falls on a Sunday to the following Monday and one that falls on a Saturday to the preceding Friday. The two published closures are the 2026 Primary Election (May 12) and general Election Day (November 3), which the Division of Personnel's 2026 calendar lists as holidays; they are in the table because the calendar lists them, although 2-2-1(a) makes them legal holidays only where elections are held. Susan B. Anthony Day and the Governor-designated days are not in the table: no official 2026 state-office closure for them was found, and leaving them out gives the earlier deadline. Christmas Eve and New Year's Eve are half-days on the calendar and count as business days. The published list covers 2026 only; no official 2024, 2025 or 2027 state calendar was found, so the table for those years carries the statute's fixed and weekday days only.",
+    "words": "West Virginia state holidays"
+  },
+  "extension": {
+    "count": null,
+    "unit": "business",
+    "citation": "W. Va. Code 29B-1-3(d)",
+    "conditions": "The statute states no extension of the five-day period.",
+    "notice": "None stated."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "W. Va. Code 29B-1-3(d)",
+      "quote": "The custodian, upon demand for records made under this statute, shall as soon as is practicable but within a maximum of five days not including Saturdays, Sundays or legal holidays:",
+      "urls": [
+        "https://code.wvlegislature.gov/29B-1-3/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://code.wvlegislature.gov/29B-1-3/",
+            "found": true,
+            "sha256": "263e79b1dd8193ecddabebcd5162067d2fd2c63e8d98a8dc9dc7095905fcc6c3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "W. Va. Code 2-2-1(a)",
+      "quote": "(a) The following days are legal holidays:",
+      "urls": [
+        "https://code.wvlegislature.gov/2-2-1/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://code.wvlegislature.gov/2-2-1/",
+            "found": true,
+            "sha256": "0d108bc76fdd40b943254617895f77f6bb17f00951cb1925575c9e3b1835f248"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-observed",
+      "citation": "W. Va. Code 2-2-1(b)",
+      "quote": "If a holiday otherwise described in subsection (a) of this section falls on a Sunday, then the following Monday is the legal holiday.",
+      "urls": [
+        "https://code.wvlegislature.gov/2-2-1/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://code.wvlegislature.gov/2-2-1/",
+            "found": true,
+            "sha256": "0d108bc76fdd40b943254617895f77f6bb17f00951cb1925575c9e3b1835f248"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "West Virginia Division of Personnel, Holiday/Semi-Monthly Pay Day Calendar 2026",
+      "quote": "25 - Christmas Day",
+      "urls": [
+        "https://personnel.wv.gov/sites/default/files/2025-12/SemiMonthlyCalendar2026.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://personnel.wv.gov/sites/default/files/2025-12/SemiMonthlyCalendar2026.pdf",
+            "found": true,
+            "sha256": "e4ba83989f5aae89ad5802adce0f80206174a5349e2d58a59cff94348bdadef5"
+          }
+        ]
+      }
+    }
+  ]
+}

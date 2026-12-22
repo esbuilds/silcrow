@@ -1,0 +1,261 @@
+{
+  "id": "al",
+  "name": "Alabama",
+  "law": "Alabama Open Records Law, Code of Ala. 36-12-40 to 36-12-47 (Act 2024-278)",
+  "clock": {
+    "count": 10,
+    "unit": "business",
+    "words": "10",
+    "unitWords": "business days",
+    "kind": "fixed",
+    "citation": "Code of Ala. 36-12-44(a)(3)",
+    "requires": "acknowledge"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Code of Ala. 36-12-45(b)(2)",
+    "note": "The statute counts the 10 business days from receipt of a proper request and has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. A hand-delivered request is received when it reaches the officer's main office or principal place of business, and a mailed request on the date of actual receipt. A written procedure can change how requests are submitted (36-12-45(a)), and the clock applies to a proper request only."
+  },
+  "holidays": {
+    "citation": "Code of Ala. 1-3-8(a) and (b)",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "The Fourth of July",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans' Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr. and Robert E. Lee's birthday",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Thanksgiving Day (as designated by the Governor; the fourth Thursday in November)",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "Alabama state holidays",
+    "note": "Section 1-3-8(a) lists the official state holidays. Section 1-3-8(b) moves a holiday that falls on Sunday to the following day and one that falls on Saturday to the preceding day. Excluded on purpose: Mardi Gras (Baldwin and Mobile Counties only), Mrs. Rosa L. Parks Day (commemoration only), the personal leave day, and the Friday after Thanksgiving, which the Personnel Department lists only upon the Governor's designation. Skipping a day the office is actually open gives a later deadline than the law allows; counting a day the office is closed gives an earlier one. Section 1-3-8(f) lets an office open on a state holiday with notice, and the clock cannot tell whether a given office did. The statute defines a business day as a day the public officer's office is open and conducting normal operations (36-12-43(b)(1)); this table is the statewide closure list, less four days. Section 1-3-8(c) closes all state offices on a state holiday, but only Veterans' Day closes all county and municipal offices. Presidents' Day, Confederate Memorial Day, Jefferson Davis' birthday and Columbus Day are days a city, county or school district can be open, so they are business days here. That gives the earlier deadline. An office that does close can enter it as a closure."
+  },
+  "extension": null,
+  "events": [
+    {
+      "kind": "substantive response",
+      "words": "15 business days after acknowledging receipt",
+      "citation": "Code of Ala. 36-12-44(a)(4)",
+      "rule": "substantive"
+    },
+    {
+      "kind": "presumed denial",
+      "words": "the earlier of 30 business days or 60 calendar days after acknowledgment",
+      "citation": "Code of Ala. 36-12-44(a)(5)(a)",
+      "rule": "presumption"
+    }
+  ],
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Code of Ala. 36-12-44(a)(3)",
+      "quote": "The public officer shall acknowledge a proper request within 10 business days of receiving the request.",
+      "urls": [
+        "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-44"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:40:42.916Z",
+        "results": [
+          {
+            "url": "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-44",
+            "found": true,
+            "sha256": "9b24b9c781fb2d0c89f561745989b59d3e461c37dc3aaa79c03a63506ea7cd32",
+            "rendered": "2026-12-15T22:37:00.019Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "substantive",
+      "citation": "Code of Ala. 36-12-44(a)(4)",
+      "quote": "The public officer shall provide a substantive response fulfilling or denying a proper request within 15 business days of acknowledging receipt.",
+      "urls": [
+        "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-44"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:40:42.916Z",
+        "results": [
+          {
+            "url": "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-44",
+            "found": true,
+            "sha256": "9b24b9c781fb2d0c89f561745989b59d3e461c37dc3aaa79c03a63506ea7cd32",
+            "rendered": "2026-12-15T22:37:00.019Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "presumption",
+      "citation": "Code of Ala. 36-12-44(a)(5)(a)",
+      "quote": "A substantive response is not provided to the standard request within the earlier of 30 business days or 60 calendar days following acknowledgment of receipt by the public officer",
+      "urls": [
+        "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-44"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:40:42.916Z",
+        "results": [
+          {
+            "url": "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-44",
+            "found": true,
+            "sha256": "9b24b9c781fb2d0c89f561745989b59d3e461c37dc3aaa79c03a63506ea7cd32",
+            "rendered": "2026-12-15T22:37:00.019Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "business-day",
+      "citation": "Code of Ala. 36-12-43(b)(1)",
+      "quote": "BUSINESS DAY. A day that the public officer’s office is open to the public and conducting normal operations.",
+      "urls": [
+        "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-43"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:40:42.916Z",
+        "results": [
+          {
+            "url": "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-43",
+            "found": true,
+            "sha256": "2f127c066cca51fcec5b701e4bafd4db33786992ecf4ffb6eec80b7e4e1f3db0",
+            "rendered": "2026-12-15T22:36:54.313Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "Code of Ala. 1-3-8(a)",
+      "quote": "(a) The following days are official state holidays:",
+      "urls": [
+        "https://alison.legislature.state.al.us/code-of-alabama?section=1-3-8"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:40:42.916Z",
+        "results": [
+          {
+            "url": "https://alison.legislature.state.al.us/code-of-alabama?section=1-3-8",
+            "found": true,
+            "sha256": "4814b3dd9607d90df1afd4c9141b4a65700208c1f5d299dd6bb29689640084c5",
+            "rendered": "2026-12-15T22:38:08.011Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-observed",
+      "citation": "Code of Ala. 1-3-8(b)",
+      "quote": "If any holiday falls on Sunday, the following day is the holiday. If any holiday falls on Saturday, the preceding day is the holiday.",
+      "urls": [
+        "https://alison.legislature.state.al.us/code-of-alabama?section=1-3-8"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:40:42.916Z",
+        "results": [
+          {
+            "url": "https://alison.legislature.state.al.us/code-of-alabama?section=1-3-8",
+            "found": true,
+            "sha256": "4814b3dd9607d90df1afd4c9141b4a65700208c1f5d299dd6bb29689640084c5",
+            "rendered": "2026-12-15T22:38:08.011Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "State of Alabama Personnel Department, 2026 Official State Holidays",
+      "quote": "2026 OFFICIAL STATE HOLIDAYS",
+      "urls": [
+        "https://personnel.alabama.gov/state-holidays/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:40:42.916Z",
+        "results": [
+          {
+            "url": "https://personnel.alabama.gov/state-holidays/",
+            "found": true,
+            "sha256": "d091a864c8c471aea8b70974fd44adc85c2f989e63ae24891937a114155aa98e",
+            "rendered": "2026-12-15T22:38:52.384Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2027",
+      "citation": "State of Alabama Personnel Department, 2027 Official State Holidays",
+      "quote": "2027 OFFICIAL STATE HOLIDAYS",
+      "urls": [
+        "https://personnel.alabama.gov/state-holidays/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:40:42.916Z",
+        "results": [
+          {
+            "url": "https://personnel.alabama.gov/state-holidays/",
+            "found": true,
+            "sha256": "d091a864c8c471aea8b70974fd44adc85c2f989e63ae24891937a114155aa98e",
+            "rendered": "2026-12-15T22:38:52.384Z"
+          }
+        ]
+      }
+    }
+  ]
+}

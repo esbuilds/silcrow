@@ -1,0 +1,13 @@
+{
+  "id": "ne",
+  "rule": "Neb. Rev. Stat. 84-712(4): \"not more than four business days after actual receipt of the request\"; \"The four business days shall be computed by excluding the day the request is received.\" Counted by hand from the Department of Administrative Services holiday rules (eval/jurisdictions/calendars/ne.json), less the days in its openForLocalBodies; the day of receipt is not counted, and the statute gives no closed-day roll-forward.",
+  "cases": [
+    { "received": "2026-03-02", "due": "2026-03-06", "why": "Mon receipt (not counted); Tue 3, Wed 4, Thu 5, Fri 6 are days one to four" },
+    { "received": "2026-02-12", "due": "2026-02-19", "why": "Thu receipt; Fri 13 is day one; Presidents' Day (Mon Feb 16) is closed, so Tue 17, Wed 18, Thu 19 are days two to four" },
+    { "received": "2026-03-07", "due": "2026-03-12", "why": "Sat receipt: Mon 9 is day one, Thu 12 is day four" },
+    { "received": "2026-04-23", "due": "2026-04-29", "why": "Thu receipt; Arbor Day (Fri Apr 24) is a State closure that a local body can work through, so it is day one; Wed Apr 29 is day four" },
+    { "received": "2026-07-02", "due": "2026-07-09", "why": "Independence Day falls on Saturday, offices closed Fri Jul 3; Mon Jul 6 is day one, Thu Jul 9 is day four" },
+    { "received": "2026-10-09", "due": "2026-10-16", "why": "Fri receipt; Columbus Day (Mon Oct 12) is closed under the DAS list, so Tue Oct 13 is day one" },
+    { "received": "2026-11-25", "due": "2026-12-02", "why": "Wed receipt; Thanksgiving (Thu Nov 26) is closed; the Friday after (Nov 27) is a State closure that a local body can work through, so it is day one; Wed Dec 2 is day four" }
+  ]
+}

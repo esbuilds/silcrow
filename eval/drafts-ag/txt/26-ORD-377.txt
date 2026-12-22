@@ -1,0 +1,149 @@
+                                            26-ORD-377
+
+                                          August 20, 2026
+
+
+In re: Kyle Dean/Department of Parks
+
+        Summary: The Department of Parks (“the Department”) did not violate
+        the Act (“the Act”) when it provided all records in its possession that are
+        responsive to requests, when it denied a request for records it does not
+        possess, or when it withheld records under KRS 61.878(1)(i).
+
+                                     Open Records Decision
+
+       Kyle Dean (“Appellant”) sent a seven-part request to the Department for
+records “related to the Parks Regional Administrator promotional vacancy
+(#2602956).” 1 The Department granted the request in part and denied it in part. 2 The
+Appellant initiated this appeal on his belief “that additional responsive records may
+exist” and that the Department’s search and denial was inadequate. 3
+
+
+1   Specifically, the Appellant requested: (1) “The job posting and classification information”; (2)
+“Whether the position was posted as promotional, internal mobility, or otherwise restricted’; (3)
+“Applicant information and eligibility/register information, as permitted by law”; (4) “Interview
+documentation and selection process records”; (5) Records showing why the register was closed,
+withdrawn, or otherwise ended”; (6) “Records identifying the reason for the hiring decision”; and (7)
+“Records showing how veterans’ preference requirements were considered during the hiring process.”
+2    Specifically, the Department granted requests (1), (4), and (6) and made the records “available on
+a thumb drive” for a cost of $7.00, payable in advance. The Department denied requests (5) and (7)
+because “[t]here are no records responsive to” those requests. The Department denied requests (2) and
+(3) under KRS 61.878(1)(i) and (j), because “[t]he register was withdrawn and no final action was taken
+to fill the position.”
+3   The Appellant elected to appeal to the Office instead of paying the $7.00 to obtain the records.
+However, KRS 61.874(3) provides that the public agency “may prescribe a reasonable fee for making
+copies of nonexempt public records requested for use for noncommercial purposes which shall not
+exceed the actual cost of reproduction, including the costs of the media and any mechanical processing
+cost incurred by the public agency, but not including the cost of staff required.” Charging for the actual
+cost of the USB drive, here $7.00, when records exceed email size is routinely upheld when an agency
+substantiates the media cost. Thus, the Department did not violate the Act by conditioning the release
+of these records on payment of this fee.
+26-ORD-377
+Page 2
+
+
+
+
+      First, the Department denied parts 5 and 7 because “[t]here are no records
+responsive to” those requests, and it granted parts 1, 4, and 6 and made the records
+available. Once a public agency states affirmatively that it does not possess any
+responsive records, or that no additional records exist, the burden shifts to the
+requester to make a prima facie case that the records do or should exist. See Bowling
+v. Lexington–Fayette Urb. Cnty. Gov’t, 172 S.W.3d 333, 341 (Ky. 2005). A requester’s
+bare assertion that a public agency must or should possess the requested records is
+not adequate to make a prima facie case that the agency does, in fact, possess the
+records. See, e.g., 22-ORD-040. Rather, to make a prima facie case that the agency
+possesses or should possess the requested records, the requester must provide a
+statute, regulation, or factual support for that assertion. See, e.g., 26-ORD-168; 21-
+ORD-177; 11-ORD-074.
+
+      Here, the Appellant asserts that it is his belief “that additional responsive
+records may exist” and that the Department’s search was inadequate. He does not
+provide a statute, regulation, or other factual support for that assertion. Thus, the
+Appellant has not made a prima facie case that the Department possesses any
+additional records it has not already made available to him. 4 Accordingly, the
+Department did not violate the Act when it denied a request for records that it does
+not possess.
+
+      Next, the Department denied parts 2 and 3 under KRS 61.878(1)(i) and (j),
+because “[t]he register was withdrawn and no final action was taken to fill the
+position.” KRS 61.878(1)(j) exempts from inspection “[p]reliminary recommendations,
+and preliminary memoranda in which opinions are expressed or policies formulated
+or recommended.” This exception is distinct from KRS 61.878(1)(i), which exempts
+from inspection “[p]reliminary drafts, notes, correspondence with private individuals,
+other than correspondence which is intended to give notice of final action of a public
+agency.” KRS 61.878(1)(i) relates to preliminary drafts and notes, which by their very
+nature are rejected when a final report is approved. In other words, a first draft is
+not “adopted” when a second draft is written, and the first draft is always exempt
+under KRS 61.878(1)(i). See, e.g., 21-ORD-089 (agency properly relied on
+KRS 61.878(1)(i) to deny inspection of the “first draft” of a report that was later
+adopted).
+
+4   The Appellant alleged that the Department filled the position through “another process” and
+should possess records related to that process that it did not provide. However, the Department, on
+appeal, explains that the fill is temporary, not permanent, meaning the records would not be
+responsive to the parts 5 and 7 of the Appellant’s request.
+26-ORD-377
+Page 3
+
+
+
+
+      Here, the Department withdrew the register and took no final action to select
+or appoint from it. Materials generated in the abandoned competitive or promotional
+process therefore remained preliminary. Although the decision not to fill the position
+permanently was itself a final action, that decision does not automatically strip the
+pre-decisional register and interview materials of their preliminary character when
+those materials were not adopted as the basis for any permanent appointment. Thus,
+the Department has explained the records it withheld responsive to parts 2 and 3 fall
+under KRS 61.878(1)(i). As a result, the Department did not violate the Act when it
+withheld records responsive to parts 2 and 3 under KRS 61.878(1)(i).
+
+       Additionally, the Department asserts that the raw interview questions, any
+responses, scoring sheets, and panel notes constitute “examination materials” under
+KRS 18A.020(4) and are protected from disclosure, including to applicants and under
+KRS 61.878(3). See, e.g., 18-ORD-105; 17-ORD-093 (upholding the withholding of
+such materials particularly when the materials may be reused); 24-ORD-002
+(clarifying that an unsuccessful applicant can obtain their own evaluation notes
+under KRS 61.878(3)). Here, the request sought process records for the vacancy
+generally, and those examination materials are exempt from disclosure under
+KRS 18A.020(4). 5
+
+      A party aggrieved by this decision may appeal it by initiating an action in the
+appropriate circuit court under KRS 61.880(5) and KRS 61.882 within 30 days from
+the date of this decision. Under KRS 61.880(3), the Attorney General shall be notified
+of any action in circuit court, but shall not be named as a party in that action or in
+any subsequent proceedings. The Attorney General will accept notice of the complaint
+emailed to OAGAppeals@ky.gov.
+
+                                              Russell Coleman
+                                              Attorney General
+
+
+                                              /s/ Matthew Ray
+                                              Matthew Ray
+                                              Assistant Attorney General
+
+
+
+
+5  Because the Office finds that KRS 61.878(1)(i) is dispositive of this appeal, it is unnecessary to
+examine the application of KRS 61.878(1)(j).
+26-ORD-377
+Page 4
+
+
+
+#639
+
+
+Distributed to:
+
+Kyle Dean
+Lindy Casebier
+Jacob Lilly
+Sebastian P. Kitchen
+Becky Long-Ramsey
+Heritage Cabinet
+Donna Schneiter
+

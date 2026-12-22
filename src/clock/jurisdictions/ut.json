@@ -1,0 +1,287 @@
+{
+  "id": "ut",
+  "name": "Utah",
+  "law": "Government Records Access and Management Act, Utah Code 63G-2",
+  "clock": {
+    "count": 10,
+    "unit": "business",
+    "words": "10",
+    "unitWords": "business days",
+    "kind": "fixed",
+    "citation": "Utah Code 63G-2-204(4)(b)",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Utah Code 63G-2-204(4)",
+    "note": "The count runs from receiving a written request. The statute has no after-hours or closed-day rule, so the clock counts from the date received, which gives the earlier deadline. By the tenth business day the entity approves and provides the record, denies it, says it does not keep the record, or gives notice of extraordinary circumstances with the date the records will be available."
+  },
+  "holidays": {
+    "citation": "Utah Code 63G-1-301 (version effective 5/6/2026, and the version effective 1/1/2027)",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth National Freedom Day",
+        "month": 6,
+        "day": 19,
+        "from": 2027
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Pioneer Day",
+        "month": 7,
+        "day": 24
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Dr. Martin Luther King, Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Presidents' Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Juneteenth National Freedom Day (observed Monday)",
+        "month": 6,
+        "weekday": 1,
+        "n": 3,
+        "to": 2026,
+        "from": 2026
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Columbus Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "Utah legal holidays",
+    "note": "Through 2026, 63G-1-301(2)(c) and (d) move Juneteenth to the Monday before when June 19 is a Tuesday to Friday and to the Monday after when it is a weekend; that Monday is always the third Monday of June, so the table uses it. From January 1, 2027, Juneteenth is a date holiday like the others: a Saturday holiday is the Friday before and a Sunday holiday the Monday after. Good Friday is a legal holiday under the 2026 text, but (6) gives state employees four hours off rather than eight, so offices may be open part of the day; it is counted as a business day here, which gives the earlier deadline. A day of fasting or thanksgiving proclaimed by the President or the governor, or a holiday the governor declares under (5), can't be known ahead; the clerk enters it as a closure. The text in force before May 6, 2026 wasn't checked, so Juneteenth isn't skipped in 2024 or 2025 (the earlier date); other holidays in those years follow the 2026 text."
+  },
+  "extension": null,
+  "events": [
+    {
+      "kind": "expedited response",
+      "words": "5 business days instead of 10 when the requester shows that an expedited response benefits the public rather than the person; a requester who has not shown that is told within 5 business days",
+      "citation": "Utah Code 63G-2-204(4)(a) and (b)",
+      "rule": "expedited"
+    },
+    {
+      "kind": "extraordinary circumstances",
+      "words": "notice by the same deadline with the circumstances and the date the records will be available, under the limits in 63G-2-204(7)",
+      "citation": "Utah Code 63G-2-204(4)(b)(iv), (6) and (7)",
+      "rule": "extraordinary"
+    }
+  ],
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Utah Code 63G-2-204(4)(b)",
+      "quote": "as soon as reasonably possible, but no later than 10 business days after receiving a written request, or five business days after receiving a written request if the requester demonstrates that expedited response to the record request benefits the public rather than the person:",
+      "urls": [
+        "https://le.utah.gov/xcode/Title63G/Chapter2/C63G-2-S204_2023050320230503.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:34:18.676Z",
+        "results": [
+          {
+            "url": "https://le.utah.gov/xcode/Title63G/Chapter2/C63G-2-S204_2023050320230503.html",
+            "found": true,
+            "sha256": "372d1ec9a0d2320e7e4505051f2bb7753b2beceb76232811c7c045153972c5f9",
+            "rendered": "2026-12-17T00:33:40.670Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "expedited",
+      "citation": "Utah Code 63G-2-204(4)(a)",
+      "quote": "review each request that seeks an expedited response and notify, within five business days after receiving the request, each requester that has not demonstrated that their record request benefits the public rather than the person that their response will not be expedited;",
+      "urls": [
+        "https://le.utah.gov/xcode/Title63G/Chapter2/C63G-2-S204_2023050320230503.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:34:18.676Z",
+        "results": [
+          {
+            "url": "https://le.utah.gov/xcode/Title63G/Chapter2/C63G-2-S204_2023050320230503.html",
+            "found": true,
+            "sha256": "372d1ec9a0d2320e7e4505051f2bb7753b2beceb76232811c7c045153972c5f9",
+            "rendered": "2026-12-17T00:33:40.670Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extraordinary",
+      "citation": "Utah Code 63G-2-204(4)(b)(iv)",
+      "quote": "notify the requester that because of one of the extraordinary circumstances listed in Subsection (6), it cannot immediately approve or deny the request, and include with the notice:",
+      "urls": [
+        "https://le.utah.gov/xcode/Title63G/Chapter2/C63G-2-S204_2023050320230503.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:34:18.676Z",
+        "results": [
+          {
+            "url": "https://le.utah.gov/xcode/Title63G/Chapter2/C63G-2-S204_2023050320230503.html",
+            "found": true,
+            "sha256": "372d1ec9a0d2320e7e4505051f2bb7753b2beceb76232811c7c045153972c5f9",
+            "rendered": "2026-12-17T00:33:40.670Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "Utah Code 63G-1-301(1) (effective 5/6/2026)",
+      "quote": "(ix) except as provided in Subsection (2)(c) or (d), June 19, Juneteenth National Freedom Day; and (c) except as provided in Subsection (3), every Sunday.",
+      "urls": [
+        "https://le.utah.gov/xcode/Title63G/Chapter1/C63G-1-S301_2026050620260506.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:34:18.676Z",
+        "results": [
+          {
+            "url": "https://le.utah.gov/xcode/Title63G/Chapter1/C63G-1-S301_2026050620260506.html",
+            "found": true,
+            "sha256": "e90f3bf73e90382361d396d6e8931e97f3cd085e710ea5efdb0154bd60336413",
+            "rendered": "2026-12-17T00:33:43.414Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-observed",
+      "citation": "Utah Code 63G-1-301(2) (effective 5/6/2026)",
+      "quote": "(c) If June 19 falls on a Tuesday, Wednesday, Thursday, or Friday, the preceding Monday is the legal holiday. (d) If June 19 falls on Saturday or Sunday, the following Monday is the legal holiday.",
+      "urls": [
+        "https://le.utah.gov/xcode/Title63G/Chapter1/C63G-1-S301_2026050620260506.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:34:18.676Z",
+        "results": [
+          {
+            "url": "https://le.utah.gov/xcode/Title63G/Chapter1/C63G-1-S301_2026050620260506.html",
+            "found": true,
+            "sha256": "e90f3bf73e90382361d396d6e8931e97f3cd085e710ea5efdb0154bd60336413",
+            "rendered": "2026-12-17T00:33:43.414Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-weekend",
+      "citation": "Utah Code 63G-1-301(2)(a) and (b)",
+      "quote": "(a) If a day described in Subsection (1)(a) falls on a Saturday, the preceding Friday is the legal holiday. (b) If a day described in Subsection (1)(a) falls on a Sunday, the following Monday is the legal holiday.",
+      "urls": [
+        "https://le.utah.gov/xcode/Title63G/Chapter1/C63G-1-S301_2026050620260506.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:34:18.676Z",
+        "results": [
+          {
+            "url": "https://le.utah.gov/xcode/Title63G/Chapter1/C63G-1-S301_2026050620260506.html",
+            "found": true,
+            "sha256": "e90f3bf73e90382361d396d6e8931e97f3cd085e710ea5efdb0154bd60336413",
+            "rendered": "2026-12-17T00:33:43.414Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "good-friday",
+      "citation": "Utah Code 63G-1-301(6)",
+      "quote": "A state employee who receives paid time off for a legal holiday will, for Good Friday, receive four hours of paid time off rather than the standard eight hours.",
+      "urls": [
+        "https://le.utah.gov/xcode/Title63G/Chapter1/C63G-1-S301_2026050620260506.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:34:18.676Z",
+        "results": [
+          {
+            "url": "https://le.utah.gov/xcode/Title63G/Chapter1/C63G-1-S301_2026050620260506.html",
+            "found": true,
+            "sha256": "e90f3bf73e90382361d396d6e8931e97f3cd085e710ea5efdb0154bd60336413",
+            "rendered": "2026-12-17T00:33:43.414Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-2027",
+      "citation": "Utah Code 63G-1-301(1)(a) (effective 1/1/2027)",
+      "quote": "(i) January 1, New Year's Day; (ii) June 19, Juneteenth National Freedom Day; (iii) July 4, Independence Day; (iv) July 24, Pioneer Day; (v) November 11, Veterans Day; (vi) December 25, Christmas;",
+      "urls": [
+        "https://le.utah.gov/xcode/Title63G/Chapter1/C63G-1-S301_2026050620270101.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:34:18.676Z",
+        "results": [
+          {
+            "url": "https://le.utah.gov/xcode/Title63G/Chapter1/C63G-1-S301_2026050620270101.html",
+            "found": true,
+            "sha256": "cee4807d5043f8cfa31e6a2485aa3358254c7a55d7aeb23d0636329d7a8dc6f5",
+            "rendered": "2026-12-17T00:33:46.166Z"
+          }
+        ]
+      }
+    }
+  ]
+}

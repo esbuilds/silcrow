@@ -1,0 +1,25 @@
+{
+  "id": "nj",
+  "what": "Days New Jersey state agencies are closed, as the New Jersey state holidays page (nj.gov) lists them: the 2025 list, the 2026 State Agency Holiday Schedule, and the 2027 list of holidays observed by State agencies. Copied by hand from the page on 2026-12-15. The page has no 2024 list. The Division of Revenue's bank holiday table is a different list and is not used.",
+  "years": {
+    "2025": {
+      "source": "New Jersey, State Holidays, 2025",
+      "url": "https://www.nj.gov/nj/about/facts/holidays.shtml",
+      "dates": ["2025-01-01", "2025-01-20", "2025-02-17", "2025-04-18", "2025-05-26", "2025-06-20", "2025-07-04", "2025-09-01", "2025-10-13", "2025-11-04", "2025-11-11", "2025-11-27", "2025-12-25"]
+    },
+    "2026": {
+      "source": "New Jersey, 2026 State Agency Holiday Schedule",
+      "url": "https://www.nj.gov/nj/about/facts/holidays.shtml",
+      "dates": ["2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-10-12", "2026-11-03", "2026-11-11", "2026-11-26", "2026-12-25"]
+    },
+    "2027": {
+      "source": "New Jersey, holidays observed by State agencies in 2027 (includes New Year's Day 2028 observed Friday, December 31, 2027)",
+      "url": "https://www.nj.gov/nj/about/facts/holidays.shtml",
+      "dates": ["2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-10-11", "2027-11-02", "2027-11-11", "2027-11-25", "2027-12-24", "2027-12-31"]
+    }
+  },
+  "openForLocalBodies": {
+    "dates": ["2025-04-18", "2025-11-04", "2026-04-03", "2026-11-03", "2027-03-26", "2027-11-02"],
+    "why": "Good Friday and General Election Day are paid holidays for State government employees under N.J.S.A. 11A:6-24.1. N.J.S.A. 36:1-1 names both only for bills, checks and notes, and a city, county or school district can be open. The clock counts both, which gives the earlier date. Changed 2026-12-17."
+  }
+}

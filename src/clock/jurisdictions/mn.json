@@ -1,0 +1,49 @@
+{
+  "id": "mn",
+  "name": "Minnesota",
+  "law": "Minnesota Government Data Practices Act, Minn. Stat. ch. 13",
+  "clock": {
+    "count": null,
+    "unit": "none",
+    "words": "prompt",
+    "unitWords": "",
+    "citation": "Minn. Stat. 13.03, subd. 2(a)",
+    "kind": "fixed",
+    "requires": "produce"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Minn. Stat. 13.03, subd. 2(a)",
+    "note": "The statute sets no fixed period and no receipt rule, so there is no due date to compute. Subd. 2(a) also says a copy the entity cannot provide at the time of the request \"shall be supplied as soon as reasonably possible.\" That is a second qualitative standard, not a count, and the clock does not show a date for it."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "Minn. Stat. 13.03, subd. 2(a)",
+    "conditions": "No extension period is stated in the statute.",
+    "notice": ""
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Minn. Stat. 13.03, subd. 2(a)",
+      "quote": "The responsible authority in every government entity shall establish procedures, consistent with this chapter, to insure that requests for government data are received and complied with in an appropriate and prompt manner.",
+      "urls": [
+        "https://www.revisor.mn.gov/statutes/cite/13.03"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.revisor.mn.gov/statutes/cite/13.03",
+            "found": true,
+            "sha256": "f7c9559a3ec1fdb4ce04ab3881ce735381cf8d5439c03683cfff4c3b96e4762a"
+          }
+        ]
+      }
+    }
+  ]
+}

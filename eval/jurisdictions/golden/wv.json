@@ -1,0 +1,13 @@
+{
+  "id": "wv",
+  "rule": "W. Va. Code 29B-1-3(d): \"within a maximum of five days not including Saturdays, Sundays or legal holidays\". Counted by hand from the 2026 Division of Personnel calendar (eval/jurisdictions/calendars/wv.json), which lists the days state offices close; the day of receipt is day zero. Legal holidays on which offices stay open would count as business days; none in these cases.",
+  "cases": [
+    { "received": "2026-06-08", "due": "2026-06-15", "why": "Plain five business days from a Monday" },
+    { "received": "2026-03-07", "due": "2026-03-13", "why": "Saturday receipt counts from the date received: Monday Mar 9 is day one" },
+    { "received": "2026-09-03", "due": "2026-09-11", "why": "Labor Day (Mon Sep 7) skipped" },
+    { "received": "2026-12-23", "due": "2026-12-31", "why": "Christmas (Fri Dec 25) skipped; the Dec 24 and Dec 31 half-days count as business days" },
+    { "received": "2026-05-08", "due": "2026-05-18", "why": "Primary Election (Tue May 12) on the calendar, skipped" },
+    { "received": "2026-10-30", "due": "2026-11-09", "why": "Election Day (Tue Nov 3) on the calendar, skipped" },
+    { "received": "2026-11-23", "due": "2026-12-02", "why": "Thanksgiving (Thu Nov 26) and Lincoln Day (Fri Nov 27) skipped" }
+  ]
+}

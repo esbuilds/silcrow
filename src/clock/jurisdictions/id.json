@@ -1,0 +1,177 @@
+{
+  "id": "id",
+  "name": "Idaho",
+  "law": "Idaho Public Records Act, Idaho Code 74-101 et seq.",
+  "clock": {
+    "count": 3,
+    "unit": "working",
+    "words": "three",
+    "unitWords": "working days",
+    "citation": "Idaho Code 74-103(2)",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Idaho Code 74-103(2)",
+    "note": "The statute counts from the date of receipt of the request. It has no after-hours or closed-day receipt rule, so the clock counts from the date received, which gives the earlier deadline. The clock is for a resident requester. A request from a nonresident must be granted or denied within 21 days of receipt (calendar days), which is a later deadline; the statute's 21-day sentence is quoted in the notes, not modeled."
+  },
+  "holidays": {
+    "citation": "Idaho Code 73-108 (legal holidays); Idaho Secretary of State state holiday calendar",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Washington's Birthday (Presidents' Day)",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Columbus Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [
+      "2026-06-19"
+    ],
+    "words": "Idaho state holidays",
+    "note": "Idaho Code 73-108 lists the legal holidays and moves a Saturday holiday to the preceding Friday and a Sunday holiday to the following Monday. The Secretary of State's 2026 state holiday list also includes Juneteenth (June 19, 2026), which the statute does not list, so it is entered as a one-off closure from that official list. The statute's Friday observance of Independence Day in 2026 (July 3) is applied by the observed rule. Holidays the governor appoints by proclamation are not in the table."
+  },
+  "extension": {
+    "count": 7,
+    "unit": "working",
+    "citation": "Idaho Code 74-103",
+    "conditions": "The agency determines that a longer period is needed to locate or retrieve the records, for a resident requester. The count is 7 working days after the three-working-day deadline, which puts the date 10 working days after the request, as the statute states.",
+    "notice": "The agency notifies the requester in writing, and provides the records no later than ten (10) working days following the request for a resident. A nonresident has 35 days following the request."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Idaho Code 74-103(2)",
+      "quote": "A public agency or custodian shall either grant or deny a resident's request to examine or copy public records within three (3) working days of the date of the receipt of the request for examination or copying.",
+      "urls": [
+        "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-103/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-103/",
+            "found": true,
+            "sha256": "0b6552bca60e46a4cb8599e8966d8041dcb147afbf84ddb4f13bbe17deb2cc19"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "Idaho Code 74-103",
+      "quote": "the public agency shall so notify in writing the person requesting to examine or copy the records and shall provide the public records no later than ten (10) working days following the person's request, if such person is a resident",
+      "urls": [
+        "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-103/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-103/",
+            "found": true,
+            "sha256": "0b6552bca60e46a4cb8599e8966d8041dcb147afbf84ddb4f13bbe17deb2cc19"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "Idaho Code 73-108",
+      "quote": "Any legal holiday that falls on Saturday, the preceding Friday shall be a holiday and any legal holiday enumerated herein other than Sunday that falls on Sunday, the following Monday shall be a holiday.",
+      "urls": [
+        "https://legislature.idaho.gov/statutesrules/idstat/Title73/T73CH1/SECT73-108/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.idaho.gov/statutesrules/idstat/Title73/T73CH1/SECT73-108/",
+            "found": true,
+            "sha256": "2a86c819eb4175d16f8e51398d9475ee5155f1a43aa76c0475c229c2a95123d7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "Idaho Secretary of State, State Holidays (2026)",
+      "quote": "Recognized as a statewide holiday and widely celebrated across Idaho.",
+      "urls": [
+        "https://sos.idaho.gov/state-holidays/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://sos.idaho.gov/state-holidays/",
+            "found": true,
+            "sha256": "2cd632e8a14abde6eeb7ae663abe2632d9520ae42fef42322dd650b11c547844"
+          }
+        ]
+      }
+    }
+  ]
+}

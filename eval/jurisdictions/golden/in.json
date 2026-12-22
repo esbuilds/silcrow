@@ -1,0 +1,9 @@
+{
+  "id": "in",
+  "rule": "Indiana Code 5-14-3-9(c): a denial of disclosure for a request by mail, by facsimile or through an electronic portal does not occur until \"seven (7) days have elapsed from the date the public agency receives the request.\" Calendar days; the day of receipt is day zero. A deemed-denial date, not a response deadline.",
+  "cases": [
+    { "received": "2026-03-02", "due": "2026-03-09", "why": "Plain seven calendar days from a Monday receipt" },
+    { "received": "2026-04-30", "due": "2026-05-07", "why": "Crosses a month end; calendar days, so weekends and holidays are counted" },
+    { "received": "2026-12-24", "due": "2026-12-31", "why": "Christmas does not move a calendar-day count; the date is the seventh day after receipt" }
+  ]
+}

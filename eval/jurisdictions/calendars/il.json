@@ -1,0 +1,24 @@
+{
+  "id": "il",
+  "what": "Days Illinois state offices are closed, from the Central Management Services memorandum 'State Holiday Calendar for 2026 and 2027' (November 18, 2025), plus the 2027 observed New Year's Day shown on the CMS state holidays page. Copied by hand on 2026-12-15.",
+  "years": {
+    "2026": {
+      "source": "CMS memorandum, State Holiday Calendar for 2026 and 2027 (2026 column)",
+      "url": "https://cms.illinois.gov/content/dam/soi/en/web/cms/personnel/employeeresources/documents/state-holidays.pdf",
+      "dates": ["2026-01-01", "2026-01-19", "2026-02-12", "2026-02-16", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-10-12", "2026-11-03", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-25"]
+    },
+    "2027": {
+      "source": "CMS memorandum (2027 column), plus Dec 31, 2027 from the CMS State Holidays page (2028 column, New Year's Day observed)",
+      "url": "https://cms.illinois.gov/content/dam/soi/en/web/cms/personnel/employeeresources/documents/state-holidays.pdf",
+      "dates": ["2027-01-01", "2027-01-18", "2027-02-12", "2027-02-15", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-10-11", "2027-11-11", "2027-11-25", "2027-11-26", "2027-12-24", "2027-12-31"]
+    }
+  },
+  "openForLocalBodies": {
+    "dates": ["2026-11-03", "2026-11-27", "2027-11-26"],
+    "why": "The State closes on General Election Day and the day after Thanksgiving. A city, county or school district can be open: neither day is on the City of Chicago's 2026 holiday list. The clock counts both, which gives the earlier date. Changed 2026-12-17, after the Chicago test (eval/results/2026-12-17-clock-chicago.md)."
+  },
+  "notFound": {
+    "2024": "Not gathered.",
+    "2025": "Not gathered."
+  }
+}

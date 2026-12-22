@@ -1,0 +1,87 @@
+{
+ "gate": "G6",
+ "at": "2026-12-17T04:06:35.530Z",
+ "version": "10.35.0",
+ "commit": "8da7e49",
+ "site": "https://one-atlas-zize.atlassian.net",
+ "request": {
+  "key": "REC-70",
+  "status": "Resolved"
+ },
+ "checks": {
+  "queries": {
+   "ok": true,
+   "logPage": {
+    "id": "8880129",
+    "title": "Search record REC-70, 2026-12-17 04:06:09"
+   },
+   "persisted": {
+    "ran": 10,
+    "distinct": [
+     "userCreatedWhiteboards",
+     "assignedToRemoteLinks",
+     "reportedToRemoteLinks",
+     "userCreatedDatabases",
+     "reportedToLinkingPages",
+     "userContributedWhiteboards",
+     "userContributedDatabases",
+     "connectorDocuments",
+     "assignedToLinkingPages",
+     "pageByAri"
+    ],
+    "rows": 106,
+    "errors": [],
+    "retried": []
+   },
+   "curated": {
+    "ran": 2,
+    "distinct": [
+     "atlassianUserAssignedJiraWorkItems",
+     "atlassianUserReportedJiraWorkItems"
+    ],
+    "rows": 9,
+    "errors": [],
+    "retried": []
+   },
+   "other": [
+    "Jira search (check)"
+   ]
+  },
+  "mcpTools": {
+   "ok": true,
+   "count": 10,
+   "names": [
+    "get-request",
+    "propose-scope",
+    "draft-decisions",
+    "explain-record",
+    "get-search-evidence",
+    "list-unresolved-leads",
+    "get-decision-coverage",
+    "get-request-clock",
+    "list-open-requests",
+    "verify-search-record"
+   ],
+   "source": "manifest.yml rovo:mcp responsive-mcp"
+  },
+  "validator": {
+   "ok": true,
+   "on": [
+    {
+     "workflow": "REC: Service Request Fulfilment workflow for Jira Service Management",
+     "transition": "Resolve this issue"
+    }
+   ],
+   "extension": "ari:cloud:ecosystem::extension/a0699bfb-8fb1-490e-a831-baca3c72cc20/887a8d59-ed1a-42ed-9f87-790a144ce928/static/responsive-validator"
+  },
+  "unauthorizedDecisionRefused": {
+   "ok": true,
+   "how": "test/authz.test.js: a resolver call without Resolve issues on the request gets { error } and never reaches the handler",
+   "tests": 3,
+   "pass": 3,
+   "fail": 0,
+   "live": "not run: no account on the site lacks Resolve issues"
+  }
+ },
+ "ok": true
+}

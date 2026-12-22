@@ -1,0 +1,11 @@
+{
+  "id": "sc",
+  "rule": "S.C. Code 30-4-30(C): \"Each public body, upon written request for records made under this chapter, shall within ten days (excepting Saturdays, Sundays, and legal public holidays) of the receipt of the request, notify the person making the request of its determination and the reasons for it\". Counted by hand from the South Carolina state holiday schedule (eval/jurisdictions/calendars/sc.json), less the days in its openForLocalBodies; day of receipt is day zero.",
+  "cases": [
+    { "received": "2026-12-21", "due": "2027-01-07", "why": "Mon receipt; Christmas Eve (Thu Dec 24), Christmas (Fri Dec 25) and New Year's Day (Fri Jan 1) skipped; Mon Dec 28 is a State closure only, so it counts as day three" },
+    { "received": "2026-11-19", "due": "2026-12-07", "why": "Thanksgiving (Thu Nov 26) and the day after (Fri Nov 27) skipped, both on the state schedule" },
+    { "received": "2026-03-07", "due": "2026-03-20", "why": "Saturday receipt counts from the date received: Monday March 9 is day one; no holiday in the window" },
+    { "received": "2027-06-16", "due": "2027-06-30", "why": "Juneteenth is not on the South Carolina state schedule, so it does not pause the count" }
+  ],
+  "extended": []
+}

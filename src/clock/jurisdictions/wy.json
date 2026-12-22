@@ -1,0 +1,108 @@
+{
+  "id": "wy",
+  "name": "Wyoming",
+  "law": "Public Records Act, W.S. 16-4-201 to 16-4-205",
+  "clock": {
+    "count": 30,
+    "unit": "calendar",
+    "words": "thirty",
+    "unitWords": "calendar days",
+    "citation": "W.S. 16-4-202(c)(iii)",
+    "requires": "produce",
+    "kind": "fixed"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "W.S. 16-4-202(c)(iii)",
+    "note": "The thirty days run from the date of acknowledged receipt of the request. The statute has no after-hours or closed-day rule, and it does not roll a weekend or holiday deadline forward, so the clock counts from the acknowledged receipt date. The clerk should record that date. If the records are in active use or storage, the notice under 16-4-202(c)(i) is due within seven business days of acknowledged receipt, and records that are readily available must be released immediately under 16-4-202(c)(ii)."
+  },
+  "holidays": {
+    "citation": "Not used: the clock counts calendar days",
+    "fixed": [],
+    "nth": [],
+    "published": [],
+    "note": "The Wyoming clock counts calendar days and does not roll a deadline forward, so no holiday table is used."
+  },
+  "extension": {
+    "count": null,
+    "unit": "calendar",
+    "citation": "W.S. 16-4-202(c)(iv)",
+    "conditions": "Good cause exists preventing release within the thirty days.",
+    "notice": "The records are released on a specified date mutually agreed to by the applicant and the governmental entity. If no date can be agreed, the applicant may file a complaint with the ombudsman under 16-4-202(c)(v)."
+  },
+  "exemptions": null,
+  "events": [
+    {
+      "kind": "notice of unavailability or active use",
+      "words": "within seven (7) business days from the date of acknowledged receipt of the request",
+      "citation": "W.S. 16-4-202(c)(i)",
+      "rule": "notice"
+    },
+    {
+      "kind": "immediate release of readily available records",
+      "words": "immediately",
+      "citation": "W.S. 16-4-202(c)(ii)",
+      "rule": "immediate"
+    }
+  ],
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "W.S. 16-4-202(c)(iii)",
+      "quote": "All public records shall be released not later than thirty (30) calendar days from the date of acknowledged receipt of the request unless good cause exists preventing release as authorized by paragraph (iv) of this subsection;",
+      "urls": [
+        "https://wyoleg.gov/statutes/compress/title16.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://wyoleg.gov/statutes/compress/title16.pdf",
+            "found": true,
+            "sha256": "a8e337b72c2e9d5d2a12388753e52f63a3852af2a5ab4b572921c526333eaa01"
+          }
+        ]
+      }
+    },
+    {
+      "id": "notice",
+      "citation": "W.S. 16-4-202(c)(i)",
+      "quote": "shall notify the applicant of this situation within seven (7) business days from the date of acknowledged receipt of the request;",
+      "urls": [
+        "https://wyoleg.gov/statutes/compress/title16.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://wyoleg.gov/statutes/compress/title16.pdf",
+            "found": true,
+            "sha256": "a8e337b72c2e9d5d2a12388753e52f63a3852af2a5ab4b572921c526333eaa01"
+          }
+        ]
+      }
+    },
+    {
+      "id": "immediate",
+      "citation": "W.S. 16-4-202(c)(ii)",
+      "quote": "If a public record is readily available, it shall be released immediately to the applicant so long as the release does not impair or impede the governmental entity's ability to discharge its other duties;",
+      "urls": [
+        "https://wyoleg.gov/statutes/compress/title16.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://wyoleg.gov/statutes/compress/title16.pdf",
+            "found": true,
+            "sha256": "a8e337b72c2e9d5d2a12388753e52f63a3852af2a5ab4b572921c526333eaa01"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "dc",
+  "rule": "D.C. Code 2-532(c)(1): \"within 15 days (except Saturdays, Sundays, and legal public holidays) of the receipt of any such request\". Counted by hand from the DCHR 2026 schedule and the E-DPM 2027 issuance (eval/jurisdictions/calendars/dc.json); day of receipt is day zero.",
+  "cases": [
+    { "received": "2026-02-13", "due": "2026-03-09", "why": "Fri receipt; Washington's Birthday (Mon Feb 16) skipped, so Tue Feb 17 is day one" },
+    { "received": "2026-04-15", "due": "2026-05-07", "why": "Wed receipt; D.C. Emancipation Day (Thu Apr 16) skipped, so Fri Apr 17 is day one" },
+    { "received": "2026-07-02", "due": "2026-07-24", "why": "Thu receipt; Independence Day observed Fri Jul 3 (Jul 4 is a Saturday) skipped, so Mon Jul 6 is day one" },
+    { "received": "2026-08-08", "due": "2026-08-28", "why": "Saturday receipt counts from the date received; Mon Aug 10 is day one and no holiday falls in the count" },
+    { "received": "2026-12-18", "due": "2027-01-12", "why": "Christmas (Fri Dec 25) and New Year's Day 2027 (Fri Jan 1) skipped, so Mon Dec 21 is day one and Jan 4 is day nine" },
+    { "received": "2027-12-17", "due": "2028-01-10", "why": "Christmas observed Fri Dec 24 (Dec 25 is a Saturday) skipped; Mon Dec 20 is day one, Dec 31 2027 is counted because the 2027 list does not include the 2028 New Year observance, and Mon Jan 10 2028 is day fifteen" }
+  ],
+  "extended": [
+    { "received": "2026-02-13", "due": "2026-03-23", "why": "2-532(c)(1) extension of 10 business days from the Mar 9 due date: Mar 10 is day one, Mar 23 is day ten" }
+  ]
+}

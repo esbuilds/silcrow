@@ -1,0 +1,238 @@
+{
+  "id": "il",
+  "name": "Illinois",
+  "law": "Freedom of Information Act, 5 ILCS 140/1 to 140/11",
+  "clock": {
+    "count": 5,
+    "unit": "business",
+    "words": "5",
+    "unitWords": "business days",
+    "citation": "5 ILCS 140/3(d)",
+    "kind": "fixed",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "5 ILCS 140/3(d)",
+    "note": "Section 3(d) counts from the public body's receipt of the request. It has no after-hours or closed-day rule, so the clock counts from the date received, which is the earlier deadline. The statute does not define business day, so the holiday table follows the State of Illinois closure list in the CMS state holiday memorandum for 2026 and 2027, less two State closures a local body can work through."
+  },
+  "extension": {
+    "count": 5,
+    "unit": "business",
+    "citation": "5 ILCS 140/3(e) and 3(f)",
+    "conditions": "The time for response may be extended by not more than 5 business days from the original due date for one of the reasons listed in 3(e). The body must notify the requester within 5 business days after receipt of the request, stating the reasons and the date the response will be forthcoming (3(f)).",
+    "notice": "Written notice within 5 business days after receipt, stating the reasons for the extension and the date by which the response will be forthcoming."
+  },
+  "holidays": {
+    "citation": "205 ILCS 630/17(a); State of Illinois State Holiday Calendar for 2026 and 2027, Central Management Services memorandum of November 18, 2025",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Abraham Lincoln's Birthday",
+        "month": 2,
+        "day": 12
+      },
+      {
+        "name": "Juneteenth National Freedom Day",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans' Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr.'s Birthday",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Washington's Birthday (Presidents' Day)",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Columbus Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "Illinois state holidays",
+    "note": "205 ILCS 630/17(a) names the legal holidays and says a bank may close on them. The table follows the CMS memorandum, which is the state's closure list, less two days. The State closes on General Election Day (even years) and the day after Thanksgiving, but a city, county or school district can be open on both, so they are business days here, which gives the earlier deadline. The statute doesn't name the day after Thanksgiving at all. Until December 17, 2026 the table skipped both, and a test against the City of Chicago's own logs showed dates one business day late (eval/results/2026-12-17-clock-chicago.md). An office that does close on one of those days can enter it as a closure. Casimir Pulaski Day (first Monday in March) and Good Friday are legal holidays under the statute but are not on the memorandum, so they are business days here too. The memorandum moves some holidays to a weekday observance (July 4, 2026 observed Friday July 3; Juneteenth 2027 observed Friday June 18; Independence Day 2027 observed Monday July 5; Christmas 2027 observed Friday December 24); the observed rule in the table reproduces those. The 2027 closure of Friday, December 31, 2027 (observed New Year's Day 2028) comes from the CMS state holidays web page, not the memorandum."
+  },
+  "exemptions": null,
+  "events": [
+    {
+      "kind": "notice of extension",
+      "words": "When more time is needed, the public body notifies the requester within 5 business days after receipt, stating the reasons and the date the response will be forthcoming.",
+      "citation": "5 ILCS 140/3(f)",
+      "rule": "notice"
+    },
+    {
+      "kind": "denial",
+      "words": "Failure to comply with a written request, extend the time for response, or deny a request within 5 business days after its receipt is a denial of the request.",
+      "citation": "5 ILCS 140/3(d)",
+      "rule": "denial"
+    }
+  ],
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "5 ILCS 140/3(d)",
+      "quote": "Each public body shall, promptly, either comply with or deny a request for public records within 5 business days after its receipt of the request",
+      "urls": [
+        "https://www.ilga.gov/legislation/ilcs/documents/000501400K3.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.ilga.gov/legislation/ilcs/documents/000501400K3.htm",
+            "found": true,
+            "sha256": "5e754ed648a91922f5352921847809f6ac7d36e539d93a2a3109cbfa132253c4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "5 ILCS 140/3(e)",
+      "quote": "may be extended by the public body for not more than 5 business days from the original due date for any of the following reasons",
+      "urls": [
+        "https://www.ilga.gov/legislation/ilcs/documents/000501400K3.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.ilga.gov/legislation/ilcs/documents/000501400K3.htm",
+            "found": true,
+            "sha256": "5e754ed648a91922f5352921847809f6ac7d36e539d93a2a3109cbfa132253c4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "notice",
+      "citation": "5 ILCS 140/3(f)",
+      "quote": "When additional time is required for any of the above reasons, the public body shall, within 5 business days after receipt of the request, notify the person making the request of the reasons for the extension and the date by which the response will be forthcoming.",
+      "urls": [
+        "https://www.ilga.gov/legislation/ilcs/documents/000501400K3.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.ilga.gov/legislation/ilcs/documents/000501400K3.htm",
+            "found": true,
+            "sha256": "5e754ed648a91922f5352921847809f6ac7d36e539d93a2a3109cbfa132253c4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "denial",
+      "citation": "5 ILCS 140/3(d)",
+      "quote": "Failure to comply with a written request, extend the time for response, or deny a request within 5 business days after its receipt shall be considered a denial of the request.",
+      "urls": [
+        "https://www.ilga.gov/legislation/ilcs/documents/000501400K3.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.ilga.gov/legislation/ilcs/documents/000501400K3.htm",
+            "found": true,
+            "sha256": "5e754ed648a91922f5352921847809f6ac7d36e539d93a2a3109cbfa132253c4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "205 ILCS 630/17(a)",
+      "quote": "The following days shall be legal holidays in the State of Illinois upon which day a bank may, but is not required to, remain closed:",
+      "urls": [
+        "https://www.ilga.gov/legislation/ilcs/documents/020506300K17.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.ilga.gov/legislation/ilcs/documents/020506300K17.htm",
+            "found": true,
+            "sha256": "ea5153a1fda08defccce3a54652cdb5ec8a57263f29ae0c508eebad0aa393d87"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "Central Management Services, State Holiday Calendar for 2026 and 2027 (memorandum of November 18, 2025)",
+      "quote": "Veterans' Day Wednesday, November 11 Thursday, November 11",
+      "urls": [
+        "https://cms.illinois.gov/content/dam/soi/en/web/cms/personnel/employeeresources/documents/state-holidays.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://cms.illinois.gov/content/dam/soi/en/web/cms/personnel/employeeresources/documents/state-holidays.pdf",
+            "found": true,
+            "sha256": "c091fbbf17ea855fa4fb897f4b0b40d29ed0a3b1e8a42fcdc1e415e33db5a8fb"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "vt",
+  "what": "Days Vermont state offices close, as the Department of Human Resources State Holiday Schedule lists them. Copied by hand from the official PDF (State of Vermont Holiday Schedule, 2026-2028, dated May 12, 2026) on 2026-12-15. The FY2026 table covers Jan to Jun 2026; the 2026-2028 table covers July 2026 onward. Juneteenth 2026 is left out because the FY2026 table marks it observed only for some units.",
+  "years": {
+    "2026": {
+      "source": "State of Vermont Holiday Schedule, FY2026 table (through June 30, 2026) and 2026-2028 table (2026 column)",
+      "url": "https://humanresources.vermont.gov/sites/humanresources/files/documents/State%20of%20Vermont%20Holiday%20Schedule.pdf",
+      "dates": ["2026-01-01", "2026-01-19", "2026-02-16", "2026-03-03", "2026-05-25", "2026-07-03", "2026-09-07", "2026-10-12", "2026-11-11", "2026-11-26", "2026-12-25"]
+    },
+    "2027": {
+      "source": "State of Vermont Holiday Schedule, 2026-2028 table (2027 column; the last entry is New Year's Day 2028, observed)",
+      "url": "https://humanresources.vermont.gov/sites/humanresources/files/documents/State%20of%20Vermont%20Holiday%20Schedule.pdf",
+      "dates": ["2027-01-01", "2027-01-18", "2027-02-15", "2027-03-02", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-10-11", "2027-11-11", "2027-11-25", "2027-12-24", "2027-12-31"]
+    }
+  }
+}

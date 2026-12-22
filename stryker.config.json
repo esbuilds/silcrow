@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "_comment": "Lane Q mutation score (EXTRACTION #51). Mutates the clock engine, the gate (canRespond and the custodian reasons it reads) the decision-recording code (state.js setRelevance, setDisposition and attribution) and the lead ledger the gate reads (leads.js). The validator wrapper in src/index.js is left out: node can't import index.js (its JSON imports need the bundler), so no node test reaches it; it is six lines around canRespond. Run: npx stryker run The full JSON report is large (about 95 MB) and stays in reports/ (gitignored); eval/results/2026-12-15-mutation.json is the slim list of every mutant and its status.",
+  "testRunner": "command",
+  "commandRunner": {
+    "command": "npm test"
+  },
+  "mutate": [
+    "src/clock/engine.js",
+    "src/ledger/state.js:12-23",
+    "src/ledger/state.js:69-163",
+    "src/ledger/state.js:181-193",
+    "src/ledger/collect.js:109-120",
+    "src/ledger/leads.js"
+  ],
+  "coverageAnalysis": "off",
+  "concurrency": 6,
+  "timeoutMS": 8000,
+  "reporters": [
+    "clear-text",
+    "progress",
+    "json"
+  ],
+  "jsonReporter": {
+    "fileName": "reports/mutation/mutation.json"
+  },
+  "cleanTempDir": true
+}

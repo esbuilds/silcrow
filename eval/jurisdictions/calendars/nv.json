@@ -1,0 +1,16 @@
+{
+  "id": "nv",
+  "what": "Days Nevada state offices are closed in observance of the legal holidays in NRS 236.015, as the Nevada Department of Taxation's 2026 Holiday Closures page lists them. Copied by hand on 2026-12-15. The Governor's office confirms the Thanksgiving (Nov 26 and 27) and Christmas (Dec 25) closures; no government-wide 2026 list (DHRM or Governor) was found.",
+  "years": {
+    "2026": {
+      "source": "Nevada Department of Taxation, 2026 Holiday Closures (a state agency page on tax.nv.gov)",
+      "url": "https://tax.nv.gov/about-nevada-department-of-taxation/holiday-schedule-copy/",
+      "dates": ["2026-01-01", "2026-01-19", "2026-02-16", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-10-30", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-25"]
+    }
+  },
+  "notFound": {
+    "2024": "Not gathered.",
+    "2025": "Not gathered.",
+    "2027": "Not gathered."
+  }
+}

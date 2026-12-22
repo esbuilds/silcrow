@@ -1,0 +1,366 @@
+{
+  "id": "ca",
+  "name": "California",
+  "law": "California Public Records Act, Gov. Code 7920.000 and following",
+  "rules": [],
+  "versions": [
+    {
+      "through": "2026-12-31",
+      "applies": "Received before January 1, 2027, so the 10-day rule applies. Requests received from January 1, 2027 get 10 business days.",
+      "clock": {
+        "count": 10,
+        "unit": "calendar",
+        "words": "10",
+        "unitWords": "days",
+        "kind": "fixed",
+        "citation": "Gov. Code 7922.535(a) (in force through December 31, 2026)",
+        "requires": "decide-and-notify"
+      },
+      "receipt": {
+        "afterHoursNextDay": false,
+        "closedDayMovesDayZero": false,
+        "citation": "Gov. Code 7922.535(a)",
+        "note": "The statute counts from receipt of the request and has no after-hours or closed-day rule, so the clock counts from the date received. The act that changed the rule (AB 1821, Stats. 2026, ch. 899) says nothing about requests already pending, so keeping the 10-day rule for one received before January 1, 2027 is Silcrow's choice. It gives the earlier date."
+      },
+      "holidays": {
+        "citation": "Not used: the clock counts calendar days",
+        "fixed": [],
+        "nth": [],
+        "easter": [],
+        "published": [],
+        "note": "The clock counts every calendar day. When the last day falls on a weekend or holiday, Code Civ. Proc. 12a moves it to the next open day. This clock leaves it where it falls, so the date shown can be early, never late."
+      },
+      "extension": {
+        "count": 14,
+        "unit": "calendar",
+        "citation": "Gov. Code 7922.535(b) (in force through December 31, 2026)",
+        "conditions": "In unusual circumstances, as 7922.535(c) defines them, to the extent reasonably necessary to process the request.",
+        "notice": "Written notice from the head of the agency or a designee, with the reasons for the extension and the date a determination is expected."
+      },
+      "events": [],
+      "exemptions": null,
+      "rules": [
+        {
+          "id": "clock",
+          "citation": "Gov. Code 7922.535(a), in force through December 31, 2026",
+          "quote": "Each agency, upon a request for a copy of records, shall, within 10 days from receipt of the request, determine whether the request, in whole or in part, seeks copies of disclosable public records in the possession of the agency and shall promptly notify the person making the request of the determination and the reasons therefor.",
+          "urls": [
+            "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip#GOV/7922.535",
+            "https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip#GOV/7922.535"
+          ],
+          "status": "verified",
+          "checked": {
+            "at": "2026-12-17T15:29:13.345Z",
+            "results": [
+              {
+                "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip#GOV/7922.535",
+                "found": true,
+                "sha256": "275730a21429802d5822859015627f100470873097929754e1eda969e0dc5264",
+                "zip": "2026-12-17T15:28:18.439Z"
+              },
+              {
+                "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip#GOV/7922.535",
+                "found": true,
+                "sha256": "ca8e6f577ffd905279863f8a91e0a5e93fb282ebcb4cdcf598750d95e309da59",
+                "zip": "2026-12-17T15:28:21.867Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "extension",
+          "citation": "Gov. Code 7922.535(b), in force January 1 to December 31, 2026",
+          "quote": "The notice shall not specify a date that would result in an extension for more than 14 days.",
+          "urls": [
+            "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip#GOV/7922.535"
+          ],
+          "status": "verified",
+          "checked": {
+            "at": "2026-12-17T15:29:13.345Z",
+            "results": [
+              {
+                "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip#GOV/7922.535",
+                "found": true,
+                "sha256": "275730a21429802d5822859015627f100470873097929754e1eda969e0dc5264",
+                "zip": "2026-12-17T15:28:18.439Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "extension-before-2026",
+          "citation": "Gov. Code 7922.535(b), in force through December 31, 2025",
+          "quote": "No notice shall specify a date that would result in an extension for more than 14 days.",
+          "urls": [
+            "https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip#GOV/7922.535"
+          ],
+          "status": "verified",
+          "checked": {
+            "at": "2026-12-17T15:29:13.345Z",
+            "results": [
+              {
+                "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2023.zip#GOV/7922.535",
+                "found": true,
+                "sha256": "ca8e6f577ffd905279863f8a91e0a5e93fb282ebcb4cdcf598750d95e309da59",
+                "zip": "2026-12-17T15:28:21.867Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "weekend",
+          "citation": "Code Civ. Proc. 12a(a)",
+          "quote": "If the last day for the performance of any act provided or required by law to be performed within a specified period of time is a holiday, then that period is hereby extended to and including the next day that is not a holiday.",
+          "urls": [
+            "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip#CCP/12a"
+          ],
+          "status": "verified",
+          "checked": {
+            "at": "2026-12-17T15:29:13.345Z",
+            "results": [
+              {
+                "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip#CCP/12a",
+                "found": true,
+                "sha256": "855b109f8f742be3136bac59605f052d6807693dff21d74fc5697d852261c120",
+                "zip": "2026-12-17T15:28:18.439Z"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "from": "2027-01-01",
+      "applies": "Received on or after January 1, 2027, so the 10-business-day rule applies (AB 1821, Stats. 2026, ch. 899).",
+      "clock": {
+        "count": 10,
+        "unit": "business",
+        "words": "10",
+        "unitWords": "business days",
+        "kind": "fixed",
+        "citation": "Gov. Code 7922.535(a) (as amended January 1, 2027)",
+        "requires": "decide-and-notify"
+      },
+      "receipt": {
+        "afterHoursNextDay": false,
+        "closedDayMovesDayZero": false,
+        "citation": "Gov. Code 7922.535(a)",
+        "note": "The statute counts from receipt of the request and has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. The statute does not define \"business day\"."
+      },
+      "holidays": {
+        "citation": "Gov. Code 6700 and 6701",
+        "fixed": [
+          {
+            "name": "New Year's Day",
+            "month": 1,
+            "day": 1
+          },
+          {
+            "name": "Independence Day",
+            "month": 7,
+            "day": 4
+          },
+          {
+            "name": "Veterans Day",
+            "month": 11,
+            "day": 11,
+            "observed": {
+              "saturday": -1,
+              "sunday": 1
+            }
+          },
+          {
+            "name": "Christmas Day",
+            "month": 12,
+            "day": 25
+          }
+        ],
+        "nth": [
+          {
+            "name": "Presidents' Day",
+            "month": 2,
+            "weekday": 1,
+            "n": 3
+          },
+          {
+            "name": "Memorial Day",
+            "month": 5,
+            "weekday": 1,
+            "n": -1
+          },
+          {
+            "name": "Labor Day",
+            "month": 9,
+            "weekday": 1,
+            "n": 1
+          },
+          {
+            "name": "Thanksgiving Day",
+            "month": 11,
+            "weekday": 4,
+            "n": 4
+          }
+        ],
+        "easter": [],
+        "observed": {
+          "saturday": 0,
+          "sunday": 1
+        },
+        "published": [],
+        "words": "eight California holidays",
+        "note": "Silcrow skips eight of the holidays in Gov. Code 6700: New Year's Day, Presidents' Day, Memorial Day, Independence Day, Labor Day, Veterans Day, Thanksgiving and Christmas. Dr. Martin Luther King, Jr. Day doesn't apply to a city, county or district that hasn't adopted it (6700(a)(23)(B)), so it is a business day here. So are the section's other days, such as Juneteenth, Lincoln Day and Columbus Day, because a local office can be open on them. That gives the earlier deadline. An office that closes on another day can enter it as a closure: Code Civ. Proc. 12b treats a day a public office is closed as a holiday. Section 6701 moves a Sunday holiday to Monday, and a Saturday one to Friday only for Veterans Day."
+      },
+      "extension": {
+        "count": 14,
+        "unit": "business",
+        "citation": "Gov. Code 7922.535(b) (as amended January 1, 2027)",
+        "conditions": "In unusual circumstances, as 7922.535(c) defines them, to the extent reasonably necessary to process the request.",
+        "notice": "Written notice from the head of the agency or a designee, with the reasons for the extension and the date a determination is expected."
+      },
+      "events": [],
+      "exemptions": null,
+      "rules": [
+        {
+          "id": "clock",
+          "citation": "Gov. Code 7922.535(a), as amended January 1, 2027",
+          "quote": "Each agency, upon a request for a copy of records, shall, within 10 business days from receipt of the request, determine whether the request, in whole or in part, seeks copies of disclosable public records in the possession of the agency and shall promptly notify the person making the request of the determination and the reasons therefor.",
+          "urls": [
+            "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#GOV/7922.535"
+          ],
+          "status": "verified",
+          "checked": {
+            "at": "2026-12-17T15:29:13.345Z",
+            "results": [
+              {
+                "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#GOV/7922.535",
+                "found": true,
+                "sha256": "0d1459ab1ba68b440dc49b20d393703a7cb8a29660898c9ac03988355543707d",
+                "zip": "2026-12-15T23:27:07.668Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "extension",
+          "citation": "Gov. Code 7922.535(b), as amended January 1, 2027",
+          "quote": "The notice shall not specify a date that would result in an extension for more than 14 business days.",
+          "urls": [
+            "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#GOV/7922.535"
+          ],
+          "status": "verified",
+          "checked": {
+            "at": "2026-12-17T15:29:13.345Z",
+            "results": [
+              {
+                "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#GOV/7922.535",
+                "found": true,
+                "sha256": "0d1459ab1ba68b440dc49b20d393703a7cb8a29660898c9ac03988355543707d",
+                "zip": "2026-12-15T23:27:07.668Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "holidays",
+          "citation": "Gov. Code 6700(a)",
+          "quote": "The holidays in this state are: (1) Every Sunday. (2) January 1.",
+          "urls": [
+            "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#GOV/6700"
+          ],
+          "status": "verified",
+          "checked": {
+            "at": "2026-12-17T15:29:13.345Z",
+            "results": [
+              {
+                "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#GOV/6700",
+                "found": true,
+                "sha256": "f3e8b101174ecc5485e0cc9ba5e3921fd4cdba0bce360c7f283d43e846d76efd",
+                "zip": "2026-12-17T15:28:25.299Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "holidays-local",
+          "citation": "Gov. Code 6700(a)(23)(B)",
+          "quote": "Except for the Thursday in November appointed as Thanksgiving Day, this paragraph and paragraphs (3), (4), and (7) shall not apply to a city, county, or district unless made applicable by charter, or by ordinance or resolution of the governing body thereof.",
+          "urls": [
+            "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#GOV/6700"
+          ],
+          "status": "verified",
+          "checked": {
+            "at": "2026-12-17T15:29:13.345Z",
+            "results": [
+              {
+                "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#GOV/6700",
+                "found": true,
+                "sha256": "f3e8b101174ecc5485e0cc9ba5e3921fd4cdba0bce360c7f283d43e846d76efd",
+                "zip": "2026-12-17T15:28:25.299Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "holidays-sunday",
+          "citation": "Gov. Code 6701(a)",
+          "quote": "falls upon a Sunday, the Monday following is a holiday.",
+          "urls": [
+            "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#GOV/6701"
+          ],
+          "status": "verified",
+          "checked": {
+            "at": "2026-12-17T15:29:13.345Z",
+            "results": [
+              {
+                "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#GOV/6701",
+                "found": true,
+                "sha256": "5f55fbc15e6191f2e74f2cfc80bfd5d1cb9a6b87e22480028a231c6c4ab7d761",
+                "zip": "2026-12-17T15:28:25.299Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "holidays-saturday",
+          "citation": "Gov. Code 6701(b)",
+          "quote": "If November 11 falls upon a Saturday, the preceding Friday is a holiday.",
+          "urls": [
+            "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#GOV/6701"
+          ],
+          "status": "verified",
+          "checked": {
+            "at": "2026-12-17T15:29:13.345Z",
+            "results": [
+              {
+                "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#GOV/6701",
+                "found": true,
+                "sha256": "5f55fbc15e6191f2e74f2cfc80bfd5d1cb9a6b87e22480028a231c6c4ab7d761",
+                "zip": "2026-12-17T15:28:25.299Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "closure",
+          "citation": "Code Civ. Proc. 12b",
+          "quote": "If any city, county, state, or public office, other than a branch office, is closed for the whole of any day, insofar as the business of that office is concerned, that day shall be considered as a holiday for the purposes of computing time under Sections 12 and 12a.",
+          "urls": [
+            "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#CCP/12b"
+          ],
+          "status": "verified",
+          "checked": {
+            "at": "2026-12-17T15:29:13.345Z",
+            "results": [
+              {
+                "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip#CCP/12b",
+                "found": true,
+                "sha256": "457abec1adbdf90f7d5ec9d4d4ec289013d758948c731fb17fb0529d58e060a9",
+                "zip": "2026-12-17T15:28:25.299Z"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

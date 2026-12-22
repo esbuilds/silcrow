@@ -1,0 +1,76 @@
+{
+  "id": "ia",
+  "name": "Iowa",
+  "law": "Iowa Open Records Law, Iowa Code chapter 22",
+  "clock": {
+    "count": null,
+    "unit": "none",
+    "words": "reasonable",
+    "unitWords": "",
+    "citation": "Iowa Code 22.8(4)(d)",
+    "requires": "produce"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Iowa Code 22.8(4)(d)",
+    "note": "Iowa's open records law sets no fixed day count for a response to a request. The only numeric limit found in chapter 22.8 is a cap on a good-faith, reasonable delay for specific purposes (an injunction, or a determination whether a record is public or confidential); it is not a due date and is shown as an extension note. No after-hours or closed-day rule was found in the fetched text."
+  },
+  "holidays": {
+    "citation": "Not used: no counted due date",
+    "fixed": [],
+    "nth": [],
+    "easter": [],
+    "published": [],
+    "words": "Iowa state holidays",
+    "note": "The clock has no counted due date, so no holiday table is used."
+  },
+  "extension": {
+    "count": 20,
+    "unit": "calendar",
+    "citation": "Iowa Code 22.8(4)(d)",
+    "conditions": "Only a good-faith delay by the lawful custodian for one of the purposes listed in 22.8(4)(a) to (d): to seek an injunction, to decide whether the custodian may seek one, to decide whether the record is public or confidential, or to decide whether a confidential record should be made available.",
+    "notice": "No notice requirement is stated in the fetched text."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Iowa Code 22.8(4)",
+      "quote": "Good-faith, reasonable delay by a lawful custodian in permitting the examination and copying of a government record is not a violation of this chapter if the purpose of the delay is any of the following:",
+      "urls": [
+        "https://www.legis.iowa.gov/docs/code/22.8.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.legis.iowa.gov/docs/code/22.8.pdf",
+            "found": true,
+            "sha256": "bdc966a769fd8ef9cbe587e3ac62a767658341c09a45df5cffea4c48e19c78b5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "Iowa Code 22.8(4)(d)",
+      "quote": "A reasonable delay for this purpose shall not exceed twenty calendar days and ordinarily should not exceed ten business days.",
+      "urls": [
+        "https://www.legis.iowa.gov/docs/code/22.8.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.legis.iowa.gov/docs/code/22.8.pdf",
+            "found": true,
+            "sha256": "bdc966a769fd8ef9cbe587e3ac62a767658341c09a45df5cffea4c48e19c78b5"
+          }
+        ]
+      }
+    }
+  ]
+}

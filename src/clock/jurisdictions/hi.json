@@ -1,0 +1,290 @@
+{
+  "id": "hi",
+  "name": "Hawaii",
+  "law": "Uniform Information Practices Act (Modified), HRS chapter 92F, part II; implementing rules HAR chapter 2-71",
+  "clock": {
+    "count": 10,
+    "unit": "business",
+    "words": "ten",
+    "unitWords": "business days",
+    "citation": "HAR 2-71-13(a)",
+    "kind": "fixed",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "HAR 2-71-13",
+    "note": "Neither the rules nor HRS 92F-11 has an after-hours or closed-day receipt rule, so the clock counts from the date the agency received the request, which is the earlier deadline. The clock is the outer limit the rule allows (reasonable time, not to exceed ten business days). A request that needs segregation has a notice due within the same ten business days (HAR 2-71-13(b)), and the disclosure follows within five business days of that notice."
+  },
+  "extension": {
+    "count": 10,
+    "unit": "business",
+    "citation": "HAR 2-71-13(c) and 2-71-15",
+    "conditions": "Extenuating circumstances under HAR 2-71-15 (a consultation needed to decide on exemptions, extensive search or segregation work, unreasonable interference with other duties, or a situation beyond the agency's control). The agency first sends a written acknowledgment within ten business days, which states that the notice will follow within a reasonable time not to exceed twenty business days after receipt.",
+    "notice": "Written acknowledgment within ten business days, stating the notice will be sent within a reasonable time not to exceed twenty business days after the request was received."
+  },
+  "holidays": {
+    "citation": "HRS 8-1; Department of Human Resources Development, Holidays to be observed in 2026 and 2027",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Prince Jonah Kuhio Kalanianaole Day",
+        "month": 3,
+        "day": 26
+      },
+      {
+        "name": "King Kamehameha I Day",
+        "month": 6,
+        "day": 11
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans' Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Dr. Martin Luther King, Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Presidents' Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Statehood Day",
+        "month": 8,
+        "weekday": 5,
+        "n": 3
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      },
+      {
+        "name": "General Election Day",
+        "month": 11,
+        "weekday": 1,
+        "n": 1,
+        "offset": 1,
+        "years": "even"
+      }
+    ],
+    "easter": [
+      {
+        "name": "Good Friday",
+        "offset": -2
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "Hawaii state holidays",
+    "note": "HRS 8-1 sets the state holidays by date and does not itself say what happens on a weekend. The 2026 and 2027 DHRD calendar shows the observed days: a Saturday holiday moves to the Friday before (July 4, 2026 is observed July 3; Christmas 2027 is observed December 24) and a Sunday holiday moves to the Monday after (July 4, 2027 is observed July 5). The table uses observed saturday -1 and sunday 1 for that reason. Good Friday is a state holiday under HRS 8-1 and is closed in the DHRD calendar. Columbus Day and Christmas Eve are not Hawaii state holidays, so they count as business days (earlier deadline). Election days are holidays in even-numbered years under HRS 8-1, except primary and special elections."
+  },
+  "exemptions": null,
+  "events": [
+    {
+      "kind": "notice",
+      "words": "For a request that must be segregated, the agency provides a notice within ten business days.",
+      "citation": "HAR 2-71-13(b)",
+      "rule": "notice"
+    },
+    {
+      "kind": "disclosure after notice",
+      "words": "The requested record is disclosed within five business days after the notice, or after any prepayment.",
+      "citation": "HAR 2-71-13(b)",
+      "rule": "disclose"
+    }
+  ],
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "HAR 2-71-13(a)",
+      "quote": "The agency shall disclose the record within a reasonable time not to exceed ten business days.",
+      "urls": [
+        "https://ags.hawaii.gov/oip/uipa-rules/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://ags.hawaii.gov/oip/uipa-rules/",
+            "found": true,
+            "sha256": "53655839ebb46a58c166d119016e46c5c4316a0c87cc33b612e425095f7a1f14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "notice",
+      "citation": "HAR 2-71-13(b)",
+      "quote": "Provide a notice in accordance with section 2-71-14 within ten business days",
+      "urls": [
+        "https://ags.hawaii.gov/oip/uipa-rules/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://ags.hawaii.gov/oip/uipa-rules/",
+            "found": true,
+            "sha256": "53655839ebb46a58c166d119016e46c5c4316a0c87cc33b612e425095f7a1f14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "disclose",
+      "citation": "HAR 2-71-13(b)",
+      "quote": "Disclose the requested record within five business days after providing notice",
+      "urls": [
+        "https://ags.hawaii.gov/oip/uipa-rules/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://ags.hawaii.gov/oip/uipa-rules/",
+            "found": true,
+            "sha256": "53655839ebb46a58c166d119016e46c5c4316a0c87cc33b612e425095f7a1f14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "acknowledgment",
+      "citation": "HAR 2-71-13(c)",
+      "quote": "shall state that the notice required under section 2-71-14 shall be sent within a reasonable time not to exceed twenty business days following the date when the agency received the request",
+      "urls": [
+        "https://ags.hawaii.gov/oip/uipa-rules/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://ags.hawaii.gov/oip/uipa-rules/",
+            "found": true,
+            "sha256": "53655839ebb46a58c166d119016e46c5c4316a0c87cc33b612e425095f7a1f14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extenuating",
+      "citation": "HAR 2-71-15",
+      "quote": "As used in this chapter, extenuating circumstances exist when:",
+      "urls": [
+        "https://ags.hawaii.gov/oip/uipa-rules/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://ags.hawaii.gov/oip/uipa-rules/",
+            "found": true,
+            "sha256": "53655839ebb46a58c166d119016e46c5c4316a0c87cc33b612e425095f7a1f14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "businessday",
+      "citation": "HAR 2-71-2",
+      "quote": "means a government agency business day within the office hours set forth in section 80-1, HRS, excluding Saturdays, Sundays, and state holidays observed pursuant to chapter 8, HRS.",
+      "urls": [
+        "https://ags.hawaii.gov/oip/uipa-rules/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://ags.hawaii.gov/oip/uipa-rules/",
+            "found": true,
+            "sha256": "53655839ebb46a58c166d119016e46c5c4316a0c87cc33b612e425095f7a1f14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "HRS 8-1",
+      "quote": "The following days of each year are set apart and established as state holidays:",
+      "urls": [
+        "https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0008/HRS_0008-0001.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0008/HRS_0008-0001.htm",
+            "found": true,
+            "sha256": "35200fdd35e141184540e15f4f1b9177a1ae6b4cc55a8ce30b7402daf3d800bf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "Department of Human Resources Development, Holidays to be observed in 2026 and 2027 (created 01/12/2026)",
+      "quote": "Veterans' Day November 11, Wednesday The eleventh day in November Thanksgiving November 26, Thursday The fourth Thursday in November Christmas December 25, Friday The twenty-fifth day in December",
+      "urls": [
+        "https://dhrd.hawaii.gov/wp-content/uploads/2026/01/State-Holidays-2026-2027-1.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://dhrd.hawaii.gov/wp-content/uploads/2026/01/State-Holidays-2026-2027-1.pdf",
+            "found": true,
+            "sha256": "882f0f593280359caf456be94e5c933cdeb9a0055b950d8ad4fe70cc7ae06d68"
+          }
+        ]
+      }
+    }
+  ]
+}

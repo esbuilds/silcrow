@@ -1,0 +1,13 @@
+{
+  "id": "me",
+  "rule": "1 M.R.S. 408-A(3): the agency \"shall acknowledge receipt of a request ... within 5 working days of receiving the request.\" Counted by hand from the Bureau of Human Resources calendar (eval/jurisdictions/calendars/me.json), less the days in its openForLocalBodies and the weekend rule; the day the request is received is day zero, and the statute gives no closed-day roll-forward.",
+  "cases": [
+    { "received": "2026-03-02", "due": "2026-03-09", "why": "Mon receipt; Tue 3, Wed 4, Thu 5, Fri 6, then Mon 9 is the fifth working day" },
+    { "received": "2026-03-07", "due": "2026-03-13", "why": "Sat receipt counts from the date received: Mon 9 is day one, Fri 13 is day five" },
+    { "received": "2026-02-13", "due": "2026-02-23", "why": "Fri receipt; Washington's Birthday/President's Day (Mon Feb 16) is closed, so Mon Feb 23 is day five" },
+    { "received": "2026-04-14", "due": "2026-04-22", "why": "Tue receipt; Patriot's Day (Mon Apr 20) is closed, so Wed Apr 22 is day five" },
+    { "received": "2026-07-02", "due": "2026-07-10", "why": "Independence Day falls on Saturday, offices closed Fri Jul 3; Mon Jul 6 is day one, Fri Jul 10 is day five" },
+    { "received": "2026-10-09", "due": "2026-10-19", "why": "Fri receipt; Indigenous Peoples Day (Mon Oct 12) is closed, so Mon Oct 19 is day five" },
+    { "received": "2026-11-19", "due": "2026-11-27", "why": "Thu receipt; Thanksgiving (Thu Nov 26) is closed; the Friday after (Nov 27) is a State closure that a local body can work through, so it is day five" }
+  ]
+}

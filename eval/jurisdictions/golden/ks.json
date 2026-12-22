@@ -1,0 +1,14 @@
+{
+  "id": "ks",
+  "rule": "K.S.A. 45-218(d): \"Each request for access to a public record shall be acted upon as soon as possible, but not later than the end of the third business day following the date that the request is received.\" Counted by hand from the Department of Administration calendar (eval/jurisdictions/calendars/ks.json), less the days in its openForLocalBodies, and the weekend rule; the day of receipt is day zero, and the statute gives no closed-day roll-forward.",
+  "cases": [
+    { "received": "2026-03-02", "due": "2026-03-05", "why": "Mon receipt; Tue, Wed, Thu are days one to three" },
+    { "received": "2026-03-07", "due": "2026-03-11", "why": "Sat receipt counts from the date received: Mon Mar 9 is day one" },
+    { "received": "2026-06-18", "due": "2026-06-24", "why": "Juneteenth (Fri Jun 19) is an office closure, so Mon Jun 22 is day two" },
+    { "received": "2026-07-02", "due": "2026-07-08", "why": "Independence Day falls on Saturday, offices closed Fri Jul 3; Mon Jul 6 is day one" },
+    { "received": "2026-10-09", "due": "2026-10-14", "why": "Columbus Day (Mon Oct 12) is a legal holiday under K.S.A. 35-107 but offices stay open, so it counts as day one" },
+    { "received": "2026-11-25", "due": "2026-12-01", "why": "Wed receipt; Thanksgiving (Thu Nov 26) is closed; the day after (Fri Nov 27) is a State closure that a local body can work through, so it is day one; Tue Dec 1 is day three" },
+    { "received": "2026-12-23", "due": "2026-12-29", "why": "Wed receipt; Christmas Eve (Thu Dec 24) is a State closure that a local body can work through, so it is day one; Christmas (Fri Dec 25) is closed; Tue Dec 29 is day three" },
+    { "received": "2027-12-29", "due": "2028-01-04", "why": "New Year's Day 2028 falls on Saturday, observed Fri Dec 31 2027 and skipped; Mon Jan 3 2028 is day two" }
+  ]
+}

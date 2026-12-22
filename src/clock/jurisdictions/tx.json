@@ -1,0 +1,171 @@
+{
+  "id": "tx",
+  "name": "Texas",
+  "law": "Texas Public Information Act, Gov't Code ch. 552",
+  "clock": {
+    "count": null,
+    "unit": "none",
+    "words": "promptly",
+    "unitWords": "",
+    "citation": "Gov't Code 552.221(a)",
+    "requires": "produce"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Gov't Code 552.221(a); Gov't Code 552.301(a-1)",
+    "note": "Section 552.221(a) says the officer for public information shall promptly produce the information, and defines promptly as as soon as possible under the circumstances, within a reasonable time, without delay. It sets no number of days, so Silcrow shows no due date for Texas. For the attorney general referral clock in subchapter G, a written request that arrives by United States mail, when the governmental body can't establish the actual date it was received, is considered received on the third business day after the postmark (552.301(a-1)). Business days under chapter 552 exclude weekends, national and state holidays under 662.003, and some optional and adjacent days (552.0031); the event lines below are not counted, so no holiday table is used."
+  },
+  "holidays": {
+    "citation": "None needed: Texas's clock has no day count.",
+    "fixed": [],
+    "nth": [],
+    "published": [],
+    "words": "Texas state holidays",
+    "note": "No day count, so no holiday table is used. The ten-business-day events are shown as lines, never counted."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "Gov't Code 552.221(d)",
+    "conditions": "When the information cannot be produced within 10 business days, the officer certifies that in writing and sets a date and hour within a reasonable time.",
+    "notice": "A written certification to the requestor with the date and hour the information will be available."
+  },
+  "events": [
+    {
+      "kind": "certification of delay",
+      "words": "in writing if the information cannot be produced within 10 business days after the date it is requested",
+      "citation": "Gov't Code 552.221(d)",
+      "rule": "certify"
+    },
+    {
+      "kind": "attorney general referral",
+      "words": "not later than the 10th business day after the date of receiving the written request",
+      "citation": "Gov't Code 552.301(b)",
+      "rule": "ag-referral"
+    }
+  ],
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Gov't Code 552.221(a)",
+      "quote": "An officer for public information of a governmental body shall promptly produce public information for inspection, duplication, or both on application by any person to the officer.",
+      "urls": [
+        "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T23:23:11.026Z",
+        "results": [
+          {
+            "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm",
+            "found": true,
+            "sha256": "1f22e408a473ef99664fd3a286c76c6ee7ef4ac4b1c251df35472b37686fe9a7",
+            "rendered": "2026-12-15T22:34:55.368Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "promptly",
+      "citation": "Gov't Code 552.221(a)",
+      "quote": "In this subsection, \"promptly\" means as soon as possible under the circumstances, that is, within a reasonable time, without delay.",
+      "urls": [
+        "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T23:23:11.026Z",
+        "results": [
+          {
+            "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm",
+            "found": true,
+            "sha256": "1f22e408a473ef99664fd3a286c76c6ee7ef4ac4b1c251df35472b37686fe9a7",
+            "rendered": "2026-12-15T22:34:55.368Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "certify",
+      "citation": "Gov't Code 552.221(d)",
+      "quote": "If an officer for public information cannot produce public information for inspection or duplication within 10 business days after the date the information is requested under Subsection (a), the officer shall certify that fact in writing to the requestor and set a date and hour within a reasonable time when the information will be available for inspection or duplication.",
+      "urls": [
+        "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T23:23:11.026Z",
+        "results": [
+          {
+            "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm",
+            "found": true,
+            "sha256": "1f22e408a473ef99664fd3a286c76c6ee7ef4ac4b1c251df35472b37686fe9a7",
+            "rendered": "2026-12-15T22:34:55.368Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag-referral",
+      "citation": "Gov't Code 552.301(b)",
+      "quote": "The governmental body must ask for the attorney general's decision and state the specific exceptions that apply within a reasonable time but not later than the 10th business day after the date of receiving the written request.",
+      "urls": [
+        "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T23:23:11.026Z",
+        "results": [
+          {
+            "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm",
+            "found": true,
+            "sha256": "1f22e408a473ef99664fd3a286c76c6ee7ef4ac4b1c251df35472b37686fe9a7",
+            "rendered": "2026-12-15T22:34:55.368Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "receipt-mail",
+      "citation": "Gov't Code 552.301(a-1)",
+      "quote": "For the purposes of this subchapter, if a governmental body receives a written request by United States mail and cannot adequately establish the actual date on which the governmental body received the request, the written request is considered to have been received by the governmental body on the third business day after the date of the postmark on a properly addressed request.",
+      "urls": [
+        "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T23:23:11.026Z",
+        "results": [
+          {
+            "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm",
+            "found": true,
+            "sha256": "1f22e408a473ef99664fd3a286c76c6ee7ef4ac4b1c251df35472b37686fe9a7",
+            "rendered": "2026-12-15T22:34:55.368Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "business-day",
+      "citation": "Gov't Code 552.0031(a)",
+      "quote": "Except as provided by this section, in this chapter \"business day\" means a day other than:",
+      "urls": [
+        "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T23:23:11.026Z",
+        "results": [
+          {
+            "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm",
+            "found": true,
+            "sha256": "1f22e408a473ef99664fd3a286c76c6ee7ef4ac4b1c251df35472b37686fe9a7",
+            "rendered": "2026-12-15T22:34:55.368Z"
+          }
+        ]
+      }
+    }
+  ]
+}

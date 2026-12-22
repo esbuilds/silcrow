@@ -1,0 +1,276 @@
+                                           26-ORD-350
+
+                                          August 6, 2026
+
+
+In re: Reuben Adotorwovor/University of Kentucky
+
+       Summary: The University of Kentucky (“the University”) violated the
+       Open Records Act (“the Act”) by redacting material from a report under
+       KRS 61.878(1)(i) and (j) that “relates to” a public employee requester
+       under KRS 61.878(3). The University also violated the Act by failing to
+       respond within five business days of receiving the request.
+
+                                   Open Records Decision
+
+       On April 24, 2026, Professor Reuben Adotorwovor, Ph.D. (“the Appellant”),
+submitted a request to the University asking for “a copy of the report submitted to
+the Provost by the Provost Appointment, Promotion, and Tenure Advisory Committee
+(PAPTAC).” 1 By letter dated May 7, 2026, the University first advised the Appellant
+to “see the attached document from the University’s Faculty Advancement Office.”
+The University explained it had redacted preliminary material from the record it was
+providing under KRS 61.878(1)(i) and (j), 2 quoting the language of both exceptions.
+
+1   The Appellant referenced a February 10, 2026, memorandum directed to him by Dr. Rebecca
+Thomas, Associate Provost for Faculty Advancement, which “acknowledges and addresses your appeal
+of your terminal reappointment, submitted in June 2025. You submitted appeals through the academic
+route alleging violations of procedures.” Dr. Thomas advised, “the Provost has received the report from
+the Provost Appointment, Promotion and Tenure Advisory Committee (PAPTAC) which found possible
+violations of procedure but was unable to ascertain that these changed the outcome of the process. On
+behalf of the Provost, I have reviewed your academic appeal and all documents provided.” Given this
+assessment of his appeal, Dr. Thomas directed the Appellant’s college “to resubmit the dossier to the
+College’s APT committee without the inclusion of the written judgments from the two faculty
+administrators in your department, and continuing the process from that point as required by AR 2:1-
+1.” Because the Appellant had “already received timely notice of this terminal reappointment,” Dr.
+Thomas further advised that “if the college reaches the same decision, you will not be issued an
+academic appointment for 2026-27.”
+2   KRS 61.878(1)(i) exempts from disclosure “[p]reliminary drafts, notes, [and] correspondence with
+private individuals, other than correspondence which is intended to give notice of final action of a
+public agency,” whereas KRS 61.878(1)(j) exempts “[p]reliminary recommendations, and preliminary
+memoranda in which opinions are expressed or policies formulated or recommended.”
+26-ORD-350
+Page 2
+
+
+
+Further, the University acknowledged that under KRS 61.878(3), 3 it “cannot
+withhold preliminary records from you if the record ‘relates’ to you. However, as both
+the courts and the Attorney General have recognized, not every record that mentions
+a person ‘relates’ to that person. Therefore, the document has been redacted, as not
+all information ‘relates’ to you.” The University did not provide any further
+description of the withheld material or explain why that material does not “relate to”
+the Appellant within the meaning of KRS 61.878(3). This appeal followed.
+
+       Under KRS 61.880(1), upon receipt of a request for public records, a public
+agency “shall determine within five (5) days, excepting Saturdays, Sundays, and legal
+holidays, after the receipt of any such request whether to comply with the request
+and shall notify the person making the request, within the five (5) day period of its
+decision.” Here, the University’s May 7, 2026, response confirms it received the
+Appellant’s request on April 24, 2026; therefore, its response was due five business
+days later, on May 1, 2026. By not responding until May 7, the University violated
+KRS 61.880(1).
+
+       When a public agency denies a request for public records, it must also “include
+a statement of the specific exception authorizing the withholding of the record and a
+brief explanation of how the exception applies to the record withheld.” KRS 61.880(1)
+(emphasis added); KRS 61.880(2)(c); 26-ORD-108. The agency must “provide
+particular and detailed information,” not merely a “limited and perfunctory
+response.” Edmondson v. Alig, 926 S.W.2d 856, 858 (Ky. 1996). In other words, “[t]he
+agency’s explanation must be detailed enough to permit [a reviewing] court to assess
+its claim and the opposing party to challenge it.” Ky. New Era, Inc. v. City of
+Hopkinsville, 415 S.W.3d 76, 81 (Ky. 2013). Here, the University quoted the language
+of KRS 61.878(1)(i) and (j) but did not provide any explanation of how those statutory
+exceptions apply to material it withheld. And as the University acknowledged, it
+“cannot withhold preliminary records from you if the record ‘relates’ to you.” In other
+words, KRS 61.878(3) overrides the preliminary exceptions codified at
+KRS 61.878(1)(i) and (j) insofar as the record at issue “relates to” the Appellant.
+However, the University did not identify what material it redacted, nor did it explain
+
+3   KRS 61.878(3) provides:
+    No exemption in this section shall be construed to deny, abridge, or impede the right of a public
+    agency employee, including university employees, an applicant for employment, or an eligible
+    on a register to inspect and to copy any record including preliminary and other supporting
+    documentation that relates to him. The records shall include, but not be limited to, work plans,
+    job performance, demotions, evaluations, promotions, compensation, classification,
+    reallocation, transfers, layoffs, disciplinary actions, examination scores, and preliminary and
+    other supporting documentation. A public agency employee, including university employees,
+    applicant, or eligible shall not have the right to inspect or to copy any examination or any
+    documents relating to ongoing criminal or administrative investigations by an agency.
+(Emphasis added.)
+26-ORD-350
+Page 3
+
+
+
+how or why the redacted material does not “relate to” the Appellant within the
+meaning of KRS 61.878(3). Rather, the University merely stated that “not every
+record that mentions a person ‘relates’ to that person,” and so “the document has been
+redacted, as not all information ‘relates’ to you.” This generic statement is not
+“particular and detailed information” like KRS 61.880(1) requires. In all instances, a
+public agency bears the burden of justifying its action. KRS 61.880(2)(c);
+KRS 61.880(1); 26-ORD-099; 24-ORD-063. Accordingly, the University’s “limited and
+perfunctory” initial response violated the Act.
+
+        On appeal, the PAPTAC report is the only record at issue. The Appellant
+challenges the University’s production of the “heavily redacted version of the
+[PAPTAC] report.” The Appellant emphasizes that “[t]he University has not provided
+any explanation of how the redacted material does not ‘relate’ to me, despite its
+obligation under the [Act] to justify the application of any exemption with
+particularity.” In response, the University asks that the Office “provide much needed
+clarification of a significant issue” it believes the instant appeal presents, namely,
+how a public agency “determine[s] what portions of the otherwise exempt
+[preliminary] records ‘relate to’ the employee.” 4 The University argues the Office
+“must adopt a clear rule for determining when a record relates to an employee.”
+However, such a determination has always been inherently fact-specific, and here, as
+in all cases, the agency has the burden of justifying any denial (or partial withholding)
+under KRS 61.880(1) and (2)(c). The University has not satisfied its burden here and,
+therefore, violated the Act by withholding significant portions of the report without
+explanation.
+
+      The University contends it may withhold significant portions of the PAPTAC
+report as preliminary under KRS 61.878(1)(i) and (j). However, when applicable,
+KRS 61.878(3), overrides all the statutory exemptions found at KRS 61.878(1), except
+KRS 61.878(1)(k) and (l), neither of which applies here. Under KRS 61.878(3), “[n]o
+exemption in this section shall be construed to deny, abridge, or impede the right of
+
+4   The University contends the analysis of KRS 61.878(3) found in 25-ORD-047 is “fundamentally
+flawed and should be replaced with a rule that reflects the statutory text.” However, the Office’s
+longstanding interpretation of KRS 61.878(3), as outlined in great detail in 25-ORD-047, does exactly
+that, and the Office respectfully declines to depart from this precedent in the absence of a compelling
+reason to do so. See 18-ORD-105; 17-ORD-199.
+     The duty of the Office “is to ascertain and give effect to the intent of the General Assembly.”
+Beckham v. Bd. of Educ. of Jefferson Cnty., 873 S.W.2d 575, 577 (Ky. 1994) (citation omitted). In
+discharging this duty, the Attorney General must refer to the literal language of the statute as enacted,
+rather than surmising the meaning that may have been intended but was not articulated by the
+legislature. Stogner v. Commonwealth, 35 S.W.3d 831, 835 (Ky. App. 2000). Further, “it is neither the
+duty nor the prerogative of the judiciary [or the Office] to breathe into the statute that which the
+Legislature has not put there.” Commonwealth v. Gaitherwright, 70 S.W.3d 411, 413 (Ky. 2002)
+(citation omitted).
+26-ORD-350
+Page 4
+
+
+
+a public agency employee, including university employees[,] to inspect and to copy
+any record including preliminary and other supporting documentation that relates to
+him or her” (emphasis added). Accordingly, the Appellant is entitled to any record (or
+portion thereof), that “relates to him,” “including preliminary and other supporting
+documentation” such as the material redacted from the PAPTAC report.
+
+       Under authority of KRS 61.880(2)(c), the Office asked the University to provide
+an unredacted copy of the report at issue for in camera review, and the University
+promptly complied. Although KRS 61.880(2)(c) prohibits the Office from revealing the
+contents of the redacted material, it suffices to say the redactions are significant, with
+over half of pages one and two being redacted; only one sentence remaining visible on
+page three; only two sentences remaining visible on page four; and the entirety of
+page five being redacted.
+
+       The PAPTAC report is titled 5 “Advice to Provost Robert S. DiPaola,” and the
+Appellant is the only named subject in the report. The Appellant’s appeal of the
+University’s termination of his employment is the only subject discussed therein.
+Accordingly, the “Recommendation” of the PAPTAC regarding the Appellant’s
+“Terminal Reappointment,” the Summary of the PAPTAC Review and the Findings
+upon which its Recommendation was based, and the list of Materials Reviewed, 6
+epitomize material that “relates to” the Appellant, regardless of whether those
+records include a specific reference to or mention the Appellant. Notably, the redacted
+material here does, in fact, contain several specific references to the Appellant,
+further undermining the University’s position that those redacted materials do not
+relate to him.
+
+       Review of the University’s extensive redactions in context only serves to
+confirm it construes the “relates to” language found in KRS 61.878(3) too narrowly.
+Although some of the content may consist of preliminary recommendations and
+opinions that would generally be exempt under KRS 61.878(1)(j), the Appellant was,
+during the relevant period, an employee of the University 7 and, therefore, has a
+broader right of access than a member of the general public has to any record that
+“relates to” him. 25-ORD-047; 18-ORD-105; 14-ORD-134. The University does not
+dispute this fact; however, it disagrees as to when a record or portion thereof “relates
+to” a public employee requester.
+
+5   The title of the report was not redacted by the University.
+6  Likewise, the University has not justified withholding the names of the public employees who
+comprise the membership of the PAPTAC under KRS 61.878(1)(i) and (j).
+7   Although KRS 61.878(3) does not specifically reference former public employees, the Office has
+long recognized that its expansive wording, coupled with KRS 61.871 and the rule of statutory
+construction codified at KRS 446.080(1), reflect a legislative intent for KRS 61.878(3) to encompass
+former public employees. 97-ORD-087; see also, e.g., 26-ORD-241; 21-ORD-180; 15-ORD-158; 97-ORD-
+087.
+26-ORD-350
+Page 5
+
+
+
+
+       In 05-ORD-181, the Office clarified the meaning of “relates” in the context of
+KRS 61.878(3), noting that the term, and the phrase “relating to a public employee’s
+right of access to otherwise exempt public records, is far more expansive in its scope
+than the term ‘contains a specific reference to’ found in KRS 197.025(2) and
+restricting an inmate’s right of access to public records in which his name appears.”
+The Office further held that “relate” is “defined as having ‘connection, relation, or
+reference,’” and “does not always require a specific reference in the form of a name.”
+05-ORD-181 (emphasis added); 17-ORD-199; 14-ORD-134; 06-ORD-014.
+
+       Here, as in 25-ORD-047, the University “advances the novel argument that it
+is possible for a record to mention the [Appellant] by name without ‘relat[ing] to’
+[him].” Id. 8 Simply put, the question of whether a record relates to an individual is
+an inherently fact-specific question. The public agency must determine whether the
+specific record (or a portion thereof) “relates to” the specific agency employee when
+viewed in context. See KRS 61.880(1), (2)(c). For this reason, the Office reaffirms that
+a record that “relates to” an employee “can, in some cases, be a broader category than
+records that mention the employee by name.” 25-ORD-047; 02-ORD-168 (holding a
+record that lacked any specific reference to a public agency employee nevertheless
+“relate[d] to him” because it was used in determining whether he qualified for a
+promotion and his request sought records used in assessing his qualifications).
+
+       Equally unpersuasive is the University’s attempt to further support its
+argument by citing KRS 61.884, pursuant to which “[a]ny person shall have access to
+any public record relating to him or in which he is mentioned by name, upon
+presentation of appropriate identification, subject to the provisions of KRS 61.878.”
+25-ORD-047. Because access under KRS 61.884 is made “subject to” all of the
+exceptions found at KRS 61.878(1), that mandate vests the requester with a lesser
+right of access than KRS 61.878(3), which negates most of the statutory exceptions to
+disclosure regarding any record that “relates to” the employee requester. 25-ORD-
+047. The University claims the fact that KRS 61.884 refers in the alternative to “any
+public record relating to” a person or “in which he is mentioned by name” indicates
+that a record could potentially mention a person by name without relating to that
+person. However, KRS 61.884 “provides no support for this argument,” because
+records in either category remain subject to the statutory exceptions found in
+KRS 61.878(1) and the distinction “is one without a difference.” 25-ORD-047. Thus, a
+member of the public cannot obtain a copy of an exempt preliminary record under
+KRS 61.884, “whereas a public agency employee can obtain an otherwise-exempt
+preliminary record that ‘relates to him or her’ under KRS 61.878(3).” 25-ORD-047
+(emphasis in original).
+
+8   Neither 25-ORD-047 nor this decision stands for the proposition that a public agency must provide
+a public agency employee with records containing incidental references to him, such as general policies
+or announcements that are circulated agencywide via email.
+26-ORD-350
+Page 6
+
+
+
+
+       For all of these reasons, the University violated the Act by failing to initially
+provide a sufficiently detailed explanation of how the material redacted from the
+PAPTAC report is exempt under KRS 61.878(1)(i) or (j), notwithstanding
+KRS 61.878(3), and by construing KRS 61.878(3) too narrowly when redacting
+material that is generally exempt under KRS 61.878(1)(j) but “relates to” the
+Appellant under KRS 61.878(3). In sum, the Office finds the University violated the
+Act by withholding the majority of the PAPTAC report without adequately justifying
+its position as required under KRS 61.880(1) and (2)(c).
+
+       A party aggrieved by this decision may appeal it by initiating an action in the
+appropriate circuit court pursuant to KRS 61.880(5) and KRS 61.882 within 30 days
+from the date of this decision. Pursuant to KRS 61.880(3), the Attorney General shall
+be notified of any action in circuit court but shall not be named as a party in that
+action or in any subsequent proceedings. The Attorney General will accept notice of
+the complaint emailed to OAGAppeals@ky.gov.
+
+
+                                        Russell Coleman
+                                        Attorney General
+
+
+                                        /s/ Michelle D. Harrison
+                                        Michelle D. Harrison
+                                        Assistant Attorney General
+
+#446
+
+Distributed to:
+
+Reuben Adotorwovor, Appellant
+William E. Thro, General Counsel, University of Kentucky
+Amy R. Spagnuolo, Principal Paralegal/Director of Open Records, University of
+Kentucky
+

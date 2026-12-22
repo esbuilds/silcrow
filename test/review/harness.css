@@ -1,0 +1,8 @@
+/* Jira dark token values the Frame reads after view.theme.enable(); light uses review.css's fallbacks. The live
+   matrix (eval/a11y) checks the real tokens. */
+html[data-color-mode="dark"] {
+  --ds-surface: #22272b; --ds-text: #b6c2cf; --ds-text-subtle: #9fadbc; --ds-border: #a6c5e229; --ds-link: #579dff;
+  --ds-background-selected: #1c2b41; --ds-text-selected: #579dff; --ds-background-neutral: #a1bdd914;
+  --ds-background-brand-bold: #579dff; --ds-text-inverse: #1d2125; --ds-background-input: #22272b; --ds-border-input: #738496;
+  --ds-text-danger: #fd9891; --ds-border-focused: #85b8ff; --ds-background-disabled: #bcd6f00a; --ds-text-disabled: #bfdbf847;
+}

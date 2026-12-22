@@ -1,0 +1,30 @@
+{
+  "id": "pa",
+  "what": "Days the Commonwealth's administrative offices close \"for the purpose of transacting public business\", as the Executive Board's yearly circular lists them. Copied by hand from each PDF on 2026-12-15.",
+  "years": {
+    "2024": {
+      "source": "Administrative Circular 23-14, Holidays - 2024 (oa.pa.gov now serves a page, not the PDF; the archived copy is the official file)",
+      "url": "https://web.archive.org/web/20240806205114id_/https://www.oa.pa.gov/Policies/ac/Documents/23-14.pdf",
+      "dates": ["2024-01-01", "2024-01-15", "2024-02-19", "2024-05-27", "2024-06-19", "2024-07-04", "2024-09-02", "2024-10-14", "2024-11-11", "2024-11-28", "2024-11-29", "2024-12-25"]
+    },
+    "2025": {
+      "source": "Administrative Circular 24-12, Holidays - 2025",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/policies/ac/24-12.pdf",
+      "dates": ["2025-01-01", "2025-01-20", "2025-02-17", "2025-05-26", "2025-06-19", "2025-07-04", "2025-09-01", "2025-10-13", "2025-11-11", "2025-11-27", "2025-11-28", "2025-12-25"]
+    },
+    "2026": {
+      "source": "Administrative Circular 25-13, Holidays - 2026",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/policies/ac/25-13.pdf",
+      "dates": ["2026-01-01", "2026-01-19", "2026-02-16", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-10-12", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-25"]
+    },
+    "2027": {
+      "source": "Administrative Circular 26-14, Holidays - 2027 (also lists New Year's Day 2028, observed Friday, December 31, 2027)",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/policies/ac/26-14.pdf",
+      "dates": ["2027-01-01", "2027-01-18", "2027-02-15", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-10-11", "2027-11-11", "2027-11-25", "2027-11-26", "2027-12-24", "2027-12-31"]
+    }
+  },
+  "openForLocalBodies": {
+    "dates": ["2024-02-19", "2024-10-14", "2024-11-29", "2025-02-17", "2025-10-13", "2025-11-28", "2026-02-16", "2026-10-12", "2026-11-27", "2027-02-15", "2027-10-11", "2027-11-26"],
+    "why": "Presidents' Day, Columbus Day and the day after Thanksgiving. The circulars close the administrative offices of State Government, and a city, county or school district can be open. The Office of Open Records has gone both ways for local agencies: it counted Presidents' Day as a working day in AP 2026-0547 and skipped it in AP 2026-0643, and counted Columbus Day in AP 2026-4712. A disputed day takes the earlier date, so the clock counts all three. Changed 2026-12-17."
+  }
+}

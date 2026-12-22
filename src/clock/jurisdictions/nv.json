@@ -1,0 +1,196 @@
+{
+  "id": "nv",
+  "name": "Nevada",
+  "law": "Nevada Public Records Act, NRS 239.001 to 239.030",
+  "clock": {
+    "count": 5,
+    "unit": "business",
+    "words": "fifth",
+    "unitWords": "business days",
+    "citation": "NRS 239.0107(1)",
+    "kind": "fixed",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "NRS 239.0107(1)",
+    "note": "The statute counts from the date the custodian receives a written or oral request. It has no after-hours or closed-day rule, so the clock counts from the date received, which is the earlier deadline. The statute does not define business day in NRS 239; the holiday table follows the closure list for state offices under NRS 236.015, as the 2026 state closure schedule publishes it."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "NRS 239.0107(1)(c)",
+    "conditions": "If the governmental entity cannot make the record available by the end of the fifth business day, it must give written notice of the date and time after which the record will be available. The statute sets no day count for this.",
+    "notice": "Written notice that the record is not available by that date, with the earliest date and time it reasonably expects the record to be available."
+  },
+  "holidays": {
+    "citation": "NRS 236.015(1) to (3); Nevada Department of Taxation, 2026 Holiday Closures",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth Day",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Washington's Birthday",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Nevada Day (observed)",
+        "month": 10,
+        "weekday": 5,
+        "n": -1
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      },
+      {
+        "name": "Family Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4,
+        "offset": 1
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "Nevada state office holidays",
+    "note": "NRS 236.015(1) declares the legal holidays for state, county and city offices, and NRS 236.015(3) moves January 1, June 19, July 4, November 11 and December 25 to the Monday after a Sunday or the Friday before a Saturday. Nevada Day is October 31 but is observed on the last Friday in October, which is October 30 in 2026. Good Friday, Christmas Eve and Columbus Day are not Nevada closures, so they count as business days (earlier deadline)."
+  },
+  "exemptions": null,
+  "events": [
+    {
+      "kind": "notice of delay",
+      "words": "If the record is not available by the fifth business day, the agency must notify the requester in writing that it is unable to make the record available by that date, with the earliest date and time it reasonably expects the record to be available.",
+      "citation": "NRS 239.0107(1)(c)(1)",
+      "rule": "delay"
+    }
+  ],
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "NRS 239.0107(1)",
+      "quote": "Not later than the end of the fifth business day after the date on which the person who has legal custody or control of a public book or record of a governmental entity receives a written or oral request from a person to inspect, copy or receive a copy of the public book or record, a governmental entity shall do one of the following, as applicable:",
+      "urls": [
+        "https://www.leg.state.nv.us/nrs/nrs-239.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.leg.state.nv.us/nrs/nrs-239.html",
+            "found": true,
+            "sha256": "d3e22f3ca99884b3bb68b029f4f62bb51aa480c702e2e2700ad9727506aa0132"
+          }
+        ]
+      }
+    },
+    {
+      "id": "delay",
+      "citation": "NRS 239.0107(1)(c)(1)",
+      "quote": "Provide to the person, in writing, notice of the fact that it is unable to make the public book or record available by that date",
+      "urls": [
+        "https://www.leg.state.nv.us/nrs/nrs-239.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.leg.state.nv.us/nrs/nrs-239.html",
+            "found": true,
+            "sha256": "d3e22f3ca99884b3bb68b029f4f62bb51aa480c702e2e2700ad9727506aa0132"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "NRS 236.015(1)",
+      "quote": "The following days are declared to be legal holidays for state, county and city governmental offices:",
+      "urls": [
+        "https://www.leg.state.nv.us/nrs/nrs-236.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.leg.state.nv.us/nrs/nrs-236.html",
+            "found": true,
+            "sha256": "0b3b3b00e278a21b44661581e55970d9125a46f416e395187004d06e8d67838f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "State of Nevada Department of Taxation, 2026 Holiday Closures",
+      "quote": "Monday, January 1 New Years Day Monday, January 19 Martin Luther King Jr. Day Monday, February 16 President's Day Monday, May 25 Memorial Day Friday, June 19 Juneteenth Day Friday, July 3 Independence Day Monday, September 7 Labor Day Friday, October 30 Nevada Day Wednesday, November 11 Veterans Day Thursday, November 26 Thanksgiving Day Friday, November 27 Family Day Friday, December 25 Christmas Day",
+      "urls": [
+        "https://tax.nv.gov/about-nevada-department-of-taxation/holiday-schedule-copy/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://tax.nv.gov/about-nevada-department-of-taxation/holiday-schedule-copy/",
+            "found": true,
+            "sha256": "5974ab53e60d5f3d3bbee36372f72708515711f1251aea813d7bbaf1e3609fd6"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": "de",
+  "name": "Delaware",
+  "law": "Delaware Freedom of Information Act, 29 Del. C. 10001 to 10005",
+  "clock": {
+    "count": 15,
+    "unit": "business",
+    "words": "15",
+    "unitWords": "business days",
+    "citation": "29 Del. C. 10003(h)(1)",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "29 Del. C. 10003(h)(1)",
+    "note": "The statute counts from \"the receipt thereof\" and sets no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. Saturdays are legal holidays under 1 Del. C. 501(a)(11), and the weekend is skipped in the count either way."
+  },
+  "holidays": {
+    "citation": "1 Del. C. 501 (legal holidays, with the Saturday and Sunday observance in 501(b)); the official calendar is the Division of Human Resources' yearly State Holidays page",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      },
+      {
+        "name": "Day After Thanksgiving",
+        "month": 11,
+        "weekday": 4,
+        "n": 4,
+        "offset": 1
+      },
+      {
+        "name": "Election Day",
+        "month": 11,
+        "weekday": 1,
+        "n": 1,
+        "years": "even",
+        "offset": 1
+      }
+    ],
+    "easter": [
+      {
+        "name": "Good Friday",
+        "offset": -2
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "Delaware state holidays",
+    "note": "1 Del. C. 501(a) lists the legal holidays, (b) moves a holiday that falls on a Sunday to the Monday after and one that falls on a Saturday to the Friday before, and (a)(12) makes the general election day (the Tuesday after the first Monday in November, even years) a legal holiday. The Division of Human Resources calendar lists the same days for state employees, plus Return Day, which 501(a)(13) makes a holiday only in Sussex County after noon. Silcrow counts Return Day as a business day: an office outside Sussex is open that day, and counting it as closed would give those offices a later deadline than the law allows. A Sussex office that closes that afternoon gets a deadline one day later than Silcrow's, never earlier. The 2024 calendar was not found, so 2024 is not checked."
+  },
+  "extension": {
+    "count": null,
+    "unit": "business",
+    "citation": "29 Del. C. 10003(h)(1)",
+    "conditions": "The request is for voluminous records, requires legal advice, or a record is in storage or archived.",
+    "notice": "Written advice within 15 business days that more time is needed, the reason, and a good-faith estimate of how much additional time is required."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "29 Del. C. 10003(h)(1)",
+      "quote": "The public body shall respond to a FOIA request as soon as possible, but in any event within 15 business days after the receipt thereof, either by providing access to the requested records, denying access to the records or parts of them, or by advising that additional time is needed because the request is for voluminous records, requires legal advice, or a record is in storage or archived.",
+      "urls": [
+        "https://delcode.delaware.gov/title29/c100/index.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://delcode.delaware.gov/title29/c100/index.html",
+            "found": true,
+            "sha256": "66f2c4235beb2877eac4c6150ca184e2c8159e3549b85246c3263d256f2d6594"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "1 Del. C. 501(a)",
+      "quote": "The following days shall be legal holidays in this State:",
+      "urls": [
+        "https://delcode.delaware.gov/title1/c005/index.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://delcode.delaware.gov/title1/c005/index.html",
+            "found": true,
+            "sha256": "a0e9ecf2c502207646141ac8358dd2354bb9f8e0a3068f6d08ceb1be94a5c106"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "Division of Human Resources, 2026 State Holidays",
+      "quote": "In accordance with 1 Del. C., Chapter 501 as amended, the following are legal holidays in the State of Delaware for Calendar Year 2026.",
+      "urls": [
+        "https://dhr.delaware.gov/holidays/2026.shtml"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://dhr.delaware.gov/holidays/2026.shtml",
+            "found": true,
+            "sha256": "c131328e6affc8ecda1ca0401829ba254466bdd31b111e9bc7c8922aa2551f56"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2025",
+      "citation": "Division of Human Resources, 2025 State Holidays",
+      "quote": "In accordance with 1 Del. C., Chapter 501 as amended, the following are legal holidays in the State of Delaware for Calendar Year 2025.",
+      "urls": [
+        "https://dhr.delaware.gov/holidays/2025.shtml"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://dhr.delaware.gov/holidays/2025.shtml",
+            "found": true,
+            "sha256": "2222092d03f4b9c05863a997fef33b2ec869b5c3e00ee547210666c624984b82"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2027",
+      "citation": "Division of Human Resources, 2027 State Holidays",
+      "quote": "In accordance with 1 Del. C., Chapter 501 as amended, the following are legal holidays in the State of Delaware for Calendar Year 2027.",
+      "urls": [
+        "https://dhr.delaware.gov/holidays/2027.shtml"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://dhr.delaware.gov/holidays/2027.shtml",
+            "found": true,
+            "sha256": "c2dfc6da2889dcd68326c466ec768df0ae5dd45a1373c5847ba2fc95c84c258a"
+          }
+        ]
+      }
+    }
+  ]
+}

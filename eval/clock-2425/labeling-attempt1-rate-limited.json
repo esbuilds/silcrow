@@ -1,0 +1,210 @@
+{
+ "at": "2026-12-15T16:50:29.633Z",
+ "model": "gemini-4-argon",
+ "ask": "You are reading one decision of the Kentucky Attorney General under the Open Records Act. Extract rows for a test of a deadline calculator, following these rules exactly.\n\nA row needs the Attorney General's own statement, in this decision, of BOTH:\n- the date the public agency received the records request (or, when the decision says the request came after business hours, on a weekend or on a day the agency was closed and was deemed received on a later day, the date the requester sent it), and\n- the date the agency's first response under KRS 61.880(1) (or KRS 197.025(7), the same five-business-day rule) was due.\n\nRules:\n- \"said\" must be copied character for character from the decision: the sentence, or two or three consecutive sentences, that carry both dates. Do not paraphrase, shorten, join with \"...\", or fix typos.\n- Copy dates; never compute or count a date yourself. If the decision doesn't state a date, there is no row.\n- Skip: a deadline the agency set for itself under KRS 61.872(5); any deadline other than the first response (an appeal, a supplemental response, a fee, a records production); a business-day count with no due date; a due date with no received date; a date only the requester or the agency asserts that the Attorney General does not adopt.\n- \"afterHours\" is true only when the decision says the request was deemed received on a later day than it was sent.\n- If the year isn't written next to a date, take it from the nearest dated sentence in the decision.\n- At most two rows, one per request.\n\nReturn JSON only: {\"rows\":[{\"agency\":\"...\",\"received\":\"YYYY-MM-DD\",\"afterHours\":false,\"due\":\"YYYY-MM-DD\",\"said\":\"...\"}],\"skipped\":\"a few words on why, when there is no row\"}",
+ "fetched": 700,
+ "unreadable": [],
+ "excluded": [
+  "24-ORD-046",
+  "24-ORD-058",
+  "24-ORD-090",
+  "24-ORD-109",
+  "24-ORD-256",
+  "24-ORD-275",
+  "25-ORD-005",
+  "25-ORD-041",
+  "25-ORD-045",
+  "25-ORD-059",
+  "25-ORD-061",
+  "25-ORD-064",
+  "25-ORD-076",
+  "25-ORD-077",
+  "25-ORD-082",
+  "25-ORD-084",
+  "25-ORD-099",
+  "25-ORD-102",
+  "25-ORD-115",
+  "25-ORD-168",
+  "25-ORD-169",
+  "25-ORD-181",
+  "25-ORD-214",
+  "25-ORD-227",
+  "25-ORD-250",
+  "25-ORD-277",
+  "25-ORD-307",
+  "25-ORD-313",
+  "25-ORD-325",
+  "25-ORD-345",
+  "25-ORD-364",
+  "25-ORD-382",
+  "25-ORD-419"
+ ],
+ "notCandidates": 631,
+ "candidates": [
+  "24-ORD-022",
+  "24-ORD-053",
+  "24-ORD-063",
+  "24-ORD-065",
+  "24-ORD-076",
+  "24-ORD-094",
+  "24-ORD-112",
+  "24-ORD-129",
+  "24-ORD-157",
+  "24-ORD-167",
+  "24-ORD-176",
+  "24-ORD-181",
+  "24-ORD-194",
+  "24-ORD-249",
+  "25-ORD-009",
+  "25-ORD-021",
+  "25-ORD-046",
+  "25-ORD-096",
+  "25-ORD-128",
+  "25-ORD-164",
+  "25-ORD-173",
+  "25-ORD-202",
+  "25-ORD-219",
+  "25-ORD-233",
+  "25-ORD-237",
+  "25-ORD-244",
+  "25-ORD-262",
+  "25-ORD-278",
+  "25-ORD-292",
+  "25-ORD-294",
+  "25-ORD-295",
+  "25-ORD-297",
+  "25-ORD-362",
+  "25-ORD-385",
+  "25-ORD-389",
+  "25-ORD-418"
+ ],
+ "proposed": [],
+ "dropped": [],
+ "skipped": {
+  "24-ORD-053": "No due date stated; only a business-day count is given.",
+  "24-ORD-094": "Neither received date nor due date for first response is stated.",
+  "24-ORD-063": "No first-response due date stated (only says 'fifth business day' and self-imposed KRS 61.872(5) deadlines).",
+  "24-ORD-065": "The decision states the received date (January 25, 2024) and the five-business-day rule, plus a requester-extended deadline (February 9, 2024), but never states the exact statutory five-business-day due date.",
+  "24-ORD-076": "The decision states the received date (January 25, 2024) and the five-business-day rule, and notes the requester waived objection until February 9, 2024, but does not state the specific five-business-day statutory due date.",
+  "24-ORD-112": "The decision does not state the date the agency received the request or the date the first response was due (it only states the request was emailed February 13, 2024, and a timely response was issued February 20, 2024).",
+  "24-ORD-249": "No due date stated for the first response."
+ },
+ "failed": [
+  {
+   "id": "24-ORD-022",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "24-ORD-181",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "24-ORD-157",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "24-ORD-167",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "24-ORD-176",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "24-ORD-129",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-021",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-009",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "24-ORD-194",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-096",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-046",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-219",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-202",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-173",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-164",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-233",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-128",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-262",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-294",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-244",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-292",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-237",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-278",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-362",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-295",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-385",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-297",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-418",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  },
+  {
+   "id": "25-ORD-389",
+   "error": "HTTP 429: {\"error\":{\"code\":429,\"message\":\"Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.\",\"status\":\""
+  }
+ ]
+}

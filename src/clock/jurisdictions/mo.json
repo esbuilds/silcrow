@@ -1,0 +1,176 @@
+{
+  "id": "mo",
+  "name": "Missouri",
+  "law": "Missouri Sunshine Law, RSMo 610.010 to 610.200",
+  "clock": {
+    "count": 3,
+    "unit": "business",
+    "words": "three",
+    "unitWords": "business days",
+    "citation": "RSMo 610.023.3",
+    "kind": "fixed",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "RSMo 610.023.3",
+    "note": "The statute counts the third business day \"following the date the request is received by the custodian of records.\" It has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. The statute does not define \"business day\"; this table treats weekends and the 9.010 holidays as closed, which is an interpretation a clerk should confirm."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "RSMo 610.023.3",
+    "conditions": "\"This period for document production may exceed three days for reasonable cause.\" The custodian must give a detailed explanation of the cause for further delay and the earliest date and time the record will be available. No day count is set.",
+    "notice": "Detailed explanation of the cause for further delay, and the place and earliest time and date the record will be available for inspection."
+  },
+  "holidays": {
+    "citation": "RSMo 9.010; Missouri Office of Administration State Holidays (2026 and 2027)",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1,
+        "observed": {
+          "saturday": 0,
+          "sunday": 1
+        }
+      },
+      {
+        "name": "Lincoln's Birthday",
+        "month": 2,
+        "day": 12
+      },
+      {
+        "name": "Truman Day",
+        "month": 5,
+        "day": 8
+      },
+      {
+        "name": "Juneteenth",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr.'s Birthday",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Washington's Birthday",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Columbus Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "Missouri state holidays",
+    "note": "RSMo 9.010 gives the statutory days, and a Sunday holiday moves to the Monday. The official calendar also moves Saturday holidays to the Friday before (Truman Day, Juneteenth and Christmas in 2027, and Independence Day in 2026), so the table uses Saturday -1. The day after Thanksgiving, November 27, 2026, is not in the statute; the official calendar lists it under Executive Order 26-22. A city, county or school district can be open, so it is a business day here. That gives the earlier deadline. An office that does close can enter it as a closure. The official calendar lists 2024 and 2025 nowhere on the current page, so this table covers 2026 and 2027 only. Good Friday and Election Day are not state closures; state offices stay open, so they are business days."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "RSMo 610.023.3",
+      "quote": "Each request for access to a public record shall be acted upon as soon as possible, but in no event later than the end of the third business day following the date the request is received by the custodian of records of a public governmental body.",
+      "urls": [
+        "https://revisor.mo.gov/main/OneSection.aspx?section=610.023"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:31:41.341Z",
+        "results": [
+          {
+            "url": "https://revisor.mo.gov/main/OneSection.aspx?section=610.023",
+            "found": true,
+            "sha256": "296383b61da3c46dd9064db80958e0cc4bf7bec36ac41856ce91bacb1a492991"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "RSMo 9.010",
+      "quote": "The first day of January, the third Monday of January, the twelfth day of February, the third Monday in February, the eighth day of May, the last Monday in May, the nineteenth day of June, the fourth day of July, the first Monday in September, the second Monday in October, the eleventh day of November, the fourth Thursday in November, and the twenty-fifth of December, are declared and established public holidays; and when any of such holidays falls upon Sunday, the Monday next following shall be considered the holiday.",
+      "urls": [
+        "https://revisor.mo.gov/main/OneSection.aspx?section=9.010"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:31:41.341Z",
+        "results": [
+          {
+            "url": "https://revisor.mo.gov/main/OneSection.aspx?section=9.010",
+            "found": true,
+            "sha256": "ad41cb8550014c46f6c282631bae28bd2d8a22c07d6143c6c11e7ad5db8b1f9e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "Missouri Office of Administration, State Holidays (2026 and 2027)",
+      "quote": "2026 New Year's Day Thursday, January 1 Martin Luther King, Jr.’s Birthday Monday, January 19 Lincoln's Birthday Thursday, February 12",
+      "urls": [
+        "https://oa.mo.gov/commissioner/state-holidays"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:31:41.341Z",
+        "results": [
+          {
+            "url": "https://oa.mo.gov/commissioner/state-holidays",
+            "found": true,
+            "sha256": "dd6ad583162a1ac7a7c3a5869d53563f57f31aff9b77c963bef3f52883209ed3"
+          }
+        ]
+      }
+    }
+  ]
+}

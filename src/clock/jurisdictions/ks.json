@@ -1,0 +1,246 @@
+{
+  "id": "ks",
+  "name": "Kansas",
+  "law": "Kansas Open Records Act, K.S.A. 45-215 to 45-223",
+  "clock": {
+    "count": 3,
+    "unit": "business",
+    "words": "three",
+    "unitWords": "business days",
+    "citation": "K.S.A. 45-218(d)",
+    "kind": "fixed",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "K.S.A. 45-218(d)",
+    "note": "The statute counts the third business day \"following the date that the request is received.\" It has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. K.S.A. 45-217(b) defines a business day as any day other than a Saturday, Sunday or a day designated as a holiday by Congress, by the legislature or governor, or by the respective political subdivision. This table skips weekends and the Kansas executive-branch closures, less two a local body can work through. A day the local body itself designates as a holiday can be entered as a closure."
+  },
+  "holidays": {
+    "citation": "K.S.A. 35-107(a); Kansas Department of Administration, Holidays for State of Kansas Executive Branch Employees (2024 to 2027)",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth Nat'l. Independence Day",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "Kansas state holidays",
+    "note": "K.S.A. 35-107(a) lists ten legal public holidays, including Presidents' Day, Columbus Day and Veterans' Day. The Department of Administration's calendar closes state executive-branch offices on a different set: it drops Presidents' Day and Columbus Day (both are business days here) and adds Juneteenth, the day after Thanksgiving, and Christmas Eve in 2026. The table follows the calendar, less two days. The day after Thanksgiving and Christmas Eve are not in K.S.A. 35-107, and a city, county or school district can be open, so they are business days here, which gives the earlier deadline. K.S.A. 45-217(b) also excludes a holiday the governor designates, and we couldn't confirm whether the calendar's two extra days are that. A Saturday holiday moves to the Friday before and a Sunday holiday to the Monday after, as the calendar shows for Juneteenth and Independence Day in 2026 and 2027, and for Christmas and New Year's Day in 2027. The 2027 calendar lists Christmas observed on Friday, December 24. Good Friday and Election Day are not state closures. Discretionary days are not counted."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "K.S.A. 45-218(d)",
+    "conditions": "\"If access to the public record is not granted immediately, the custodian shall give a detailed explanation of the cause for further delay and the place and earliest time and date that the record will be available for inspection.\" The statute sets no day count.",
+    "notice": "A detailed explanation of the cause for further delay, and the place and earliest time and date the record will be available for inspection."
+  },
+  "events": [
+    {
+      "kind": "delay notice",
+      "words": "detailed explanation of the cause for further delay",
+      "citation": "K.S.A. 45-218(d)",
+      "rule": "delay"
+    }
+  ],
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "K.S.A. 45-218(d)",
+      "quote": "Each request for access to a public record shall be acted upon as soon as possible, but not later than the end of the third business day following the date that the request is received.",
+      "urls": [
+        "https://www.ksrevisor.gov/statutes/chapters/ch45/045_002_0018.html",
+        "https://www.kslegislature.gov/b2025_26/laws/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.ksrevisor.gov/statutes/chapters/ch45/045_002_0018.html",
+            "found": true,
+            "sha256": "09771a98728233c5c34dad01b3cdea4e6504dcd960ea0aa84cd74f90f3a0d201"
+          },
+          {
+            "url": "https://www.kslegislature.gov/b2025_26/laws/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k/",
+            "found": true,
+            "sha256": "4573c5b482e1924d033897437a3068d99a85ffaf4e9c4c1fa65ec039d669ee78"
+          }
+        ]
+      }
+    },
+    {
+      "id": "delay",
+      "citation": "K.S.A. 45-218(d)",
+      "quote": "If access to the public record is not granted immediately, the custodian shall give a detailed explanation of the cause for further delay and the place and earliest time and date that the record will be available for inspection.",
+      "urls": [
+        "https://www.ksrevisor.gov/statutes/chapters/ch45/045_002_0018.html",
+        "https://www.kslegislature.gov/b2025_26/laws/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k/"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.ksrevisor.gov/statutes/chapters/ch45/045_002_0018.html",
+            "found": true,
+            "sha256": "09771a98728233c5c34dad01b3cdea4e6504dcd960ea0aa84cd74f90f3a0d201"
+          },
+          {
+            "url": "https://www.kslegislature.gov/b2025_26/laws/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k/",
+            "found": true,
+            "sha256": "4573c5b482e1924d033897437a3068d99a85ffaf4e9c4c1fa65ec039d669ee78"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "K.S.A. 35-107(a)",
+      "quote": "On and after January 1, 2006, the following days are declared to be legal public holidays and are to be observed as such: New Year's Day, January 1; Martin Luther King, Jr. Day, the third Monday in January; President's Day, the third Monday in February; Memorial Day, the last Monday in May; Independence Day, July 4; Labor Day, the first Monday in September; Columbus Day, the second Monday in October; Veterans' Day, the eleventh day in November; Thanksgiving Day, the fourth Thursday in November; Christmas Day, December 25.",
+      "urls": [
+        "https://ksrevisor.gov/statutes/chapters/ch35/035_001_0007.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://ksrevisor.gov/statutes/chapters/ch35/035_001_0007.html",
+            "found": true,
+            "sha256": "972c5a73316206a756e604b48bdf54aa8ab88ed709969207f7a29072a7554980"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2024",
+      "citation": "Kansas Department of Administration, Holidays for 2024",
+      "quote": "Holiday Day Date New Year's Day Monday January 1, 2024 Martin Luther King, Jr. Day Monday January 15, 2024",
+      "urls": [
+        "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees/holidays-for-2024"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees/holidays-for-2024",
+            "found": true,
+            "sha256": "1513fee12d5d2fe4e57667e28353372c9e8b48e0309a86fe82a6d43a567f752e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2025",
+      "citation": "Kansas Department of Administration, Holidays for 2025",
+      "quote": "Holiday Day Date New Year's Day Wednesday January 1, 2025 Martin Luther King, Jr. Day Monday January 20, 2025",
+      "urls": [
+        "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees/holidays-for-2025"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees/holidays-for-2025",
+            "found": true,
+            "sha256": "eba4a2eea627a2e15d5353f79645de5361ea59d0e980bd83eb8f41fa037a3211"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2026",
+      "citation": "Kansas Department of Administration, Holidays for 2026",
+      "quote": "Holiday Day Date New Year's Day Thursday January 1, 2026 Martin Luther King, Jr. Day Monday January 19, 2026 Memorial Day Monday May 25, 2026",
+      "urls": [
+        "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees/holidays-for-2026"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees/holidays-for-2026",
+            "found": true,
+            "sha256": "762d8399a5b85d1297d20df5a37c0f93252cb5d2c6307f0844d2b1f1169cb6b7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2027",
+      "citation": "Kansas Department of Administration, Holidays for 2027",
+      "quote": "Holiday Day Date New Year's Day Friday January 1, 2027 Martin Luther King, Jr. Day Monday January 18, 2027 Memorial Day Monday May 31, 2027",
+      "urls": [
+        "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees/holidays-for-2027"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://admin.ks.gov/offices/personnel-services/agency-information/holidays-for-state-of-kansas-executive-branch-employees/holidays-for-2027",
+            "found": true,
+            "sha256": "0bfd2a7687fddc9ee698dbac8f798376114b8928e3440ded2c427868f7e59a59"
+          }
+        ]
+      }
+    }
+  ]
+}

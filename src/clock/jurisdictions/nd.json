@@ -1,0 +1,61 @@
+{
+  "id": "nd",
+  "name": "North Dakota",
+  "law": "Open Records and Meetings law, N.D.C.C. 44-04-18",
+  "clock": {
+    "count": null,
+    "unit": "none",
+    "words": "unreasonably delayed",
+    "unitWords": "",
+    "citation": "N.D.C.C. 44-04-18(8)",
+    "requires": "produce"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "N.D.C.C. 44-04-18(1), (8)",
+    "note": "The statute sets no number of days and no receipt rule. Subsection 1 requires access during reasonable office hours, and subsection 8 makes an unreasonable delay a violation. There is no due date to compute."
+  },
+  "holidays": {
+    "citation": "Not used: the clock is unit none, so no due date is computed.",
+    "fixed": [],
+    "nth": [],
+    "easter": [],
+    "observed": {
+      "saturday": 0,
+      "sunday": 0
+    },
+    "published": [],
+    "words": "North Dakota state holidays",
+    "note": "Unused for this state: no business-day count applies."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "N.D.C.C. 44-04-18",
+    "conditions": "No fixed extension; the statute sets no outer date.",
+    "notice": ""
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "N.D.C.C. 44-04-18(8)",
+      "quote": "This section is violated when a person's right to review or receive a copy of a record that is not exempt or confidential is denied or unreasonably delayed or when a fee is charged in excess of the amount authorized in subsections 2 and 3.",
+      "urls": [
+        "https://ndlegis.gov/cencode/t44c04.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://ndlegis.gov/cencode/t44c04.pdf",
+            "found": true,
+            "sha256": "06966c5dc6adf0d07f67f3d80e0704fb84c61c0936a0a03989d80f0088f2b61e"
+          }
+        ]
+      }
+    }
+  ]
+}

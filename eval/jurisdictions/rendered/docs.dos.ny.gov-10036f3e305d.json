@@ -1,0 +1,9 @@
+{
+ "url": "https://docs.dos.ny.gov/coog/ftext/F19879.pdf",
+ "fetchedAt": "2026-12-17T15:38:27.238Z",
+ "savedBy": "Fetched by a script with Node's own user agent, because the site drops a connection that claims to be a browser, as verify.mjs does. Only the two passages about counting days are kept; htmlSha256 is the whole PDF.",
+ "status": 200,
+ "htmlSha256": "d239bb22e563963b0e68c65de090d5ee01ff6fc447e0eae6968316627628721a",
+ "textSha256": "7826e6b928c0e9d918bc3c65a10239da8219126520cab5be78cd1c554360fc5d",
+ "text": "You submitted FOIL #1 and FOIL #2 at 9:01 AM on Friday, January 17, 2025. The District acknowledged receipt on Monday, January 27, 2025. You express concern that this response was provided beyond the statutory five business day requirement. As the request was received during business hours on January 17, that counts as the first business day, making Thursday, January 23, the fifth business day. The District's response timeframe was therefore in our view several days late and as such inconsistent with FOIL. June 20, 2025 Page 12 of 16 The January 27 acknowledgement stated that it would provide or deny access within twenty business day or would provide a date certain and reason for the delay. Twenty business days elapsed on February 26, 2025.\n[...]\nFOIL requires that appeal determinations be made within ten business days. Business days do not include weekends or legal holidays but do include days when a school district is on break."
+}

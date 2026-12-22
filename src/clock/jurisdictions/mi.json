@@ -1,0 +1,221 @@
+{
+  "id": "mi",
+  "name": "Michigan",
+  "law": "Freedom of Information Act, MCL 15.231 to 15.246",
+  "clock": {
+    "count": 5,
+    "unit": "business",
+    "words": "5",
+    "unitWords": "business days",
+    "citation": "MCL 15.235(2)",
+    "kind": "fixed",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "MCL 15.235(1)",
+    "note": "A request sent by fax or email is not received by the FOIA coordinator until one business day after it was sent, and a request that lands in the spam or junk folder counts from the day the public body first becomes aware of it (MCL 15.235(1)). The clock here counts from the date the request was received, with no added day, which is the earlier deadline. Add one business day to the due date for any emailed or faxed request. The statute has no after-hours or closed-day rule. The statute does not define \"business day\" (MCL 15.232 has no such definition), so the holiday table follows the state's official closure calendar, less four State closures a local body can work through."
+  },
+  "extension": {
+    "count": 10,
+    "unit": "business",
+    "citation": "MCL 15.235(2)(d)",
+    "conditions": "A written notice issued within the five business days that extends, for not more than 10 business days, the period in which the public body must respond. Only one notice of extension is allowed per request.",
+    "notice": "Written notice of extension, issued within the five business days, for not more than 10 business days."
+  },
+  "holidays": {
+    "citation": "MCL 435.101(1); State of Michigan State Holidays, michigan.gov (calendar dates for 2025 and 2026)",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Dr. Martin Luther King, Jr. Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Presidents' Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "Michigan state office holidays",
+    "note": "MCL 435.101(1) lists public holidays for banking, bills and courts, and it includes Lincoln's Birthday (February 12) and Columbus Day, among others. The table here follows the days state government offices close, as the State Holidays page on michigan.gov lists them, less four. The State closes on the day after Thanksgiving, Christmas Eve, New Year's Eve and General Election Day (even years), but MCL 435.101 names none of them and a city, county or school district can be open, so they are business days here, which gives the earlier deadline. An office that does close on one of those days can enter it as a closure. Lincoln's Birthday (February 12) and Columbus Day (second Monday in October) are legal holidays under MCL 435.101 but state offices stay open on them, so they count as business days, which gives the earlier deadline. The page gives no 2027 dates, so 2027 deadlines rest on the same rules and are not checked against an official list."
+  },
+  "exemptions": null,
+  "events": [
+    {
+      "kind": "deemed denial",
+      "words": "Failure to respond is a final denial when it was willful and intentional, or when the request was labeled as a FOIA request in the way the statute describes.",
+      "citation": "MCL 15.235(3)",
+      "rule": "deemed"
+    }
+  ],
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "MCL 15.235(2)",
+      "quote": "a public body shall, subject to subsection (10), respond to a request for a public record within 5 business days after the public body receives the request",
+      "urls": [
+        "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-15-235"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-15-235",
+            "found": true,
+            "sha256": "76e3c6589532ef26c04d51567bcf560bd7ed799b5734e1b52a475762c7f9249c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "receipt",
+      "citation": "MCL 15.235(1)",
+      "quote": "A written request made by facsimile, electronic mail, or other electronic transmission is not received by a public body's FOIA coordinator until 1 business day after the electronic transmission is made.",
+      "urls": [
+        "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-15-235"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-15-235",
+            "found": true,
+            "sha256": "76e3c6589532ef26c04d51567bcf560bd7ed799b5734e1b52a475762c7f9249c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "MCL 15.235(2)(d)",
+      "quote": "Issuing a notice extending for not more than 10 business days the period during which the public body shall respond to the request.",
+      "urls": [
+        "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-15-235"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-15-235",
+            "found": true,
+            "sha256": "76e3c6589532ef26c04d51567bcf560bd7ed799b5734e1b52a475762c7f9249c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deemed",
+      "citation": "MCL 15.235(3)",
+      "quote": "Failure to respond to a request under subsection (2) constitutes a public body's final determination to deny the request if either of the following applies",
+      "urls": [
+        "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-15-235"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-15-235",
+            "found": true,
+            "sha256": "76e3c6589532ef26c04d51567bcf560bd7ed799b5734e1b52a475762c7f9249c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "MCL 435.101(1)",
+      "quote": "The following days are considered and treated as the first day of the week, commonly called Sunday, and as public holidays or half-holidays:",
+      "urls": [
+        "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-435-101"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-435-101",
+            "found": true,
+            "sha256": "b144dcb617ff9de6f629be4cc94eef07fa376713813e15364e26c58754450a1e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "State of Michigan State Holidays, calendar dates for 2026",
+      "quote": "The calendar dates for 2026 are: January 1 January 19 February 16 May 25 June 19 July 3 September 7 November 3 November 11 November 26 and 27 December 24 and 25 December 31",
+      "urls": [
+        "https://www.michigan.gov/som/government/state-holidays"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.michigan.gov/som/government/state-holidays",
+            "found": true,
+            "sha256": "e26741fae76c10b56dd395c7369e5aa91cf233b2cbcbf0204dd970331e561163"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ok",
+  "name": "Oklahoma",
+  "law": "Oklahoma Open Records Act, 51 O.S. 24A.1 et seq.",
+  "clock": {
+    "count": null,
+    "unit": "none",
+    "words": "prompt, reasonable access",
+    "unitWords": "",
+    "citation": "51 O.S. 24A.5(6)",
+    "requires": "produce"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "51 O.S. 24A.5(6)",
+    "note": "The statute sets no number of days and no receipt rule. The sentence after the quoted clock allows delay only for the time needed to prepare the documents and to avoid excessive disruption of the body's essential functions; that tolling is not modeled."
+  },
+  "holidays": {
+    "citation": "Not used: the clock is unit none, so no due date is computed.",
+    "fixed": [],
+    "nth": [],
+    "easter": [],
+    "observed": {
+      "saturday": 0,
+      "sunday": 0
+    },
+    "published": [],
+    "words": "Oklahoma state holidays",
+    "note": "Unused for this state: no business-day count applies."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "51 O.S. 24A.5(6)",
+    "conditions": "No fixed extension; delay is limited to the time needed to prepare the records and avoid excessive disruption.",
+    "notice": ""
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "51 O.S. 24A.5(6)",
+      "quote": "A public body must provide prompt, reasonable access to its records but may establish reasonable procedures which protect the integrity and organization of its records and to prevent excessive disruptions of its essential functions.",
+      "urls": [
+        "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os51.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os51.pdf",
+            "found": true,
+            "sha256": "a04b2c967db99a254e6df337c178632dcdf04c58467f9922bc7c374a5908f0a2"
+          }
+        ]
+      }
+    }
+  ]
+}

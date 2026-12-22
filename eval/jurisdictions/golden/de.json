@@ -1,0 +1,12 @@
+{
+  "id": "de",
+  "rule": "29 Del. C. 10003(h)(1): \"within 15 business days after the receipt thereof\". Counted by hand from the Division of Human Resources calendars (eval/jurisdictions/calendars/de.json); day of receipt is day zero, and weekends and the listed days are skipped.",
+  "cases": [
+    { "received": "2026-01-16", "due": "2026-02-09", "why": "Fri receipt; MLK Day (Mon Jan 19) skipped, so Jan 20 is day one; 15th business day is Mon Feb 9" },
+    { "received": "2026-03-07", "due": "2026-03-27", "why": "Saturday receipt counts from the date received, not moved; Mon Mar 9 is day one, no holiday in the count" },
+    { "received": "2026-04-02", "due": "2026-04-24", "why": "Thu receipt; Good Friday (Apr 3) is a state holiday on the 2026 calendar and is skipped, so Mon Apr 6 is day one" },
+    { "received": "2026-10-30", "due": "2026-11-24", "why": "Election Day (Tue Nov 3) and Veterans Day (Wed Nov 11) skipped; Return Day (Thu Nov 5) counts, as it is a holiday only in Sussex County after noon (501(a)(13)); Thanksgiving week is not in the count" },
+    { "received": "2026-12-18", "due": "2027-01-12", "why": "Christmas (Fri Dec 25) and New Year's Day 2027 (Fri Jan 1) skipped, so Mon Dec 21 is day one and Jan 4 is day nine" },
+    { "received": "2027-07-02", "due": "2027-07-26", "why": "Independence Day falls on Sunday and is observed Monday Jul 5 on the 2027 calendar, so Tue Jul 6 is day one" }
+  ]
+}

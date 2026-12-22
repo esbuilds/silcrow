@@ -1,0 +1,229 @@
+{
+  "set": "heldout",
+  "project": "PWIT2",
+  "note": "The rest lists and REST call counts were measured on a live site. The graph and keyword lists are the recorded live run of 2026-11-14, and graphCalls is modeled from the corpus (eval/rest/world.mjs, modelGraphCalls).",
+  "calls": {
+    "rest": 64,
+    "restBulk": 32,
+    "graphModeled": 18,
+    "lookup": 3
+  },
+  "ms": {
+    "rest": 4111,
+    "restBulk": 2990
+  },
+  "requests": [
+    {
+      "requestId": "H1",
+      "workItems": 10,
+      "graph": [
+        "P101",
+        "P107",
+        "P302",
+        "P305",
+        "P702",
+        "P701",
+        "P104",
+        "P301",
+        "P304",
+        "P404",
+        "P704",
+        "P703"
+      ],
+      "keyword": [
+        "P701",
+        "P705"
+      ],
+      "rest": [
+        "P702",
+        "P701",
+        "P703",
+        "P704",
+        "P404",
+        "P302",
+        "P305",
+        "P101",
+        "P107",
+        "P301",
+        "P304",
+        "P104"
+      ],
+      "restCalls": {
+        "jql": 1,
+        "remotelink": 10,
+        "pages": 12,
+        "total": 23
+      },
+      "restHttp": {
+        "POST /rest/api/3/search/jql": 1,
+        "GET /rest/api/3/issue/{key}/remotelink": 10,
+        "GET /wiki/api/v2/pages/{id}": 12
+      },
+      "restRetries": 0,
+      "restMs": 1570,
+      "restLinks": {
+        "explicit": 0,
+        "mentionedIn": 12
+      },
+      "restCoverage": {
+        "workItems": 10,
+        "unreadable": [],
+        "unresolvedLinks": 0,
+        "outOfWindow": 0,
+        "notSearched": []
+      },
+      "bulk": {
+        "rest": [
+          "P702",
+          "P701",
+          "P703",
+          "P704",
+          "P404",
+          "P302",
+          "P305",
+          "P301",
+          "P304",
+          "P101",
+          "P107",
+          "P104"
+        ],
+        "restCalls": {
+          "jql": 1,
+          "remotelink": 10,
+          "pages": 1,
+          "total": 12
+        },
+        "restHttp": {
+          "POST /rest/api/3/search/jql": 1,
+          "GET /rest/api/3/issue/{key}/remotelink": 10,
+          "GET /wiki/api/v2/pages": 1
+        },
+        "restRetries": 0,
+        "restMs": 1227,
+        "notSearched": []
+      },
+      "graphCalls": 6
+    },
+    {
+      "requestId": "H2",
+      "workItems": 17,
+      "graph": [
+        "P302",
+        "P305",
+        "P501",
+        "P502",
+        "P505",
+        "P504",
+        "P802",
+        "P801",
+        "P301",
+        "P304",
+        "P303",
+        "P503",
+        "P804",
+        "P803",
+        "F09",
+        "P401",
+        "P402",
+        "P403",
+        "P205",
+        "P206",
+        "P404",
+        "F03"
+      ],
+      "keyword": [
+        "other:Search record REC-2, 2026-11-14 18:37:51",
+        "P801"
+      ],
+      "rest": [
+        "F03",
+        "P804",
+        "P803",
+        "P404",
+        "P403",
+        "P802",
+        "P801",
+        "P401",
+        "P402",
+        "P501",
+        "P206",
+        "P205",
+        "P503",
+        "P504",
+        "F09",
+        "P303",
+        "P502",
+        "P505",
+        "P302",
+        "P305",
+        "P301",
+        "P304"
+      ],
+      "restCalls": {
+        "jql": 2,
+        "remotelink": 17,
+        "pages": 22,
+        "total": 41
+      },
+      "restHttp": {
+        "POST /rest/api/3/search/jql": 2,
+        "GET /rest/api/3/issue/{key}/remotelink": 17,
+        "GET /wiki/api/v2/pages/{id}": 22
+      },
+      "restRetries": 0,
+      "restMs": 2541,
+      "restLinks": {
+        "explicit": 2,
+        "mentionedIn": 22
+      },
+      "restCoverage": {
+        "workItems": 17,
+        "unreadable": [],
+        "unresolvedLinks": 0,
+        "outOfWindow": 0,
+        "notSearched": []
+      },
+      "bulk": {
+        "rest": [
+          "F03",
+          "P804",
+          "P803",
+          "P802",
+          "P801",
+          "P403",
+          "P404",
+          "P206",
+          "P205",
+          "P401",
+          "P402",
+          "P501",
+          "F09",
+          "P504",
+          "P503",
+          "P502",
+          "P505",
+          "P303",
+          "P302",
+          "P305",
+          "P301",
+          "P304"
+        ],
+        "restCalls": {
+          "jql": 2,
+          "remotelink": 17,
+          "pages": 1,
+          "total": 20
+        },
+        "restHttp": {
+          "POST /rest/api/3/search/jql": 2,
+          "GET /rest/api/3/issue/{key}/remotelink": 17,
+          "GET /wiki/api/v2/pages": 1
+        },
+        "restRetries": 0,
+        "restMs": 1763,
+        "notSearched": []
+      },
+      "graphCalls": 12
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": "nh",
+  "name": "New Hampshire",
+  "law": "Right-to-Know Law, RSA 91-A",
+  "clock": {
+    "count": 5,
+    "unit": "business",
+    "words": "5",
+    "unitWords": "business days",
+    "kind": "fixed",
+    "citation": "RSA 91-A:4, IV(b)",
+    "requires": "decide-and-notify"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "RSA 91-A:4, IV(a) and (b)",
+    "note": "A record that is immediately available must be made available on request (IV(a)). Otherwise, within 5 business days of the request, the body makes the record available, denies the request, or gives a written statement of the time reasonably necessary and the reason for the delay (IV(b)). The statute has no after-hours or closed-day rule, so the clock counts from the date of the request, which gives the earlier deadline."
+  },
+  "holidays": {
+    "citation": "RSA 288:1; Department of Administrative Services, Division of Personnel memoranda FY26-01 and FY27-01 (holidays for calendar years 2026 and 2027)",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans' Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr. Civil Rights Day",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Washington's Birthday (President's Day)",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "New Hampshire state holidays",
+    "note": "RSA 91-A does not define a business day. This table is the executive branch's closure list from the Division of Personnel's 2026 and 2027 memoranda: a Saturday holiday is observed the Friday before and a Sunday holiday the Monday after, less one day. The memoranda close state offices the day after Thanksgiving, but RSA 288:1 doesn't name it and a city, county or school district can be open, so it is a business day here. That gives the earlier deadline. An office that does close can enter it as a closure. RSA 288:1 also names Columbus Day and the biennial election day as legal holidays, but the memoranda say state offices stay open on Columbus Day and Juneteenth, and election day is not on the list, so those count as business days. That gives the earlier deadline. A town or school district with a different closure list enters its extra closed days."
+  },
+  "extension": null,
+  "events": [
+    {
+      "kind": "delay notice",
+      "words": "a written statement of the time reasonably necessary to decide, with the reason for the delay, within the same 5 business days",
+      "citation": "RSA 91-A:4, IV(b)(3)",
+      "rule": "clock"
+    }
+  ],
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "RSA 91-A:4, IV(b)",
+      "quote": "If a public body or agency is unable to make a governmental record available for immediate inspection and copying the public body or agency shall, within 5 business days of a request: (1) Make such record available; (2) Deny the request; or (3) Provide a written statement of the time reasonably necessary to determine whether the request shall be granted or denied and the reason for the delay",
+      "urls": [
+        "https://www.gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:32:09.345Z",
+        "results": [
+          {
+            "url": "https://www.gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm",
+            "found": true,
+            "sha256": "62cfa9f5d5a15342c15c09a61b318d0de157fe6f94f57c383a70b825bd74b6a6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "RSA 288:1",
+      "quote": "January 1; the third Monday in January, known as Martin Luther King, Jr. Civil Rights Day; the third Monday in February, known as Washington's Birthday;",
+      "urls": [
+        "https://www.gc.nh.gov/rsa/html/XXV/288/288-1.htm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:32:09.345Z",
+        "results": [
+          {
+            "url": "https://www.gc.nh.gov/rsa/html/XXV/288/288-1.htm",
+            "found": true,
+            "sha256": "d5436929fb6e048886379a8bdc7043460d19939ccac547c9fb3419476dab920f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2026",
+      "citation": "Division of Personnel Memorandum FY26-01, Holidays for Calendar Year 2026",
+      "quote": "The following days will be holidays for State Employees during Calendar Year 2026",
+      "urls": [
+        "https://mm.nh.gov/files/uploads/employeeportal/documents/holiday-calendar-2026-sonh.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:32:09.345Z",
+        "results": [
+          {
+            "url": "https://mm.nh.gov/files/uploads/employeeportal/documents/holiday-calendar-2026-sonh.pdf",
+            "found": true,
+            "sha256": "d23a4338a819ff862a0a6b17ada060c1a4d830f6d400ec61a297392b43ce59ea"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2026-open",
+      "citation": "Division of Personnel Memorandum FY26-01",
+      "quote": "The following days are NOT paid holidays for State employees. State offices will remain open:",
+      "urls": [
+        "https://mm.nh.gov/files/uploads/employeeportal/documents/holiday-calendar-2026-sonh.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:32:09.345Z",
+        "results": [
+          {
+            "url": "https://mm.nh.gov/files/uploads/employeeportal/documents/holiday-calendar-2026-sonh.pdf",
+            "found": true,
+            "sha256": "d23a4338a819ff862a0a6b17ada060c1a4d830f6d400ec61a297392b43ce59ea"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2027",
+      "citation": "Division of Personnel Memorandum FY27-01, Holidays for Calendar Year 2027",
+      "quote": "The following days will be holidays for State Employees during Calendar Year 2027",
+      "urls": [
+        "https://www.employeeportal.nh.gov/sites/g/files/ehbemt1076/files/media/media_document/sonh-2027-holiday-calendar.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:32:09.345Z",
+        "results": [
+          {
+            "url": "https://www.employeeportal.nh.gov/sites/g/files/ehbemt1076/files/media/media_document/sonh-2027-holiday-calendar.pdf",
+            "found": true,
+            "sha256": "d6458a711746c9401bfe93d1b4fd63034d3b7367f76f04af0a3afac1a63221f6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar-2027-open",
+      "citation": "Division of Personnel Memorandum FY27-01",
+      "quote": "The following days are NOT paid holidays for State employees. State offices will remain open:",
+      "urls": [
+        "https://www.employeeportal.nh.gov/sites/g/files/ehbemt1076/files/media/media_document/sonh-2027-holiday-calendar.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:32:09.345Z",
+        "results": [
+          {
+            "url": "https://www.employeeportal.nh.gov/sites/g/files/ehbemt1076/files/media/media_document/sonh-2027-holiday-calendar.pdf",
+            "found": true,
+            "sha256": "d6458a711746c9401bfe93d1b4fd63034d3b7367f76f04af0a3afac1a63221f6"
+          }
+        ]
+      }
+    }
+  ]
+}

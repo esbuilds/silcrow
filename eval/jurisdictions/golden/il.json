@@ -1,0 +1,15 @@
+{
+  "id": "il",
+  "rule": "5 ILCS 140/3(d): \"within 5 business days after its receipt of the request\". Counted by hand from the State of Illinois closure list (eval/jurisdictions/calendars/il.json), less the days in its openForLocalBodies; the day of receipt is day zero, and the statute gives no closed-day roll-forward.",
+  "cases": [
+    { "received": "2026-02-09", "due": "2026-02-18", "why": "Mon receipt; Lincoln's Birthday (Thu Feb 12) and Presidents' Day (Mon Feb 16) are closed; Wed Feb 18 is day five" },
+    { "received": "2026-11-24", "due": "2026-12-02", "why": "Tue receipt; Thanksgiving (Thu Nov 26) is closed; the day after (Fri Nov 27) is a State closure that a local body can work through, so it counts as day two; Wed Dec 2 is day five" },
+    { "received": "2026-04-01", "due": "2026-04-08", "why": "Wed receipt; Good Friday (Apr 3) is a legal holiday under 630/17 but is not on the state closure list, so it counts as day two" },
+    { "received": "2026-10-30", "due": "2026-11-06", "why": "Fri receipt; General Election Day (Tue Nov 3) is a State closure that a local body can work through, so it counts as day two; Fri Nov 6 is day five" },
+    { "received": "2026-10-09", "due": "2026-10-19", "why": "Fri receipt; Columbus Day (Mon Oct 12) is closed and skipped; Mon Oct 19 is day five" },
+    { "received": "2027-02-11", "due": "2027-02-22", "why": "Thu receipt; Lincoln's Birthday (Fri Feb 12, 2027) and Presidents' Day (Mon Feb 15, 2027) are closed; Mon Feb 22 is day five" }
+  ],
+  "extended": [
+    { "received": "2026-02-09", "due": "2026-02-25", "why": "Mon receipt; original due Wed Feb 18; a 5-business-day extension under 3(e) adds Feb 19 through Feb 25" }
+  ]
+}

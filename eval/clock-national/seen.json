@@ -1,0 +1,17 @@
+{
+  "what": "OOR dockets seen before labeling. They're development rows, never in the blind set (PROTOCOL.md, Exclusions). Checked against perplexity-full.csv, perplexity-compact.csv and chatgpt-clocks.csv on 2026-12-15: none of them quotes a 2026 OOR docket. ChatGPT's replays file isn't on disk yet. It gets checked before labeling, and any 2026 docket it names is added here. OOR Final Determination file ids quoted in the reports' text (from the coordinator, 2026-12-15, before labeling) are in fileIds; label.mjs skips a docket whose Final Determination is one of them.",
+  "dockets": {
+    "2026-2166": "read while choosing the source"
+  },
+  "fileIds": {
+    "173819": "ChatGPT report (Whitehall, 2024); also in ChatGPT replays file",
+    "266048": "ChatGPT report (Delaware County, AP 2025-3756); also in ChatGPT replays file",
+    "181080": "ChatGPT report (the extension fixture, 2024); also in ChatGPT replays file",
+    "252873": "ChatGPT report (received 2026-01-13, due 2026-01-21, across MLK Day); also in ChatGPT replays file",
+    "243030": "ChatGPT report; also in ChatGPT replays file",
+    "222628": "Perplexity report",
+    "229318": "Perplexity report",
+    "162347": "ChatGPT replays file (silcrow-replays.csv), amendment 2",
+    "163057": "ChatGPT replays file (silcrow-replays.csv), amendment 2"
+  }
+}

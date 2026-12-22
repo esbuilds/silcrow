@@ -1,0 +1,234 @@
+{
+  "id": "vt",
+  "name": "Vermont",
+  "law": "Public Records Act, 1 V.S.A. 315 to 320",
+  "clock": {
+    "count": 3,
+    "unit": "business",
+    "words": "three",
+    "unitWords": "business days",
+    "citation": "1 V.S.A. 318(a)(1)(A)",
+    "requires": "produce",
+    "kind": "fixed"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "1 V.S.A. 318(a)(1)(A)",
+    "note": "The three business days run from receipt of the request. The statute has no after-hours or closed-day rule, so the clock counts from the date received. That gives the earlier deadline. Within the period the custodian must produce the record or deny it in writing, or give written notice of an extension under 318(a)(5)."
+  },
+  "holidays": {
+    "citation": "1 V.S.A. 371",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth",
+        "month": 6,
+        "day": 19,
+        "from": 2027
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans' Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr.'s Birthday",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Presidents' Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Town Meeting Day",
+        "month": 3,
+        "weekday": 2,
+        "n": 1
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Indigenous Peoples' Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "note": "1 V.S.A. 371(a) lists the legal holidays, and 371(b) moves one that falls on a Saturday to the preceding Friday and one that falls on a Sunday to the following Monday. The Vermont Department of Human Resources publishes the State Holiday Schedule, and the table follows it. Bennington Battle Day (August 16) is a legal holiday under 371(a)(8) but is not on the State Holiday Schedule, so state offices are treated as open and it counts as a business day. That gives the earlier deadline. Juneteenth on Friday, June 19, 2026 is in the statute and on the FY2026 schedule, but the schedule marks it observed only for some bargaining units (not for non-management or exempt employees), so the table leaves it out for 2026 and counts it as a business day. That gives the earlier deadline. Juneteenth is in the table from 2027, when the schedule lists it for every unit. The 2027 schedule lists Friday, December 31, 2027 for the New Year's Day observed in 2028; it is in the 2027 calendar file, as in the Pennsylvania file.",
+    "words": "Vermont state holidays"
+  },
+  "extension": {
+    "count": 10,
+    "unit": "business",
+    "citation": "1 V.S.A. 318(a)(5)",
+    "conditions": "Unusual circumstances, meaning the need to search for records at field facilities or other establishments, the need to collect and examine a voluminous amount of separate records in a single request, or the need for consultation with other agency components or the Attorney General, to the extent reasonably necessary to proper processing of the request.",
+    "notice": "Written notice to the requester setting out the reasons for the extension and the date on which a determination is expected to be dispatched. The date may not be more than ten business days from receipt of the request."
+  },
+  "exemptions": null,
+  "events": [
+    {
+      "kind": "appeal determination",
+      "words": "five business days after the receipt of the appeal",
+      "citation": "1 V.S.A. 318(c)(1)",
+      "rule": "appeal"
+    }
+  ],
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "1 V.S.A. 318(a)(1)",
+      "quote": "As used in this section, “promptly” means immediately, with little or no delay, and, unless otherwise provided in this section, not more than three business days: (A) from receipt of a request under this subchapter; or (B) in the case of a reversal on appeal by a head of the agency pursuant to subsection (c) of this section, from the date of the determination on appeal.",
+      "urls": [
+        "https://legislature.vermont.gov/statutes/section/01/005/00318"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.vermont.gov/statutes/section/01/005/00318",
+            "found": true,
+            "sha256": "fa84ec1e7a621f5dbed0f75ab476944b295d6bdddf02a83a9887888c9ef84c7e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "1 V.S.A. 318(a)(5)",
+      "quote": "In unusual circumstances as herein specified, the time limits prescribed in this section may be extended by written notice to the person making the request setting forth the reasons for the extension and the date on which a determination is expected to be dispatched. No such notice shall specify a date that would result in an extension for more than ten business days from receipt of the request or, in the case of a reversal on appeal by a head of the agency pursuant to subsection (c) of this section, from the date of the determination on appeal.",
+      "urls": [
+        "https://legislature.vermont.gov/statutes/section/01/005/00318"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.vermont.gov/statutes/section/01/005/00318",
+            "found": true,
+            "sha256": "fa84ec1e7a621f5dbed0f75ab476944b295d6bdddf02a83a9887888c9ef84c7e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "appeal",
+      "citation": "1 V.S.A. 318(c)(1)",
+      "quote": "The head of the agency shall make a written determination on an appeal within five business days after the receipt of the appeal.",
+      "urls": [
+        "https://legislature.vermont.gov/statutes/section/01/005/00318"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.vermont.gov/statutes/section/01/005/00318",
+            "found": true,
+            "sha256": "fa84ec1e7a621f5dbed0f75ab476944b295d6bdddf02a83a9887888c9ef84c7e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "1 V.S.A. 371(a)",
+      "quote": "(a) The following shall be legal holidays:",
+      "urls": [
+        "https://legislature.vermont.gov/statutes/section/01/007/00371"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.vermont.gov/statutes/section/01/007/00371",
+            "found": true,
+            "sha256": "e1ed877dd800c93c2018a1efff17c62d96b2e40c98f9f71e7ae84189d890cb63"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-observed",
+      "citation": "1 V.S.A. 371(b)",
+      "quote": "(b) All State departments, agencies, and offices shall observe any legal holiday that falls on a Saturday on the preceding Friday and any legal holiday that falls on a Sunday on the following Monday;",
+      "urls": [
+        "https://legislature.vermont.gov/statutes/section/01/007/00371"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://legislature.vermont.gov/statutes/section/01/007/00371",
+            "found": true,
+            "sha256": "e1ed877dd800c93c2018a1efff17c62d96b2e40c98f9f71e7ae84189d890cb63"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "citation": "Vermont Department of Human Resources, State Holiday Schedule, effective July 1, 2026 to June 30, 2028",
+      "quote": "State Holiday Schedule",
+      "urls": [
+        "https://humanresources.vermont.gov/benefits-wellness/holiday-schedule"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://humanresources.vermont.gov/benefits-wellness/holiday-schedule",
+            "found": true,
+            "sha256": "9c8694a4b4e891ffc24d966d6ebb7e15712daeddf3eb344a207fec0018155a0b"
+          }
+        ]
+      }
+    }
+  ]
+}

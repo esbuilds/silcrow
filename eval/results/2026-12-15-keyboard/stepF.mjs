@@ -1,0 +1,30 @@
+import { open, focused, SITE, tabTo, log } from './kb.mjs';
+const key = process.argv[2];
+const { ctx, page } = await open();
+const top = async () => { await page.evaluate(() => { document.activeElement?.blur(); window.scrollTo(0, 0); }); };
+const text = () => page.locator('[data-testid="issue-view-ecosystem.forge.issue-panel"]').innerText().catch(() => '');
+const out = { key };
+try {
+  await page.goto(SITE + '/browse/' + key);
+  await page.waitForTimeout(16000);
+  await top();
+  await tabTo(page, f => f.inPanel && f.name === 'Searched' && !f.disabled, { max: 900, label: 'lead: Searched' });
+  await page.keyboard.press('Enter');
+  await page.waitForTimeout(10000);
+  const f0 = await focused(page); log({ step: 'lead Searched: focus after the action', at: f0, lost: !f0 });
+  out.readyText = (await text()).match(/(Ready to respond|Not ready to respond)[^\n]*/)?.[0];
+  await top();
+  await tabTo(page, f => f.inPanel && /-attest-role$/.test(f.id), { max: 900, label: 'Your role, for the search declaration' });
+  await page.keyboard.press('Meta+A');
+  await page.keyboard.type('Records clerk');
+  await page.waitForTimeout(1500);
+  await tabTo(page, f => f.inPanel && f.tag === 'input' && !f.id, { max: 3, label: 'declaration checkbox' });
+  await page.keyboard.press('Space');
+  await page.waitForTimeout(2000);
+  out.send = await tabTo(page, f => f.inPanel && f.name === 'Send response and resolve' && !f.disabled, { max: 4, label: 'Send response and resolve, enabled (not pressed)' });
+  await page.screenshot({ path: '<profile-dir>/' + key + '-F.png' });
+  out.ok = true;
+} catch (e) { out.error = e.message; await page.screenshot({ path: '<profile-dir>/' + key + '-F-fail.png' }); }
+log({ step: 'summary F', ...out });
+console.log(JSON.stringify(out));
+await ctx.close();

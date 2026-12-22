@@ -1,0 +1,283 @@
+{
+  "id": "ny",
+  "name": "New York",
+  "law": "Freedom of Information Law, Public Officers Law 84 to 90",
+  "clock": {
+    "count": 5,
+    "unit": "business",
+    "words": "five",
+    "unitWords": "business days",
+    "kind": "fixed",
+    "citation": "Public Officers Law 89(3)(a)",
+    "requires": "acknowledge"
+  },
+  "receipt": {
+    "afterHoursNextDay": true,
+    "closedDayMovesDayZero": true,
+    "receiptIsDayOne": true,
+    "citation": "Committee on Open Government, FOIL-AO-17063 and FOIL-AO-19879",
+    "note": "The day a request arrives counts as the first business day, so the fifth comes four business days later. A request that arrives after business hours, on a weekend or on a holiday counts from the next business day. The Committee on Open Government, which gives advice on this law, has counted this way. The law itself doesn't say whether the day of receipt counts, so the clock takes the earlier date. By the fifth business day the agency must give the record, deny the request in writing, or acknowledge it with an approximate date. The law sets no number of days for that date, so none is counted here."
+  },
+  "holidays": {
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Veterans' Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Washington's Birthday",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Columbus Day",
+        "month": 10,
+        "weekday": 1,
+        "n": 2
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": 0,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "New York legal holidays, except Lincoln's Birthday, Martin Luther King, Jr. Day and Election Day",
+    "citation": "New York State Department of Civil Service, Calendar of Legal Holidays (General Construction Law)",
+    "note": "New York lists Martin Luther King, Jr. Day, Lincoln's Birthday and Election Day as legal holidays. The clock counts all three as business days, because an office can be open on them, so the date can be early. An office that was closed on one of them can enter it as a closure."
+  },
+  "events": [
+    {
+      "kind": "later date",
+      "words": "If the agency decides to grant the request but can't within twenty business days of its acknowledgment, it says why in writing and gives a date certain within a reasonable period.",
+      "citation": "Public Officers Law 89(3)(a)",
+      "rule": "later"
+    },
+    {
+      "kind": "missed deadline",
+      "words": "Failure by an agency to conform to subdivision three is a denial, which the requester can appeal.",
+      "citation": "Public Officers Law 89(4)(a)",
+      "rule": "missed"
+    }
+  ],
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Public Officers Law 89(3)(a)",
+      "quote": "within five business days of the receipt of a written request for a record reasonably described, shall make such record available to the person requesting it, deny such request in writing or furnish a written acknowledgement of the receipt of such request and a statement of the approximate date, which shall be reasonable under the circumstances of the request, when such request will be granted or denied",
+      "urls": [
+        "https://www.nysenate.gov/legislation/laws/PBO/89"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T15:41:10.496Z",
+        "results": [
+          {
+            "url": "https://www.nysenate.gov/legislation/laws/PBO/89",
+            "found": true,
+            "sha256": "d1043fa5a2584d2388eb2d4409a68af392db4ea5e616fbbb06165305be02d963",
+            "rendered": "2026-12-17T15:33:01.000Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "receipt",
+      "citation": "Committee on Open Government, FOIL-AO-17063 (March 21, 2008)",
+      "quote": "If a request is received, for example, at 4 p.m., in my view, the next business day should be considered the first business day of receipt. On the other hand, if a request is received at 10 a.m., that day should be considered the first business day.",
+      "urls": [
+        "https://docsopengovernment.dos.ny.gov/coog/ftext/f17063.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T15:41:10.496Z",
+        "results": [
+          {
+            "url": "https://docsopengovernment.dos.ny.gov/coog/ftext/f17063.html",
+            "found": true,
+            "sha256": "1480f7766af54d4664e77666bac9a5bb1af9629dc3c228b562b3f65772a1cf0b",
+            "rendered": "2026-12-17T15:38:26.096Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "receiptCount",
+      "citation": "Committee on Open Government, FOIL-AO-19879 (June 20, 2025)",
+      "quote": "As the request was received during business hours on January 17, that counts as the first business day, making Thursday, January 23, the fifth business day.",
+      "urls": [
+        "https://docs.dos.ny.gov/coog/ftext/F19879.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T15:41:10.496Z",
+        "results": [
+          {
+            "url": "https://docs.dos.ny.gov/coog/ftext/F19879.pdf",
+            "found": true,
+            "sha256": "d239bb22e563963b0e68c65de090d5ee01ff6fc447e0eae6968316627628721a",
+            "rendered": "2026-12-17T15:38:27.238Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "Committee on Open Government, FOIL-AO-19879 (June 20, 2025)",
+      "quote": "Business days do not include weekends or legal holidays",
+      "urls": [
+        "https://docs.dos.ny.gov/coog/ftext/F19879.pdf"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T15:41:10.496Z",
+        "results": [
+          {
+            "url": "https://docs.dos.ny.gov/coog/ftext/F19879.pdf",
+            "found": true,
+            "sha256": "d239bb22e563963b0e68c65de090d5ee01ff6fc447e0eae6968316627628721a",
+            "rendered": "2026-12-17T15:38:27.238Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidayList",
+      "citation": "Department of Civil Service, Calendars of Legal Holidays, 2024 to 2027",
+      "quote": "Legal holidays listed are those contained in New York State's General Construction Law.",
+      "urls": [
+        "https://www.cs.ny.gov/attendance_leave/2024_legal_holidays.cfm",
+        "https://www.cs.ny.gov/attendance_leave/2025_legal_holidays.cfm",
+        "https://www.cs.ny.gov/attendance_leave/2026_legal_holidays.cfm",
+        "https://www.cs.ny.gov/attendance_leave/2027_legal_holidays.cfm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T15:41:10.496Z",
+        "results": [
+          {
+            "url": "https://www.cs.ny.gov/attendance_leave/2024_legal_holidays.cfm",
+            "found": true,
+            "sha256": "bfa11ff77fadf03901f07d6309767769c37a30dd1f68df921f802224e931198e"
+          },
+          {
+            "url": "https://www.cs.ny.gov/attendance_leave/2025_legal_holidays.cfm",
+            "found": true,
+            "sha256": "1bf211d827b3bbfae6219ee1617a937e7ced11fdd2ed8fd644092cd7268ad8d8"
+          },
+          {
+            "url": "https://www.cs.ny.gov/attendance_leave/2026_legal_holidays.cfm",
+            "found": true,
+            "sha256": "d7d045d13fb18f634cd03431b765273184e73d0c06f6b809705ef648dade79cc"
+          },
+          {
+            "url": "https://www.cs.ny.gov/attendance_leave/2027_legal_holidays.cfm",
+            "found": true,
+            "sha256": "4496fecbaf09788ed2b4dced908257e347c1763561c8bc59bf443861006e00ff"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sunday",
+      "citation": "Department of Civil Service, 2027 Calendar of Legal Holidays, note (c)",
+      "quote": "when a holiday falls on a Sunday it is observed on the following Monday",
+      "urls": [
+        "https://www.cs.ny.gov/attendance_leave/2027_legal_holidays.cfm"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T15:41:10.496Z",
+        "results": [
+          {
+            "url": "https://www.cs.ny.gov/attendance_leave/2027_legal_holidays.cfm",
+            "found": true,
+            "sha256": "4496fecbaf09788ed2b4dced908257e347c1763561c8bc59bf443861006e00ff"
+          }
+        ]
+      }
+    },
+    {
+      "id": "later",
+      "citation": "Public Officers Law 89(3)(a)",
+      "quote": "if circumstances prevent disclosure to the person requesting the record or records within twenty business days from the date of the acknowledgement of the receipt of the request, the agency shall state, in writing, both the reason for the inability to grant the request within twenty business days and a date certain within a reasonable period, depending on the circumstances, when the request will be granted in whole or in part",
+      "urls": [
+        "https://www.nysenate.gov/legislation/laws/PBO/89"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T15:41:10.496Z",
+        "results": [
+          {
+            "url": "https://www.nysenate.gov/legislation/laws/PBO/89",
+            "found": true,
+            "sha256": "d1043fa5a2584d2388eb2d4409a68af392db4ea5e616fbbb06165305be02d963",
+            "rendered": "2026-12-17T15:33:01.000Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "missed",
+      "citation": "Public Officers Law 89(4)(a)",
+      "quote": "Failure by an agency to conform to the provisions of subdivision three of this section shall constitute a denial.",
+      "urls": [
+        "https://www.nysenate.gov/legislation/laws/PBO/89"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T15:41:10.496Z",
+        "results": [
+          {
+            "url": "https://www.nysenate.gov/legislation/laws/PBO/89",
+            "found": true,
+            "sha256": "d1043fa5a2584d2388eb2d4409a68af392db4ea5e616fbbb06165305be02d963",
+            "rendered": "2026-12-17T15:33:01.000Z"
+          }
+        ]
+      }
+    }
+  ]
+}

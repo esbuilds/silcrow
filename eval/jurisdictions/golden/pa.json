@@ -1,0 +1,16 @@
+{
+  "id": "pa",
+  "rule": "65 P.S. 67.901: \"The time for response shall not exceed five business days from the date the written request is received\". Counted by hand from the Commonwealth closure calendar (eval/jurisdictions/calendars/pa.json), less the days in its openForLocalBodies; day of receipt is day zero.",
+  "cases": [
+    { "received": "2026-11-20", "due": "2026-11-30", "why": "Fri receipt; Thanksgiving (Nov 26) skipped; the day after (Nov 27) is a State closure that a local body can work through, so it counts as day four; Mon Nov 30 is day five" },
+    { "received": "2026-12-21", "due": "2026-12-29", "why": "Christmas (Fri Dec 25) skipped" },
+    { "received": "2027-06-16", "due": "2027-06-24", "why": "Juneteenth falls on Saturday, offices closed Fri Jun 18" },
+    { "received": "2026-07-02", "due": "2026-07-10", "why": "Independence Day falls on Saturday, offices closed Fri Jul 3" },
+    { "received": "2026-04-01", "due": "2026-04-08", "why": "Good Friday (Apr 3) is a legal holiday but state offices are open, so it counts" },
+    { "received": "2026-03-07", "due": "2026-03-13", "why": "Saturday receipt counts from the date received: Monday is day one" },
+    { "received": "2026-03-09", "afterHours": true, "due": "2026-03-16", "why": "no after-hours rule in the statute: same date as a daytime receipt" }
+  ],
+  "extended": [
+    { "received": "2026-12-21", "due": "2027-01-28", "why": "67.902(b)(2): 30 days following the five business days, from Dec 29" }
+  ]
+}

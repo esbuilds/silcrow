@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- No network: this policy blocks every fetch, image, font and form post. Everything runs in this file. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check the files from a Silcrow response</title>
+<style>
+  body { font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 52rem; margin: 2rem auto; padding: 0 1rem; color: #172b4d; }
+  h1 { font-size: 1.5rem; margin-bottom: .25rem; }
+  label { font-weight: 600; display: block; margin: 1.25rem 0 .4rem; }
+  textarea { width: 100%; min-height: 12rem; font: 14px/1.4 ui-monospace, Menlo, Consolas, monospace; box-sizing: border-box; padding: .5rem; }
+  #drop { border: 2px dashed #8590a2; border-radius: 6px; padding: 1.25rem; text-align: center; }
+  #drop.over { background: #e9f2ff; border-color: #0c66e4; }
+  button { font: inherit; padding: .4rem 1rem; margin-top: 1rem; }
+  table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+  th, td { text-align: left; border-bottom: 1px solid #dcdfe4; padding: .4rem .5rem; vertical-align: top; }
+  code { font: 13px ui-monospace, Menlo, Consolas, monospace; word-break: break-all; }
+  .ok { color: #216e4e; font-weight: 600; }
+  .bad { color: #ae2e24; font-weight: 600; }
+  .note { color: #44546f; font-size: .9rem; }
+  #summary { font-weight: 600; margin-top: 1.25rem; }
+</style>
+</head>
+<body>
+<h1>Check the files from a Silcrow response</h1>
+<p class="note">This page runs only in your browser. It sends nothing anywhere: the files and the letter never leave this computer. You can save it and open it with no internet connection. The method is in <code>docs/HASH-SPEC.md</code>.</p>
+
+<label for="letter">1. Paste the agency's letter (the whole response comment)</label>
+<textarea id="letter" placeholder="Paste the letter here. The lines that matter look like: - Title (attached as &quot;REC-1 - Title.html&quot;, SHA-256 1a2b3c4d5e6f7a8b)"></textarea>
+
+<label for="files">2. Add the files you downloaded from the request</label>
+<div id="drop">Drop the files here, or <input type="file" id="files" multiple></div>
+
+<button id="check" type="button">Check</button>
+
+<p id="summary" role="status" aria-live="polite"></p>
+<div id="out"></div>
+
+<script id="core">
+// Pure functions: no DOM, no network. test/hash-vectors.test.js runs this same block under Node.
+// The letter names each released file as: (attached as "NAME"[, where it came from], SHA-256 <first 16 hex>)
+function parseLetter(text) {
+  const files = [];
+  const re = /\(attached as "([^"]+)"[^()\n]*?, SHA-256 ([0-9a-f]{16})\)/g;
+  let m;
+  while ((m = re.exec(text))) files.push({ name: m[1], prefix: m[2] });
+  const s = text.match(/Search record ([0-9a-f]{64})\b/);
+  return { files, searchRecord: s ? s[1] : null };
+}
+
+// entries: from parseLetter. got: [{ name, sha256 }] for the files the requester added. One row per letter entry,
+// then one per added file the letter doesn't name. A file matches an entry by hash prefix; the name is reported too,
+// since browsers rename repeat downloads ("name (1).html").
+function compare(entries, got) {
+  const used = new Set();
+  const rows = entries.map(e => {
+    const byHash = got.find((g, i) => !used.has(i) && g.sha256.startsWith(e.prefix));
+    if (byHash) { used.add(got.indexOf(byHash)); return { name: e.name, prefix: e.prefix, file: byHash.name, sha256: byHash.sha256, result: byHash.name === e.name ? 'match' : 'match, different file name' }; }
+    const byName = got.findIndex((g, i) => !used.has(i) && g.name === e.name);
+    if (byName >= 0) { used.add(byName); return { name: e.name, prefix: e.prefix, file: got[byName].name, sha256: got[byName].sha256, result: 'DOES NOT MATCH' }; }
+    return { name: e.name, prefix: e.prefix, file: null, sha256: null, result: 'not added' };
+  });
+  got.forEach((g, i) => { if (!used.has(i)) rows.push({ name: null, prefix: null, file: g.name, sha256: g.sha256, result: 'not named in the letter' }); });
+  return rows;
+}
+</script>
+<script>
+const $ = id => document.getElementById(id);
+let picked = [];
+const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+function add(list) { picked = picked.concat([...list]); $('drop').firstChild.textContent = `${picked.length} file${picked.length === 1 ? '' : 's'} added. Drop more, or `; }
+$('files').addEventListener('change', e => add(e.target.files));
+$('drop').addEventListener('dragover', e => { e.preventDefault(); $('drop').classList.add('over'); });
+$('drop').addEventListener('dragleave', () => $('drop').classList.remove('over'));
+$('drop').addEventListener('drop', e => { e.preventDefault(); $('drop').classList.remove('over'); add(e.dataTransfer.files); });
+
+$('check').addEventListener('click', async () => {
+  if (!(window.crypto && crypto.subtle)) { $('summary').textContent = 'This browser has no SHA-256 here. Open the page from a file on your computer or over https, or use: shasum -a 256 <file>'; return; }
+  const letter = parseLetter($('letter').value);
+  const got = await Promise.all(picked.map(async f => ({ name: f.name, sha256: hex(await crypto.subtle.digest('SHA-256', await f.arrayBuffer())) })));
+  const rows = compare(letter.files, got);
+  const bad = rows.filter(r => r.result === 'DOES NOT MATCH');
+  const missing = rows.filter(r => r.result === 'not added');
+  const extra = rows.filter(r => r.result === 'not named in the letter');
+  $('summary').innerHTML = !letter.files.length
+    ? '<span class="bad">No file fingerprints found in the letter.</span> Paste the whole letter, including the lines that say "attached as".'
+    : bad.length ? `<span class="bad">${bad.length} file${bad.length === 1 ? ' does' : 's do'} not match the letter: ${bad.map(r => esc(r.name)).join(', ')}.</span>`
+    : `<span class="ok">${rows.length - missing.length - extra.length} of ${letter.files.length} ${letter.files.length === 1 ? 'file named in the letter matches' : 'files named in the letter match'}.</span>`
+      + (missing.length ? ` Not added yet: ${missing.map(r => esc(r.name)).join(', ')}.` : '')
+      + (extra.length ? ` Added but not named in the letter: ${extra.map(r => esc(r.file)).join(', ')}.` : '');
+  $('out').innerHTML = `<table><thead><tr><th>File named in the letter</th><th>Letter says</th><th>Your file</th><th>Result</th></tr></thead><tbody>${rows.map(r =>
+    `<tr><td>${r.name ? esc(r.name) : ''}</td><td><code>${r.prefix || ''}</code></td><td>${r.file ? `${esc(r.file)}<br><code>${r.sha256}</code>` : ''}</td><td class="${/^match/.test(r.result) ? 'ok' : 'bad'}">${r.result}</td></tr>`).join('')}</tbody></table>`
+    + (letter.searchRecord ? `<p>The letter's search record is <code>${letter.searchRecord}</code>. The agency's public log, which opens without signing in, shows the first 16 characters of it in this request's row: <code>${letter.searchRecord.slice(0, 16)}</code>. If that row shows different characters, the log has a different answer on record for this request than the letter you pasted.</p>` : '');
+});
+</script>
+</body>
+</html>

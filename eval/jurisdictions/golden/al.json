@@ -1,0 +1,12 @@
+{
+  "id": "al",
+  "rule": "Code of Ala. 36-12-44(a)(3): \"The public officer shall acknowledge a proper request within 10 business days of receiving the request.\" Counted by hand from the state holiday closures in Code of Ala. 1-3-8 (eval/jurisdictions/calendars/al.json), less the days in its openForLocalBodies; day of receipt is day zero, and the day received is not counted.",
+  "cases": [
+    { "received": "2026-03-02", "due": "2026-03-16", "why": "Monday receipt, no closure in the window: counts Mar 3 to Mar 16 as days 1 to 10" },
+    { "received": "2026-11-20", "due": "2026-12-07", "why": "Friday receipt; Thanksgiving (Thu Nov 26) skipped; Fri Nov 27 counts because the Friday after Thanksgiving is a Governor's designation only" },
+    { "received": "2026-06-18", "due": "2026-07-06", "why": "Juneteenth (Fri Jun 19) and Fourth of July observed (Fri Jul 3) skipped; due Monday Jul 6 as day 10" },
+    { "received": "2026-12-16", "due": "2026-12-31", "why": "Christmas (Fri Dec 25) skipped; due Thursday Dec 31 as day 10" },
+    { "received": "2026-11-09", "due": "2026-11-24", "why": "Veterans' Day (Wed Nov 11) skipped; due Tuesday Nov 24 as day 10" },
+    { "received": "2024-04-19", "due": "2024-05-03", "why": "Confederate Memorial Day (Mon Apr 22, 2024) is a State closure that a local body can work through, so it counts as day 1; due Friday May 3 as day 10" }
+  ]
+}

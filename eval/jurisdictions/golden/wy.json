@@ -1,0 +1,9 @@
+{
+  "id": "wy",
+  "rule": "W.S. 16-4-202(c)(iii): \"released not later than thirty (30) calendar days from the date of acknowledged receipt of the request\". Counted by hand in calendar days; the statute has no roll-forward, so a deadline on a weekend stays on that day. The date of acknowledged receipt is day zero.",
+  "cases": [
+    { "received": "2026-03-01", "due": "2026-03-31", "why": "Plain 30 calendar days" },
+    { "received": "2026-05-01", "due": "2026-05-31", "why": "Due date falls on a Sunday and stays there (no roll-forward)" },
+    { "received": "2026-12-21", "due": "2027-01-20", "why": "Crosses the year end; New Year's Day is not skipped" }
+  ]
+}

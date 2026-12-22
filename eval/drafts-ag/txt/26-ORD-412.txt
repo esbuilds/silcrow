@@ -1,0 +1,200 @@
+                                           26-ORD-412
+
+                                        September 9, 2026
+
+
+In re: Mathew Stine/University of Kentucky
+
+        Summary: The University of Kentucky (“the University”) did not
+        violate the Open Records Act (“the Act”) when it denied a request for
+        notes and preliminary drafts made exempt by KRS 61.878(1)(i) or when
+        it denied a request for records that did not precisely describe the public
+        records requested.
+
+                                    Open Records Decision
+
+       On June 15, 2026, Matthew Stine (“the Appellant”) submitted an eight-part
+request to the University for records related to its Office of State Archeology (“OSA”)
+and a specific archaeological site in Simpson County. 1 In response, the University
+granted the request, in part, by providing a redacted record. The University withheld
+all other non-communication records under KRS 61.878(1)(i) and (j) and quoted the
+language of those exemptions. The Univeristy denied the request for communications
+under KRS 61.872(6), stating that a search “for ‘any’ communication is unreasonably
+burdensome.” This appeal followed.
+
+
+
+
+1   Specifically, the Appellant sought (1) the “complete OSA file for” the archaeological site; (2)
+“records establishing the dates and authorship of each version” of the OSA file for the archaeological
+site; (3) communications between any OSA or University official and a named individual discussing
+the archaeological site; (4) records identifying specialists who were consulted about the archaeological
+site; (5) “internal OSA communications reflecting any question, concern, dissent, or disagreement
+regarding the adequacy or completeness of the investigation, characterization, or documentation of”
+the archaeological site; (6) communications between any OSA or University official and the Kentucky
+Heritage Council, the Kentucky Cabinet for Economic Development, the Office of the Governor,
+Simpson County, the City of Franklin, and a limited liability company, which references any of five
+keywords; (7) “records referencing [the Appellant] by name in connection with” the archaeological site;
+and (8) any other records that references the archaeological site but was not responsive to the other
+parts of the request.
+26-ORD-412
+Page 2
+
+
+
+       When a public agency denies a request under the Act, it must give “a brief
+explanation of how the exception applies to the record withheld.” KRS 61.880(1). The
+agency’s explanation must “provide particular and detailed information,” not merely
+a “limited and perfunctory response.” Edmondson v. Alig, 926 S.W.2d 856, 858 (Ky.
+1996). “The agency’s explanation must be detailed enough to permit [a reviewing]
+court to assess its claim and the opposing party to challenge it.” Ky. New Era, Inc. v.
+City of Hopkinsville, 415 S.W.3d 76, 81 (Ky. 2013); see also City of Fort Thomas v.
+Cincinnati Enquirer, 406 S.W.3d 842, 848–49 (Ky. 2013) (noting the agency’s “proof
+may and often will include an outline, catalogue, or index of responsive records and
+an affidavit by a qualified person describing the contents of withheld records and
+explaining why they were withheld”). Here, when citing KRS 61.878(1)(i) or (j), the
+University merely quoted the language of the applicable subsection without further
+explanation. An agency response that does “little more than recite the language of
+[the] exception” does not meet the requirements of KRS 61.880(1). See 19-ORD-191;
+05-ORD-179. Therefore, as to records for which the University merely quoted the
+language of KRS 61.878(1)(i) or (j) without further explanation, it violated the Act.
+
+      KRS 61.878(1)(j) exempts from inspection “[p]reliminary recommendations,
+and preliminary memoranda in which opinions are expressed or policies formulated
+or recommended.” This exception is distinct from KRS 61.878(1)(i), which exempts
+from inspection “[p]reliminary drafts, notes, correspondence with private individuals,
+other than correspondence which is intended to give notice of final action of a public
+agency.” The distinction is important because Kentucky courts have held
+“investigative materials that were once preliminary in nature lose their exempt
+status once they are adopted by the agency as part of its action.” Univ. of Ky. v.
+Courier–Journal & Louisville Times Co., 830 S.W.2d 373, 378 (Ky. 1992). But neither
+KRS 61.878(1)(i) nor (j) discusses preliminary “investigative materials.” Rather,
+KRS 61.878(1)(i) relates to preliminary drafts and notes, which by their very nature,
+are rejected when a final report is approved. In other words, a first draft is not
+“adopted” when a second draft is written, and so the first draft is always exempt
+under KRS 61.878(1)(i). See, e.g., 21-ORD-089 (holding the agency properly relied on
+KRS 61.878(1)(i) to deny inspection of the “first draft” of a report that was later
+adopted).
+
+       The same is true of “notes,” which include most interoffice emails and chat
+messages. See, e.g., 22-ORD-176 n.6; OAG 78-626. To the extent specific thoughts or
+beliefs contained within drafts and notes are “adopted,” they are adopted in whatever
+final document the agency produces from those drafts and notes. That final document
+represents the agency’s official action and is therefore subject to inspection. But the
+26-ORD-412
+Page 3
+
+
+
+initial and preliminary thoughts on what the final product should contain, which are
+expressed during the drafting process in emails, do not lose their preliminary status
+once the final end-product is produced. To do so would destroy the “full and frank
+discussion[s] between and among public employees and officials” as they “hammer[ ]
+out official action,” which is the very purpose of KRS 61.878(1)(i). 14-ORD-014.
+
+       On appeal, the University explains more fully its reliance on KRS 61.878(1)(i)
+and (j). According to the University, the “decision-making process at OSA involves:
+(1) field notes; (2) early drafts of documents; and (3) communications between various
+university officials.” The withheld “field notes” and internal “communications
+between various university officials” are “notes,” which retain their preliminary
+status and remain exempt even after the ultimate final action is taken.
+
+      Likewise, the preliminary drafts and other records that make up those drafts
+are exempt under KRS 61.878(1)(i). The Appellant alleges that the “site form” he
+seeks was “was completed” but was “subsequently altered.” The University denies
+this allegation, stating it has provided the Appellant with the final “site form” and
+explaining that any version of the record that previously existed is, necessarily, a
+“preliminary draft.” The Office agrees. See, e.g., 21-ORD-089 (holding the agency
+properly relied on KRS 61.878(1)(i) to deny inspection of the “first draft” of a report
+that was later adopted). Here, the University withheld the draft version of its final
+“site form,” but made the final version of that record available. Therefore, the
+University did not violate the Act when it withheld notes and preliminary draft under
+KRS 61.878(1)(i).
+
+      Next, the Office turns to the University’s reliance on KRS 61.872(6). In doing
+so, the Office notes that the University’s initial response stated only that a request
+seeking “any” communications would impose an unreasonable burden on it, without
+any explanation of that alleged burden. Although that initial response failed to
+adequately explain the application of KRS 61.872(6), on appeal, the University
+explains that the request would impose an unreasonable burden because it does not
+precisely describe the records sought.
+
+      When a person requests copies of public records under the Act, “[t]he public
+agency shall mail copies of the public records to a person . . . after he or she precisely
+describes the public records which are readily available within the public agency.”
+KRS 61.872(3)(b). A description is precise “if it describes the records in definite,
+specific, and unequivocal terms.” 98-ORD-17 (internal quotation marks omitted).
+This standard may not be met when a request does not “describe records by type,
+26-ORD-412
+Page 4
+
+
+
+origin, county, or any identifier other than relation to a subject.” 20-ORD-017
+(quoting 13-ORD-077). Requests for any and all records “related to a broad and ill-
+defined topic” generally fail to precisely describe the records. 22-ORD-182; see also
+21-ORD-034 (finding a request for any and all records relating to “change of duties,”
+“freedom of speech,” or “usage of signs” did not precisely describe the records); but see
+Univ. of Ky. v. Kernel Press, Inc., 620 S.W.3d 43, 48 n.2 (Ky. 2021) (holding a request
+was proper when it sought “all records detailing [the] resignation” of a specific
+employee). A request that does not precisely describe the records “places an
+unreasonable burden on the agency to produce often incalculable numbers of widely
+dispersed and ill-defined public records.” 99-ORD-14.
+
+       The University argues that part 6 of the Appellant’s request fails to precisely
+describe the records sought because it did not adequately identify whose
+communications he sought. That request sought communications between any OSA
+or University official with anyone belonging to one of five public agencies and one
+private entity. When considering whether a request for correspondence precisely
+describes the records sought, the Office has consistently found that requests seeking
+correspondence sent to or from named individuals, containing certain keywords, and
+for a limited period of time precisely describe the records sought. See, e.g., 23-ORD-
+006 (considering a request for all communications to or from 13 individuals for a
+three-year period, containing eight unique search terms). However, a “requester is
+required to describe the records he or she seeks so as to make locating them
+reasonably possible.” City of Fort Thomas, 406 S.W.3d at 855. Here, the Appellant
+has not identified individuals whose communications he seeks. Rather he seeks
+records between any OSA or University Official and any member of five public
+agencies and one private entity. The University cannot reasonably be expected to
+know every unnamed member of those six outside entities who might have
+communicated with any OSA of University official. Cf. 25-ORD-300 (finding the
+Kentucky State Police could not be charged with knowledge of the names and job
+functions of all members of an FBI task force). Given the broad scope of the request,
+the Appellant has not “precisely describe[d] the public records which are readily
+available within the public agency,” as is required by KRS 61.872(3)(b). Accordingly,
+the University did not violate the Act when it denied the Appellant’s request for
+communications.
+
+      A party aggrieved by this decision may appeal it by initiating an action in the
+appropriate circuit court under KRS 61.880(5) and KRS 61.882 within 30 days from
+the date of this decision. Under KRS 61.880(3), the Attorney General shall be notified
+of any action in circuit court, but shall not be named as a party in that action or in
+26-ORD-412
+Page 5
+
+
+
+any subsequent proceedings. The Attorney General will accept notice of the complaint
+emailed to OAGAppeals@ky.gov.
+
+
+
+                                      Russell Coleman
+                                      Attorney General
+
+
+                                      /s/ Zachary M. Zimmerer
+                                      Zachary M. Zimmerer
+                                      Assistant Attorney General
+
+
+#559
+
+
+Distributed to:
+
+Mathew Stine, Appellant
+Amy R. Spagnuolo, Principal Paralegal/Director of Open Records, Office of Legal
+Counsel, University of Kentucky
+William Thro, General Counsel
+

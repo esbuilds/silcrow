@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">How a records request moves through Silcrow</title>
+  <desc id="d">A requester files a request in the Jira Service Management portal. The Silcrow panel shows the five business day deadline and takes a scope. It searches the Teamwork Graph with seven queries run as the clerk, and runs a Confluence keyword search beside it. The clerk decides every record. A workflow validator blocks resolve until every record is decided. On send, the requester gets a letter and the released files in the portal, and a production log page is written in Confluence. A Rovo agent can only propose a scope and explain a path.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#44546f"/>
+    </marker>
+  </defs>
+  <rect width="860" height="470" fill="#ffffff"/>
+  <text x="24" y="32" font-size="18" font-weight="600" fill="#172b4d">How a records request moves through Silcrow</text>
+
+  <!-- row 1 -->
+  <rect x="24" y="56" width="180" height="76" rx="6" fill="#f1f2f4" stroke="#8590a2"/>
+  <text x="114" y="84" font-size="13" font-weight="600" fill="#172b4d" text-anchor="middle">Requester</text>
+  <text x="114" y="104" font-size="12" fill="#44546f" text-anchor="middle">files a request in the</text>
+  <text x="114" y="120" font-size="12" fill="#44546f" text-anchor="middle">JSM customer portal</text>
+
+  <rect x="250" y="56" width="250" height="76" rx="6" fill="#e9f2ff" stroke="#0c66e4"/>
+  <text x="375" y="80" font-size="13" font-weight="600" fill="#172b4d" text-anchor="middle">Silcrow panel (jira:issuePanel)</text>
+  <text x="375" y="100" font-size="12" fill="#44546f" text-anchor="middle">KRS 61.880(1) due date</text>
+  <text x="375" y="116" font-size="12" fill="#44546f" text-anchor="middle">scope: custodians, dates, phrase</text>
+
+  <rect x="560" y="56" width="276" height="76" rx="6" fill="#f1f2f4" stroke="#8590a2"/>
+  <text x="698" y="80" font-size="13" font-weight="600" fill="#172b4d" text-anchor="middle">Rovo agent (rovo:agent)</text>
+  <text x="698" y="100" font-size="12" fill="#44546f" text-anchor="middle">proposes a scope, explains a path</text>
+  <text x="698" y="116" font-size="12" fill="#44546f" text-anchor="middle">can't search, decide, send or set the clock</text>
+
+  <line x1="204" y1="94" x2="248" y2="94" stroke="#44546f" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="560" y1="94" x2="502" y2="94" stroke="#44546f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+
+  <!-- row 2 -->
+  <rect x="120" y="176" width="300" height="92" rx="6" fill="#e9f2ff" stroke="#0c66e4"/>
+  <text x="270" y="200" font-size="13" font-weight="600" fill="#172b4d" text-anchor="middle">Teamwork Graph, as the clerk</text>
+  <text x="270" y="220" font-size="12" fill="#44546f" text-anchor="middle">2 curated queries, 17 persisted Cypher queries</text>
+  <text x="270" y="236" font-size="12" fill="#44546f" text-anchor="middle">custodian, work item, linked page</text>
+  <text x="270" y="252" font-size="12" fill="#44546f" text-anchor="middle">api.asUser(), so her permissions apply</text>
+
+  <rect x="460" y="176" width="280" height="92" rx="6" fill="#f1f2f4" stroke="#8590a2"/>
+  <text x="600" y="200" font-size="13" font-weight="600" fill="#172b4d" text-anchor="middle">Confluence keyword search</text>
+  <text x="600" y="220" font-size="12" fill="#44546f" text-anchor="middle">the requester's phrase, run beside the graph</text>
+  <text x="600" y="236" font-size="12" fill="#44546f" text-anchor="middle">finds pages no work item links</text>
+
+  <line x1="330" y1="132" x2="290" y2="174" stroke="#44546f" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="420" y1="132" x2="560" y2="174" stroke="#44546f" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- row 3 -->
+  <rect x="180" y="308" width="500" height="60" rx="6" fill="#e9f2ff" stroke="#0c66e4"/>
+  <text x="430" y="332" font-size="13" font-weight="600" fill="#172b4d" text-anchor="middle">Every record, with the path that found it</text>
+  <text x="430" y="352" font-size="12" fill="#44546f" text-anchor="middle">the clerk decides each one: responsive or not, release or withhold, with reasons</text>
+
+  <line x1="270" y1="268" x2="350" y2="306" stroke="#44546f" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="600" y1="268" x2="520" y2="306" stroke="#44546f" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- row 4 -->
+  <rect x="24" y="398" width="250" height="56" rx="6" fill="#f1f2f4" stroke="#8590a2"/>
+  <text x="149" y="421" font-size="13" font-weight="600" fill="#172b4d" text-anchor="middle">Resolve gate (workflowValidator)</text>
+  <text x="149" y="440" font-size="12" fill="#44546f" text-anchor="middle">refuses while a record is undecided</text>
+
+  <rect x="305" y="398" width="250" height="56" rx="6" fill="#f1f2f4" stroke="#8590a2"/>
+  <text x="430" y="421" font-size="13" font-weight="600" fill="#172b4d" text-anchor="middle">Portal reply</text>
+  <text x="430" y="440" font-size="12" fill="#44546f" text-anchor="middle">letter and each released file</text>
+
+  <rect x="586" y="398" width="250" height="56" rx="6" fill="#f1f2f4" stroke="#8590a2"/>
+  <text x="711" y="421" font-size="13" font-weight="600" fill="#172b4d" text-anchor="middle">Production log page (Confluence)</text>
+  <text x="711" y="440" font-size="12" fill="#44546f" text-anchor="middle">queries, paths, decisions, hash</text>
+
+  <line x1="300" y1="368" x2="200" y2="396" stroke="#44546f" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="430" y1="368" x2="430" y2="396" stroke="#44546f" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="560" y1="368" x2="660" y2="396" stroke="#44546f" stroke-width="1.5" marker-end="url(#a)"/>
+</svg>

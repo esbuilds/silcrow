@@ -1,0 +1,14 @@
+{
+  "id": "ri",
+  "rule": "R.I. Gen. Laws 38-2-3(e): \"A public body receiving a request shall permit the inspection or copying within ten (10) business days after receiving a request.\" Counted by hand from the state holidays in R.I. Gen. Laws 25-1-1 as the Division of Human Resources calendars list them (eval/jurisdictions/calendars/ri.json), less the days in its openForLocalBodies; day of receipt is day zero.",
+  "cases": [
+    { "received": "2026-12-21", "due": "2027-01-06", "why": "Mon receipt; Christmas (Fri Dec 25) and New Year's Day (Fri Jan 1) skipped" },
+    { "received": "2026-06-18", "due": "2026-07-03", "why": "Juneteenth (Fri Jun 19) skipped; Independence Day falls on Saturday July 4 and state offices celebrate Monday July 6, so Friday July 3 is open" },
+    { "received": "2026-03-07", "due": "2026-03-20", "why": "Saturday receipt counts from the date received: Monday March 9 is day one" },
+    { "received": "2026-10-28", "due": "2026-11-13", "why": "Election Day (Tue Nov 3, 2026, an even year) and Veterans' Day (Wed Nov 11) skipped" },
+    { "received": "2026-07-02", "due": "2026-07-16", "why": "Thu receipt; Mon Jul 6 is a day off for state employees only, so it counts as day two; Thu Jul 16 is day ten" }
+  ],
+  "extended": [
+    { "received": "2026-03-02", "due": "2026-04-13", "why": "10 business days from Mar 2 is Mar 16; up to 20 more business days under 38-2-3(e) for good cause, to Apr 13" }
+  ]
+}

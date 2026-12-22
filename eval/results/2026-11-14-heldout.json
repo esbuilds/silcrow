@@ -1,0 +1,14 @@
+{
+  "set": "heldout",
+  "site": "one-atlas-gbse (seeded corpus)",
+  "note": "Run once, after the labeled run, with no retrieval changes in between. Reported as scored.",
+  "at": "2026-11-14T18:56:44.741Z",
+  "requests": [
+    { "requestId": "H1", "ms": 1043, "workItems": 10, "notSearched": [],
+      "graph": ["P101","P107","P302","P305","P702","P701","P104","P301","P304","P404","P704","P703"],
+      "keyword": ["P701","P705"], "keywordStatus": 200 },
+    { "requestId": "H2", "ms": 1409, "workItems": 15, "notSearched": [],
+      "graph": ["P302","P305","P501","P502","P505","P504","P802","P801","P301","P304","P303","P503","P804","P803","F09","P401","P402","P403","P205","P206","P404","F03"],
+      "keyword": ["other:Search record REC-2, 2026-11-14 18:37:51","P801"], "keywordStatus": 200 }
+  ]
+}

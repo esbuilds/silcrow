@@ -1,0 +1,296 @@
+{
+ "spec": "docs/HASH-SPEC.md",
+ "files": [
+  {
+   "about": "empty file",
+   "utf8": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "letterShows": "e3b0c44298fc1c14"
+  },
+  {
+   "about": "ASCII text",
+   "utf8": "abc",
+   "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+   "letterShows": "ba7816bf8f01cfea"
+  },
+  {
+   "about": "HTML as the app writes a released page",
+   "utf8": "<html><body><h1>Corridor retiming field notes</h1><p>Cycle length cut from 120 seconds to 90 seconds between 3rd and 9th.</p></body></html>",
+   "sha256": "aff50482fe7c5577647752fcefcc962440262c9dee377599789a7fbdea10d039",
+   "letterShows": "aff50482fe7c5577"
+  },
+  {
+   "about": "non-ASCII: curly apostrophe, accented letter, emoji (hashed as UTF-8 bytes)",
+   "utf8": "Owens’ café note 🚦",
+   "sha256": "024b3b81d65574fa67dfc98f5ddbf03f1377202a5389ebd49cc069855411b44c",
+   "letterShows": "024b3b81d65574fa"
+  },
+  {
+   "about": "line endings matter: CRLF",
+   "utf8": "line one\r\nline two\r\n",
+   "sha256": "6612d9c94c2da8d2544e1188348fc7baf717ffff1bacde51929a166404a41ffc",
+   "letterShows": "6612d9c94c2da8d2"
+  },
+  {
+   "about": "line endings matter: LF",
+   "utf8": "line one\nline two\n",
+   "sha256": "e9024f1a07d29d52ad3aa5e1a18e94db1f3a9fd32b89e39d47c472cd99071e13",
+   "letterShows": "e9024f1a07d29d52"
+  }
+ ],
+ "searchRecord": [
+  {
+   "about": "the five covered fields; delay absent, so it hashes as null",
+   "ledger": {
+    "requestKey": "REC-1",
+    "received": "2026-11-16",
+    "scope": {
+     "custodians": [
+      {
+       "name": "Cassi Owens",
+       "accountId": "u4"
+      }
+     ],
+     "from": "2026-09-01",
+     "to": "2027-02-28",
+     "keywordPhrase": "Main Street signal timing"
+    },
+    "records": {
+     "ari:cloud:confluence:c:page/1": {
+      "candidate": {
+       "title": "Corridor retiming field notes",
+       "pageId": "1"
+      },
+      "relevance": {
+       "responsive": true,
+       "note": "Field notes on the corridor"
+      },
+      "disclosure": {
+       "release": true
+      }
+     }
+    }
+   },
+   "canonical": "{\"delay\":null,\"received\":\"2026-11-16\",\"records\":{\"ari:cloud:confluence:c:page/1\":{\"candidate\":{\"pageId\":\"1\",\"title\":\"Corridor retiming field notes\"},\"disclosure\":{\"release\":true},\"relevance\":{\"note\":\"Field notes on the corridor\",\"responsive\":true}}},\"requestKey\":\"REC-1\",\"scope\":{\"custodians\":[{\"accountId\":\"u4\",\"name\":\"Cassi Owens\"}],\"from\":\"2026-09-01\",\"keywordPhrase\":\"Main Street signal timing\",\"to\":\"2027-02-28\"}}",
+   "sha256": "a27cf7029f6c072b38ff2e493f03ca3cb9bb5bd072546eb85b1fa6897f7d0b52"
+  },
+  {
+   "about": "fields outside the five are ignored (responded, runs, decidedAt)",
+   "ledger": {
+    "requestKey": "REC-1",
+    "received": "2026-11-16",
+    "scope": {
+     "custodians": [
+      {
+       "name": "Cassi Owens",
+       "accountId": "u4"
+      }
+     ],
+     "from": "2026-09-01",
+     "to": "2027-02-28",
+     "keywordPhrase": "Main Street signal timing"
+    },
+    "records": {
+     "ari:cloud:confluence:c:page/1": {
+      "candidate": {
+       "title": "Corridor retiming field notes",
+       "pageId": "1"
+      },
+      "relevance": {
+       "responsive": true,
+       "note": "Field notes on the corridor"
+      },
+      "disclosure": {
+       "release": true
+      }
+     }
+    },
+    "responded": {
+     "at": "2026-11-20T15:00:00Z"
+    },
+    "runs": [
+     {
+      "ms": 900
+     }
+    ],
+    "decidedAt": {
+     "x": 1
+    }
+   },
+   "canonical": "{\"delay\":null,\"received\":\"2026-11-16\",\"records\":{\"ari:cloud:confluence:c:page/1\":{\"candidate\":{\"pageId\":\"1\",\"title\":\"Corridor retiming field notes\"},\"disclosure\":{\"release\":true},\"relevance\":{\"note\":\"Field notes on the corridor\",\"responsive\":true}}},\"requestKey\":\"REC-1\",\"scope\":{\"custodians\":[{\"accountId\":\"u4\",\"name\":\"Cassi Owens\"}],\"from\":\"2026-09-01\",\"keywordPhrase\":\"Main Street signal timing\",\"to\":\"2027-02-28\"}}",
+   "sha256": "a27cf7029f6c072b38ff2e493f03ca3cb9bb5bd072546eb85b1fa6897f7d0b52"
+  },
+  {
+   "about": "key order in the input does not matter",
+   "ledger": {
+    "records": {
+     "ari:cloud:confluence:c:page/1": {
+      "candidate": {
+       "title": "Corridor retiming field notes",
+       "pageId": "1"
+      },
+      "relevance": {
+       "responsive": true,
+       "note": "Field notes on the corridor"
+      },
+      "disclosure": {
+       "release": true
+      }
+     }
+    },
+    "scope": {
+     "to": "2027-02-28",
+     "keywordPhrase": "Main Street signal timing",
+     "from": "2026-09-01",
+     "custodians": [
+      {
+       "accountId": "u4",
+       "name": "Cassi Owens"
+      }
+     ]
+    },
+    "received": "2026-11-16",
+    "requestKey": "REC-1"
+   },
+   "canonical": "{\"delay\":null,\"received\":\"2026-11-16\",\"records\":{\"ari:cloud:confluence:c:page/1\":{\"candidate\":{\"pageId\":\"1\",\"title\":\"Corridor retiming field notes\"},\"disclosure\":{\"release\":true},\"relevance\":{\"note\":\"Field notes on the corridor\",\"responsive\":true}}},\"requestKey\":\"REC-1\",\"scope\":{\"custodians\":[{\"accountId\":\"u4\",\"name\":\"Cassi Owens\"}],\"from\":\"2026-09-01\",\"keywordPhrase\":\"Main Street signal timing\",\"to\":\"2027-02-28\"}}",
+   "sha256": "a27cf7029f6c072b38ff2e493f03ca3cb9bb5bd072546eb85b1fa6897f7d0b52"
+  },
+  {
+   "about": "one character changed in a decision note gives a different hash",
+   "ledger": {
+    "requestKey": "REC-1",
+    "received": "2026-11-16",
+    "scope": {
+     "custodians": [
+      {
+       "name": "Cassi Owens",
+       "accountId": "u4"
+      }
+     ],
+     "from": "2026-09-01",
+     "to": "2027-02-28",
+     "keywordPhrase": "Main Street signal timing"
+    },
+    "records": {
+     "ari:cloud:confluence:c:page/1": {
+      "candidate": {
+       "title": "Corridor retiming field notes",
+       "pageId": "1"
+      },
+      "relevance": {
+       "responsive": true,
+       "note": "field notes on the corridor"
+      },
+      "disclosure": {
+       "release": true
+      }
+     }
+    }
+   },
+   "canonical": "{\"delay\":null,\"received\":\"2026-11-16\",\"records\":{\"ari:cloud:confluence:c:page/1\":{\"candidate\":{\"pageId\":\"1\",\"title\":\"Corridor retiming field notes\"},\"disclosure\":{\"release\":true},\"relevance\":{\"note\":\"field notes on the corridor\",\"responsive\":true}}},\"requestKey\":\"REC-1\",\"scope\":{\"custodians\":[{\"accountId\":\"u4\",\"name\":\"Cassi Owens\"}],\"from\":\"2026-09-01\",\"keywordPhrase\":\"Main Street signal timing\",\"to\":\"2027-02-28\"}}",
+   "sha256": "81e6ccb6c21563ef1ad63d82f083ae39990cc2e499c927a1a52a162dcec172b8"
+  },
+  {
+   "about": "a delay, numbers, booleans and non-ASCII keys sort by UTF-16 code units",
+   "ledger": {
+    "requestKey": "REC-1",
+    "received": "2026-11-16",
+    "scope": {
+     "custodians": [
+      {
+       "name": "Cassi Owens",
+       "accountId": "u4"
+      }
+     ],
+     "from": "2026-09-01",
+     "to": "2027-02-28",
+     "keywordPhrase": "Main Street signal timing",
+     "é": 1,
+     "z": 2,
+     "Z": 3
+    },
+    "records": {
+     "ari:cloud:confluence:c:page/1": {
+      "candidate": {
+       "title": "Corridor retiming field notes",
+       "pageId": "1"
+      },
+      "relevance": {
+       "responsive": true,
+       "note": "Field notes on the corridor"
+      },
+      "disclosure": {
+       "release": true
+      }
+     }
+    },
+    "delay": {
+     "explanation": "Records at the Annex — paper only",
+     "availableOn": "2026-12-01",
+     "days": 3,
+     "ok": true
+    }
+   },
+   "canonical": "{\"delay\":{\"availableOn\":\"2026-12-01\",\"days\":3,\"explanation\":\"Records at the Annex — paper only\",\"ok\":true},\"received\":\"2026-11-16\",\"records\":{\"ari:cloud:confluence:c:page/1\":{\"candidate\":{\"pageId\":\"1\",\"title\":\"Corridor retiming field notes\"},\"disclosure\":{\"release\":true},\"relevance\":{\"note\":\"Field notes on the corridor\",\"responsive\":true}}},\"requestKey\":\"REC-1\",\"scope\":{\"Z\":3,\"custodians\":[{\"accountId\":\"u4\",\"name\":\"Cassi Owens\"}],\"from\":\"2026-09-01\",\"keywordPhrase\":\"Main Street signal timing\",\"to\":\"2027-02-28\",\"z\":2,\"é\":1}}",
+   "sha256": "21effdfed8304026d0375f54cef4048276ee6677f58b0a8811165401dd0f1628"
+  }
+ ],
+ "letters": [
+  {
+   "about": "a letter with two released files, one with redactions, and its search record line",
+   "text": "City of Ashford, Kentucky, Public Works IT (fictional)\nResponse to open records request REC-1\n\nReleased records (2):\n- Corridor retiming field notes (attached as \"REC-1 - Corridor retiming field notes.html\", SHA-256 aff50482fe7c5577)\n- Signal complaint log (attached as \"REC-1 - Signal complaint log.txt\", a file handed over by Cassi Owens, SHA-256 024b3b81d65574fa). Released with redactions under KRS 61.878(1)(a), which covers: \"x\" How it applies: y\n\nSearch record a27cf7029f6c072b38ff2e493f03ca3cb9bb5bd072546eb85b1fa6897f7d0b52",
+   "parsed": {
+    "files": [
+     {
+      "name": "REC-1 - Corridor retiming field notes.html",
+      "prefix": "aff50482fe7c5577"
+     },
+     {
+      "name": "REC-1 - Signal complaint log.txt",
+      "prefix": "024b3b81d65574fa"
+     }
+    ],
+    "searchRecord": "a27cf7029f6c072b38ff2e493f03ca3cb9bb5bd072546eb85b1fa6897f7d0b52"
+   },
+   "compare": {
+    "got": [
+     {
+      "name": "REC-1 - Corridor retiming field notes (1).html",
+      "sha256": "aff50482fe7c5577647752fcefcc962440262c9dee377599789a7fbdea10d039"
+     },
+     {
+      "name": "REC-1 - Signal complaint log.txt",
+      "sha256": "6612d9c94c2da8d2544e1188348fc7baf717ffff1bacde51929a166404a41ffc"
+     },
+     {
+      "name": "other.pdf",
+      "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+     }
+    ],
+    "rows": [
+     {
+      "name": "REC-1 - Corridor retiming field notes.html",
+      "prefix": "aff50482fe7c5577",
+      "file": "REC-1 - Corridor retiming field notes (1).html",
+      "sha256": "aff50482fe7c5577647752fcefcc962440262c9dee377599789a7fbdea10d039",
+      "result": "match, different file name"
+     },
+     {
+      "name": "REC-1 - Signal complaint log.txt",
+      "prefix": "024b3b81d65574fa",
+      "file": "REC-1 - Signal complaint log.txt",
+      "sha256": "6612d9c94c2da8d2544e1188348fc7baf717ffff1bacde51929a166404a41ffc",
+      "result": "DOES NOT MATCH"
+     },
+     {
+      "name": null,
+      "prefix": null,
+      "file": "other.pdf",
+      "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "result": "not named in the letter"
+     }
+    ]
+   }
+  }
+ ]
+}

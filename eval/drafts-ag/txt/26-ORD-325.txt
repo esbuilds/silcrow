@@ -1,0 +1,130 @@
+                                          26-ORD-325
+
+                                          July 23, 2026
+
+
+In re: Daniel Woodie/Kentucky Transportation Cabinet
+
+       Summary: The Kentucky Transportation Cabinet (“the Cabinet”) did
+       not violate the Open Records Act (“the Act”) when it withheld records
+       containing medical information under KRS 61.878(1)(a). The Cabinet
+       also did not violate the Act when it required the use of a form in order
+       to comply with federal law.
+
+                                   Open Records Decision
+
+       Daniel Woodie (“Appellant”) submitted a request to the Cabinet seeking copies
+of records related to accessible parking placards belong to three private individuals.1
+In response, the Cabinet first asked the Appellant to fill out a form. When the
+Appellant declined to do so, the Cabinet issued a denial under the Drivers’ Privacy
+Protection Act (“DPPA”) and KRS 61.878(1)(a). Subsequently, the Appellant provided
+the required form, but the Cabinet maintained its denial on the basis that disclosure
+would violate DPPA. This appeal followed.
+
+      To start, the Appellant alleges that the Cabinet violated KRS 61.872(4) by
+requiring that he submit a form 2 before receiving records. Under that statute, “[a]
+public agency shall not require the use of any particular form for the submission of
+an open records request.” On appeal, the Cabinet explains that its compliance with
+DPPA requires it to mandate the submission of the form before it provides records.
+This is because DPPA prohibits the disclosure of certain types of personal information
+
+1   Specifically, the Appellant sought records documenting three categories of information: (1) “The
+existence and active administrative status of a valid accessible parking placard (handicap placard)
+that was in effect on the specific date of August 31, 2024”; (2) “The expiration date of the prior
+accessible parking placard assigned to them that immediately preceded the August 30, 2024
+timeframe”; and (3) “The existence of any currently valid accessible parking placard assigned to them
+as of the date of this request (June 17, 2026).”
+2   The form at issue here is the Cabinet’s “KCTC Form TC 94-1.”
+26-ORD-325
+Page 2
+
+
+
+found in motor vehicle records, see 18 U.S.C. § 2721(1), and subjects a violating
+agency to a financial penalties, see 18 U.S.C. § 2723(a). The Office has previously
+found that the Cabinet may require the use of a form that is necessary to ensure it
+has complied with DPPA. See 26-ORD-322. The present appeal presents no basis to
+depart from the reasoning of that decision. Therefore, the Cabinet did not violate the
+Act when it required the Appellant to complete a particular form before receiving
+records.
+
+       On appeal, the Cabinet raises KRS 61.878(1)(a) as a separate basis for denying
+the request. KRS 61.878(1)(a) exempts from disclosure “[p]ublic records containing
+information of a personal nature where the public disclosure thereof would constitute
+a clearly unwarranted invasion of personal privacy.” The proper application of
+KRS 61.878(1)(a) “requires a ‘comparative weighing of the antagonistic interests’—
+the privacy interest versus the policy of openness for the public good.” Cape Publ’ns
+v. City of Louisville, 147 S.W.3d 731, 734 (Ky. App. 2003) (quoting Ky. Bd. of Exam’rs
+of Psychologists v. Courier–Journal & Louisville Times Co., 826 S.W.2d 324, 327 (Ky.
+1992)). “[T]he question of whether an invasion of privacy is ‘clearly unwarranted’ is
+intrinsically situational, and can only be determined within a specific context.” Ky.
+Bd. of Exam’rs, 826 S.W.2d at 327.
+
+       The Cabinet explains that disclosure of the requested records “would reveal . . .
+the medical disability status of” the subjects of the Appellant’s request. The Cabinet
+further points to DPPA’s inclusion of “medical or disability information” in the
+definition of “personal information” restricted under that law. See 18 U.S.C.
+§ 2725(3). Indeed, the Office has consistently recognized a significant privacy interest
+in medical information that outweighs the ordinary public interest in disclosure. See,
+e.g., 26-ORD-269; 25-ORD-279; 19-ORD-207; 18-ORD-186; 09-ORD-059; 06-ORD-
+209; 03-ORD-208.
+
+       For his part, the Appellant argues that there is a diminished privacy interest
+in records related to accessible parking placards because those placards must be
+publicly displayed in a vehicle. Further, the Appellant frames his request as an
+attempt to “verify the administrative validity or timeline” of the placards. First, the
+privacy interest in personal information “is no less private simply because that
+information is available someplace.” Zink v. Commonwealth, Dep’t of Workers’
+Claims, 902 S.W.2d 825, 828 (Ky. App. 1994). Therefore, the Office concludes that
+there is a strong privacy interest in the records sought.
+
+      Moreover, the circumstances of this particular request present a “clearly
+unwarranted invasion of personal privacy.” The Appellant stated that he intended to
+use the requested records in a domestic case. See Hull v. Woodie, No. 24-D-00395
+(Kenton Fam. Ct.). That case concerns an interpersonal protective order (“IPO”) in
+force against the Appellant. See Woodie v. Hull, No. 2025-CA-0376, 2026 WL
+26-ORD-325
+Page 3
+
+
+
+1041479, at *2 (Ky. App. Apr. 17, 2026). The individual who obtained that IPO is one
+of the individuals whose information is sought in the Appellant’s request. The Kenton
+Family Court found that the Appellant had harassed that individual and had “created
+an implicit threat of physical harm” to her. Id. The Family Court’s order granting the
+IPO was affirmed by the Kentucky Court of Appeals. Id. at *9.
+
+      In the face of the significant privacy interest in medical information, especially
+when coupled with a valid IPO against the Appellant and in favor of one of the
+persons whose records he seeks, the Office concludes that disclosure of the records
+here would be a “clearly unwarranted invasion of personal privacy.” There is not a
+meaningful public interest in the ability of the subject of an IPO (which has been
+affirmed on appeal) to obtain records related to the individual who is protected by the
+IPO. Therefore, the Cabinet did not violate the Act when it withheld records that are
+exempt under KRS 61.878(1)(a).
+
+      A party aggrieved by this decision may appeal it by initiating an action in the
+appropriate circuit court under KRS 61.880(5) and KRS 61.882 within 30 days from
+the date of this decision. Under KRS 61.880(3), the Attorney General shall be notified
+of any action in circuit court, but shall not be named as a party in that action or in
+any subsequent proceedings. The Attorney General will accept notice of the complaint
+emailed to OAGAppeals@ky.gov.
+
+
+                                        Russell Coleman
+                                        Attorney General
+
+
+                                        /s/ Zachary M. Zimmerer
+                                        Zachary M. Zimmerer
+                                        Assistant Attorney General
+
+
+#534
+
+Distributed to:
+
+Daniel Woodie, Appellant
+Todd Shipp, Esq.
+Jesse W. Rowe, Esq.
+

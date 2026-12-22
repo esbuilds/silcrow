@@ -1,0 +1,12 @@
+{
+  "id": "mo",
+  "rule": "RSMo 610.023.3: \"the end of the third business day following the date the request is received by the custodian of records\". Counted by hand from the Office of Administration calendar (eval/jurisdictions/calendars/mo.json), less the days in its openForLocalBodies and the weekend rule; the day of receipt is day zero, and the statute gives no closed-day roll-forward.",
+  "cases": [
+    { "received": "2026-11-25", "due": "2026-12-01", "why": "Wed receipt; Thanksgiving (Thu Nov 26) is skipped; Fri Nov 27 is a State closure that a local body can work through, so it is day one; Tue Dec 1 is day three" },
+    { "received": "2026-03-07", "due": "2026-03-11", "why": "Sat receipt counts from the date received: Mon Mar 9 is day one" },
+    { "received": "2026-12-24", "due": "2026-12-30", "why": "Christmas (Fri Dec 25) skipped with the weekend, so Mon Dec 28 is day one" },
+    { "received": "2026-07-01", "due": "2026-07-07", "why": "Independence Day falls on Saturday, state offices closed Fri Jul 3; Jul 2 is day one" },
+    { "received": "2027-06-17", "due": "2027-06-23", "why": "Juneteenth falls on Saturday, offices closed Fri Jun 18; Mon Jun 21 is day one" },
+    { "received": "2026-09-04", "due": "2026-09-10", "why": "Labor Day (Mon Sep 7) skipped; Tue Sep 8 is day one" }
+  ]
+}

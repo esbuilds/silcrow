@@ -1,0 +1,102 @@
+{
+  "id": "mt",
+  "name": "Montana",
+  "law": "Montana public information requests, Mont. Code Ann. 2-6-1001 et seq.",
+  "clock": {
+    "count": 5,
+    "unit": "business",
+    "words": "5",
+    "unitWords": "business days",
+    "citation": "MCA 2-6-1006(3)(a)(i)",
+    "kind": "conditional",
+    "condition": "A public agency that is not a local government",
+    "requires": "acknowledge"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "MCA 2-6-1006(3)(a)(i)",
+    "note": "The acknowledgment runs from the agency's designated contact person receiving the request. The statute has no after-hours or closed-day rule. This clock never counts a date (kind conditional), so the holiday table is not needed; the business-day definition is in MCA 1-1-216(2)(c) if a later count is added."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "MCA 2-6-1006(3)(b)(i)(B)",
+    "conditions": "When the request cannot be readily identified and gathered, the 90-day period may be extended to 6 months if the agency determines 90 days is not feasible. The statute sets no day count for this.",
+    "notice": "Written notice explaining why the agency cannot respond within 90 days."
+  },
+  "exemptions": null,
+  "events": [
+    {
+      "kind": "production",
+      "words": "For a single, specific, clearly identifiable, and readily available public record, the agency provides the record within 5 working days of its acknowledgment of receipt. This does not apply to requests only for a specified person or property, such as applications, vital records, licenses, permits or registrations.",
+      "citation": "MCA 2-6-1006(3)(a)(i)(B)",
+      "rule": "produce"
+    },
+    {
+      "kind": "production (general)",
+      "words": "Otherwise the agency provides the information in a timely manner, which may be within 90 days of its acknowledgment of the request, or within 6 months if the agency gives written notice that 90 days is not feasible.",
+      "citation": "MCA 2-6-1006(3)(b)(i)",
+      "rule": "produce90"
+    }
+  ],
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "MCA 2-6-1006(3)(a)(i)",
+      "quote": "A public agency that is not a local government shall respond to a public information request by acknowledging receipt of the request within 5 business days of the agency's designated contact person receiving the request.",
+      "urls": [
+        "https://leg.mt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://leg.mt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html",
+            "found": true,
+            "sha256": "646ae320de59d603102b83b558a9188f96fc51015620ac70c3fd01953d7db3a9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "produce",
+      "citation": "MCA 2-6-1006(3)(a)(i)(B)",
+      "quote": "providing a specified public record to the requesting person within 5 working days of the agency's acknowledgment of receipt of the request if the request is for a single, specific, clearly identifiable, and readily available public record",
+      "urls": [
+        "https://leg.mt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://leg.mt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html",
+            "found": true,
+            "sha256": "646ae320de59d603102b83b558a9188f96fc51015620ac70c3fd01953d7db3a9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "produce90",
+      "citation": "MCA 2-6-1006(3)(b)(i)(A)",
+      "quote": "90 days of the agency's acknowledgment of the request",
+      "urls": [
+        "https://leg.mt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://leg.mt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html",
+            "found": true,
+            "sha256": "646ae320de59d603102b83b558a9188f96fc51015620ac70c3fd01953d7db3a9"
+          }
+        ]
+      }
+    }
+  ]
+}

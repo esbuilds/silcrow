@@ -1,0 +1,11 @@
+# Utah (ut)
+
+**Status: not built (second pass).** The clock text and the holiday statute were reached as static files, but no official 2026 state closure calendar was found, so the clock cannot be built.
+
+**Clock text found.** le.utah.gov serves static versioned files. The section page's default version is C63G-2-S204_2023050320230503.html (https://le.utah.gov/xcode/Title63G/Chapter2/C63G-2-S204_2023050320230503.html). Subsection (4)(b) reads: "as soon as reasonably possible, but no later than 10 business days after receiving a written request, or five business days after receiving a written request if the requester demonstrates that expedited response to the record request benefits the public rather than the person:". The section page lists no newer version in the part of the page the fetch returned, but the version list was not fully parsed, so confirm the current version before building. Not yet run through verify.mjs, since the holiday rule is missing.
+
+**Holiday statute found.** https://le.utah.gov/xcode/Title63G/Chapter1/C63G-1-S301_2026050620260506.html (63G-1-301, effective 5/6/2026, superseded 1/1/2027). It lists fixed days (January 1, July 4, July 24 Pioneer Day, November 11, December 25), weekday holidays (including Good Friday, subject to subsection (6)), Juneteenth under subsections (2)(c) and (d), and every Sunday. The Juneteenth rule (a Tuesday through Friday moves to the preceding Monday; a weekend moves to the following Monday) is not a shift the holiday schema can express, so a table built from the fixed entries alone would be wrong in some years. Two 2026 Utah bills (S.B. 193, State Legal Holiday Amendments, and H.B. 309, Juneteenth Observance) were seen in search results but not read.
+
+**Calendar.** The Division of Human Resource Management 2026 state holiday calendar was not found. The dhrm.utah.gov homepage has no holiday link, and a search returned only the statute and bills. Without the calendar there is no verified calendar rule.
+
+**Next step.** An official 2026 DHRM holiday schedule (or the enrolled 2026 holiday bill and the schedule that follows it). Then decide how the Juneteenth rule is modeled, and run verify.mjs on the clock, holidays and calendar rules.

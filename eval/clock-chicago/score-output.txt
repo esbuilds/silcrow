@@ -1,0 +1,73 @@
+1. Silcrow's date against the city's
+   all rows: 4391 later (5.77%), 43299 exact (56.88%), 28427 earlier, of 76117
+   without Police: 2756 later (9.45%), 20199 exact (69.23%), 6223 earlier, of 29178
+   without rows whose city date is the 10 or 21 business day date: 4391 later (6.97%), 43299 exact (68.69%), 15347 earlier, of 63037
+   the same, without Police: 2756 later (10.72%), 20199 exact (78.59%), 2747 earlier, of 25702
+2. By department
+   Human Resources: 126 later (6.98%), 1045 exact (57.89%), 634 earlier, of 1805
+   Police: 1635 later (3.48%), 23100 exact (49.21%), 22204 earlier, of 46939
+   Finance: 223 later (2.82%), 7499 exact (94.95%), 176 earlier, of 7898
+   Planning and Development: 508 later (7.97%), 3664 exact (57.47%), 2204 earlier, of 6376
+   Business Affairs & Consumer Protection: 495 later (17.18%), 1336 exact (46.37%), 1050 earlier, of 2881
+   Health: 891 later (32.60%), 974 exact (35.64%), 868 earlier, of 2733
+   Transportation: 41 later (1.68%), 2117 exact (86.90%), 278 earlier, of 2436
+   Water: 50 later (2.59%), 1685 exact (87.31%), 195 earlier, of 1930
+   City Clerk: 81 later (6.52%), 1098 exact (88.33%), 64 earlier, of 1243
+   Procurement Services: 201 later (34.60%), 121 exact (20.83%), 259 earlier, of 581
+   Housing: 21 later (5.92%), 140 exact (39.44%), 194 earlier, of 355
+   Public Building Commission: 7 later (3.41%), 191 exact (93.17%), 7 earlier, of 205
+   Ethics: 15 later (8.57%), 118 exact (67.43%), 42 earlier, of 175
+   Chicago Public Library: 18 later (24.66%), 37 exact (50.68%), 18 earlier, of 73
+   Cultural Affairs & Special Events: 79 later (16.22%), 174 exact (35.73%), 234 earlier, of 487
+3. By year received
+   2023: 1530 later (4.83%), 18178 exact (57.42%), 11950 earlier, of 31658
+   2024: 1711 later (5.57%), 16422 exact (53.46%), 12588 earlier, of 30721
+   2025: 775 later (9.13%), 5138 exact (60.50%), 2580 earlier, of 8493
+   2026: 375 later (7.15%), 3561 exact (67.89%), 1309 earlier, of 5245
+4. Later than the city, by the rule that reproduces the city's date
+   2393  day of receipt counted as day one
+        e.g. row-2bms_4ysk-nugx Human Resources: received 2025-04-08, city 2025-04-14, Silcrow 2025-04-15
+        e.g. row-2ii4-erau_k27b Human Resources: received 2025-03-14, city 2025-03-20, Silcrow 2025-03-21
+        e.g. row-2n5n~jdvv~2ybn Human Resources: received 2024-10-22, city 2024-10-28, Silcrow 2024-10-29
+   1232  holiday list: five business days on the city's calendar
+        e.g. row-2rdb~k4k7.vfxh Human Resources: received 2024-11-27, city 2024-12-05, Silcrow 2024-12-06
+        e.g. row-2ziw-gtxf_2r3v Human Resources: received 2023-11-20, city 2023-11-28, Silcrow 2023-11-29
+        e.g. row-4hqe-afw5~8ff3 Human Resources: received 2023-11-20, city 2023-11-28, Silcrow 2023-11-29
+   653  five weekdays, a holiday not skipped
+        e.g. row-2ahn-kirw~fsu3 Human Resources: received 2025-10-09, city 2025-10-16, Silcrow 2025-10-17
+        e.g. row-35xy.46nx-qp58 Human Resources: received 2024-07-01, city 2024-07-08, Silcrow 2024-07-09
+        e.g. row-8zvu-wv8j~7d9s Human Resources: received 2025-01-15, city 2025-01-22, Silcrow 2025-01-23
+   45  no rule matches
+        e.g. row-7q64-uttc~grne Human Resources: received 2025-10-17, city 2025-10-21, Silcrow 2025-10-24
+        e.g. row-9u4x.bmdj_5f73 Human Resources: received 2025-09-15, city 2025-09-16, Silcrow 2025-09-22
+        e.g. row-bt76~8t2c-f8fy Human Resources: received 2025-09-27, city 2025-09-30, Silcrow 2025-10-03
+   42  five calendar days
+        e.g. row-7tv6~ftew.smhp Human Resources: received 2025-10-01, city 2025-10-06, Silcrow 2025-10-08
+        e.g. row-ec4e-3xxx_z4y8 Human Resources: received 2025-10-15, city 2025-10-20, Silcrow 2025-10-22
+        e.g. row-hhgi-38r8-q8ej Human Resources: received 2025-10-15, city 2025-10-20, Silcrow 2025-10-22
+   17  due the day it was received
+        e.g. row-83w7-mazq~fzn8 Human Resources: received 2025-10-24, city 2025-10-24, Silcrow 2025-10-31
+        e.g. row-j7s6.3q6w~72ii Human Resources: received 2025-10-21, city 2025-10-21, Silcrow 2025-10-28
+        e.g. row-356y.vgpi~r4jh Police: received 2024-10-24, city 2024-10-24, Silcrow 2024-10-31
+   9  city date on a weekend or city holiday
+        e.g. row-3gs8.jgqs.pzc3 Finance: received 2023-09-01, city 2023-09-09, Silcrow 2023-09-11
+        e.g. row-5hzi-fzgj-civr Finance: received 2023-09-01, city 2023-09-09, Silcrow 2023-09-11
+        e.g. row-cu5p_whja.br5w Finance: received 2023-09-01, city 2023-09-09, Silcrow 2023-09-11
+   calendar days later: 1: 3449, 3: 568, 4: 196, 2: 120, 5: 23, 6: 19, 7: 13, 8: 3
+   state closures the city works through, in Silcrow's count: none: 3086; General Election Day 2024-11-05: 380; Day after Thanksgiving 2023-11-24: 369; Day after Thanksgiving 2024-11-29: 341; Day after Thanksgiving 2025-11-28: 97; General Election Day 2026-11-03: 77; Day after Thanksgiving 2026-11-27: 41
+   every scored row whose count skips one of those days: 1305 later (64.64%), 175 exact (8.67%), 539 earlier, of 2019
+5. Earlier than the city, by the rule that reproduces the city's date
+   7621  ten business days: five plus the 3(e) extension
+   6834  no rule matches
+   5459  21 business days: the commercial or recurrent requester period
+   4288  receipt moved: five business days from the next business day
+   3156  receipt on a closed day: five business days from the next open day
+   1009  holiday list: five business days on the city's calendar
+   60  city date on a weekend or city holiday
+6. Not scored: 547 of 76664
+   426  blank or unreadable date
+   51  due more than a year after received
+   44  due before received
+   20  read to learn the format
+   6  received after the day the data was frozen
+7. Silcrow gave no date on 0 of 76117

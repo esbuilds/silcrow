@@ -1,0 +1,13 @@
+{
+  "id": "nv",
+  "rule": "NRS 239.0107(1): \"Not later than the end of the fifth business day after the date on which the person who has legal custody or control of a public book or record ... receives a written or oral request\". Counted by hand from the 2026 Nevada closure list (eval/jurisdictions/calendars/nv.json); the day of receipt is day zero, and the statute gives no closed-day roll-forward.",
+  "cases": [
+    { "received": "2026-11-24", "due": "2026-12-03", "why": "Tue receipt; Thanksgiving (Thu Nov 26) and Family Day (Fri Nov 27) are closed; Mon Nov 30 is day two" },
+    { "received": "2026-10-29", "due": "2026-11-06", "why": "Thu receipt; Nevada Day is observed Fri Oct 30 (last Friday in October), so Mon Nov 2 is day one" },
+    { "received": "2026-06-12", "due": "2026-06-22", "why": "Fri receipt; Juneteenth (Fri Jun 19) is closed, so Mon Jun 22 is day five" },
+    { "received": "2026-07-02", "due": "2026-07-10", "why": "Thu receipt; Independence Day falls on Saturday, so offices close Fri Jul 3; Mon Jul 6 is day one" },
+    { "received": "2026-10-09", "due": "2026-10-16", "why": "Fri receipt; Columbus Day (Mon Oct 12) is not a Nevada closure, so it is a business day and day one" },
+    { "received": "2026-12-21", "due": "2026-12-29", "why": "Mon receipt; Christmas Eve (Thu Dec 24) is not a Nevada closure and counts as day three; Christmas (Fri Dec 25) is skipped" }
+  ],
+  "extended": []
+}

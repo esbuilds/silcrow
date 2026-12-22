@@ -1,0 +1,15 @@
+{
+  "id": "hi",
+  "rule": "HAR 2-71-13(a): \"The agency shall disclose the record within a reasonable time not to exceed ten business days.\" Business day per HAR 2-71-2 (excludes weekends and HRS chapter 8 state holidays). Counted by hand from the DHRD calendar (eval/jurisdictions/calendars/hi.json); the day of receipt is day zero, and the rule gives no closed-day roll-forward.",
+  "cases": [
+    { "received": "2026-03-23", "due": "2026-04-08", "why": "Mon receipt; Prince Jonah Kuhio Kalanianaole Day (Thu Mar 26) and Good Friday (Fri Apr 3) are closed; Fri Apr 3 is skipped, Mon Apr 6 is day eight, Wed Apr 8 is day ten" },
+    { "received": "2026-06-08", "due": "2026-06-23", "why": "Mon receipt; King Kamehameha I Day (Thu Jun 11) is closed and skipped; Tue Jun 23 is day ten" },
+    { "received": "2026-07-02", "due": "2026-07-17", "why": "Thu receipt; Independence Day falls on Saturday, so the state observes Fri Jul 3; Mon Jul 6 is day one, Fri Jul 17 is day ten" },
+    { "received": "2026-11-04", "due": "2026-11-19", "why": "Wed receipt; General Election Day (Tue Nov 3) is before the count; Veterans Day (Wed Nov 11) is closed and skipped; Thu Nov 12 is day five and Thu Nov 19 is day ten" },
+    { "received": "2026-08-17", "due": "2026-09-01", "why": "Mon receipt; Statehood Day (Fri Aug 21, third Friday in August) is closed; Tue Sep 1 is day ten" },
+    { "received": "2026-12-24", "due": "2027-01-11", "why": "Thu receipt; Christmas (Fri Dec 25) and New Year's Day 2027 (Fri Jan 1) are closed; Mon Dec 28 is day one, Thu Dec 31 is day four, Mon Jan 4 is day five, and Mon Jan 11 is day ten" }
+  ],
+  "extended": [
+    { "received": "2026-03-02", "due": "2026-03-31", "why": "Mon receipt; an acknowledgment under HAR 2-71-13(c) sets a notice date not to exceed 20 business days after receipt; Thu Mar 26 is skipped, so day 20 is Tue Mar 31" }
+  ]
+}

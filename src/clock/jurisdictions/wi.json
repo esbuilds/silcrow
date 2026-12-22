@@ -1,0 +1,48 @@
+{
+  "id": "wi",
+  "name": "Wisconsin",
+  "law": "Public Records Law, Wis. Stat. 19.31 to 19.39",
+  "clock": {
+    "count": null,
+    "unit": "none",
+    "words": "as soon as practicable and without delay",
+    "unitWords": "",
+    "citation": "Wis. Stat. 19.35(4)(a)",
+    "requires": "produce"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Wis. Stat. 19.35(4)(a)",
+    "note": "The statute sets no number of days. The duty runs from the request, and it has no after-hours or closed-day rule. No due date is shown."
+  },
+  "holidays": {
+    "citation": "Not used: unit none",
+    "fixed": [],
+    "nth": [],
+    "published": [],
+    "note": "The clock has no due date, so no holiday table is used."
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Wis. Stat. 19.35(4)(a)",
+      "quote": "Each authority, upon request for any record, shall, as soon as practicable and without delay, either fill the request or notify the requester of the authority’s determination to deny the request in whole or in part and the reasons therefor.",
+      "urls": [
+        "https://docs.legis.wisconsin.gov/document/statutes/19.35(4)(a)"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://docs.legis.wisconsin.gov/document/statutes/19.35(4)(a)",
+            "found": true,
+            "sha256": "080f55206b00f9dcf8742685f2754e0bc80cbe5beb4e3251a5cbf5c7ccda7a09"
+          }
+        ]
+      }
+    }
+  ]
+}

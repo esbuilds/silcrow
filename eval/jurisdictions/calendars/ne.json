@@ -1,0 +1,20 @@
+{
+  "id": "ne",
+  "what": "Days Nebraska state offices are closed under the Department of Administrative Services' State Personnel Holiday Schedule. The schedule lists the holidays by rule (for example, Arbor Day is the last Friday in April), not by date, and no dated 2026 or 2027 list was found on the Department's site. The dates here are the rules applied to each year, with the Department's weekend rule (a holiday on a Saturday is observed Friday; on a Sunday, Monday). Copied and computed by hand on 2026-12-15. Years 2024 and 2025 are not included because no dated list was found for them; the rules themselves are the same in every year.",
+  "years": {
+    "2026": {
+      "source": "Nebraska Department of Administrative Services, State Personnel Holiday Schedule (rules applied to 2026)",
+      "url": "https://das.nebraska.gov/personnel/holiday.html",
+      "dates": ["2026-01-01", "2026-01-19", "2026-02-16", "2026-04-24", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-10-12", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-25"]
+    },
+    "2027": {
+      "source": "Nebraska Department of Administrative Services, State Personnel Holiday Schedule (rules applied to 2027, including New Year's Day 2028 observed Friday, December 31, 2027)",
+      "url": "https://das.nebraska.gov/personnel/holiday.html",
+      "dates": ["2027-01-01", "2027-01-18", "2027-02-15", "2027-04-30", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-10-11", "2027-11-11", "2027-11-25", "2027-11-26", "2027-12-24", "2027-12-31"]
+    }
+  },
+  "openForLocalBodies": {
+    "dates": ["2026-04-24", "2026-11-27", "2027-04-30", "2027-11-26"],
+    "why": "Arbor Day and the day after Thanksgiving close state offices. Neb. Rev. Stat. 84-712(4) asks whether the custodian's own offices are closed, and a city, county or school district can be open. Omaha's public libraries are open on Arbor Day. The clock counts both, which gives the earlier date. Changed 2026-12-17."
+  }
+}

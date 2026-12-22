@@ -1,0 +1,61 @@
+{
+  "id": "nc",
+  "name": "North Carolina",
+  "law": "Public Records Act, N.C. Gen. Stat. Chapter 132",
+  "clock": {
+    "count": null,
+    "unit": "none",
+    "words": "as promptly as possible",
+    "unitWords": "",
+    "citation": "N.C. Gen. Stat. 132-6(a)",
+    "requires": "produce"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "N.C. Gen. Stat. 132-6(a)",
+    "note": "The statute sets no number of days and no receipt rule. There is no due date to compute; the custodian must furnish copies as promptly as possible."
+  },
+  "holidays": {
+    "citation": "Not used: the clock is unit none, so no due date is computed.",
+    "fixed": [],
+    "nth": [],
+    "easter": [],
+    "observed": {
+      "saturday": 0,
+      "sunday": 0
+    },
+    "published": [],
+    "words": "North Carolina state holidays",
+    "note": "Unused for this state: no business-day count applies."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "N.C. Gen. Stat. 132-6(a)",
+    "conditions": "No fixed extension; the statute sets no outer date.",
+    "notice": ""
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "N.C. Gen. Stat. 132-6(a)",
+      "quote": "Every custodian of public records shall permit any record in the custodian's custody to be inspected and examined at reasonable times and under reasonable supervision by any person, and shall, as promptly as possible, furnish copies thereof upon payment of any fees as may be prescribed by law.",
+      "urls": [
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_132/GS_132-6.html"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_132/GS_132-6.html",
+            "found": true,
+            "sha256": "10889dc6b2dd388bbbce3d4861cb1b5fac41a20011a6174a8bd6159513d23374"
+          }
+        ]
+      }
+    }
+  ]
+}

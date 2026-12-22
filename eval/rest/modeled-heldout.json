@@ -1,0 +1,116 @@
+{
+  "set": "heldout",
+  "note": "The rest lists and both call counts are modeled from the corpus, not measured on a site. The graph and keyword lists are the recorded live run of 2026-11-14. The model assumes the Jira remote-link endpoint returns the automatic \"mentioned in\" links, and counts one page fetch per page.",
+  "calls": {
+    "rest": 62,
+    "graph": 18
+  },
+  "requests": [
+    {
+      "requestId": "H1",
+      "workItems": 10,
+      "graph": [
+        "P101",
+        "P107",
+        "P302",
+        "P305",
+        "P702",
+        "P701",
+        "P104",
+        "P301",
+        "P304",
+        "P404",
+        "P704",
+        "P703"
+      ],
+      "keyword": [
+        "P701",
+        "P705"
+      ],
+      "rest": [
+        "P104",
+        "P101",
+        "P107",
+        "P301",
+        "P304",
+        "P302",
+        "P305",
+        "P404",
+        "P701",
+        "P702",
+        "P703",
+        "P704"
+      ],
+      "restCalls": {
+        "jql": 1,
+        "remotelink": 10,
+        "pages": 12,
+        "total": 23
+      },
+      "graphCalls": 6
+    },
+    {
+      "requestId": "H2",
+      "workItems": 15,
+      "graph": [
+        "P302",
+        "P305",
+        "P501",
+        "P502",
+        "P505",
+        "P504",
+        "P802",
+        "P801",
+        "P301",
+        "P304",
+        "P303",
+        "P503",
+        "P804",
+        "P803",
+        "F09",
+        "P401",
+        "P402",
+        "P403",
+        "P205",
+        "P206",
+        "P404",
+        "F03"
+      ],
+      "keyword": [
+        "other:Search record REC-2, 2026-11-14 18:37:51",
+        "P801"
+      ],
+      "rest": [
+        "P301",
+        "P304",
+        "P302",
+        "P305",
+        "P303",
+        "P501",
+        "P502",
+        "P505",
+        "P503",
+        "P504",
+        "P801",
+        "P802",
+        "P803",
+        "P804",
+        "F09",
+        "P205",
+        "P206",
+        "P401",
+        "P402",
+        "P403",
+        "P404",
+        "F03"
+      ],
+      "restCalls": {
+        "jql": 2,
+        "remotelink": 15,
+        "pages": 22,
+        "total": 39
+      },
+      "graphCalls": 12
+    }
+  ]
+}

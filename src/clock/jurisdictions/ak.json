@@ -1,0 +1,266 @@
+{
+  "id": "ak",
+  "name": "Alaska",
+  "law": "Alaska Public Records Act, AS 40.25.110 to 40.25.220; 2 AAC 96",
+  "clock": {
+    "count": 10,
+    "unit": "working",
+    "words": "10th",
+    "unitWords": "working day",
+    "kind": "conditional",
+    "condition": "2 AAC 96 applies to a \"public agency\" as defined in AS 40.25.220, \"but is limited to public agencies in the executive branch of the state not excluded by AS 40.25.123\" (2 AAC 96.900(7)). For a state executive-branch agency the records are due \"not later than the 10th working day after the date the agency receives a request.\" AS 40.25.110 itself sets no deadline for other public agencies.",
+    "citation": "2 AAC 96.325(a)",
+    "requires": "produce"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "2 AAC 96.325(a)",
+    "note": "The count runs from the date the agency receives a request that complies with 2 AAC 96. There is no after-hours or closed-day rule, so it counts from the date received, which gives the earlier deadline. Readily available records are outside these procedures (2 AAC 96.100(b))."
+  },
+  "holidays": {
+    "citation": "AS 44.12.010, 44.12.020 and 44.12.025; 2 AAC 96.900(10)",
+    "fixed": [
+      {
+        "name": "New Year's Day",
+        "month": 1,
+        "day": 1
+      },
+      {
+        "name": "Juneteenth Day",
+        "month": 6,
+        "day": 19
+      },
+      {
+        "name": "Independence Day",
+        "month": 7,
+        "day": 4
+      },
+      {
+        "name": "Alaska Day",
+        "month": 10,
+        "day": 18
+      },
+      {
+        "name": "Veterans' Day",
+        "month": 11,
+        "day": 11
+      },
+      {
+        "name": "Christmas Day",
+        "month": 12,
+        "day": 25
+      }
+    ],
+    "nth": [
+      {
+        "name": "Martin Luther King, Jr.'s Birthday",
+        "month": 1,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Presidents' Day",
+        "month": 2,
+        "weekday": 1,
+        "n": 3
+      },
+      {
+        "name": "Seward's Day",
+        "month": 3,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Memorial Day",
+        "month": 5,
+        "weekday": 1,
+        "n": -1
+      },
+      {
+        "name": "Labor Day",
+        "month": 9,
+        "weekday": 1,
+        "n": 1
+      },
+      {
+        "name": "Thanksgiving Day",
+        "month": 11,
+        "weekday": 4,
+        "n": 4
+      }
+    ],
+    "observed": {
+      "saturday": -1,
+      "sunday": 1
+    },
+    "published": [],
+    "words": "Alaska legal holidays",
+    "note": "A working day is every day except Saturday, Sunday or a legal state holiday (2 AAC 96.900(10)). AS 44.12.020 makes the Monday after a Sunday holiday a legal holiday too, and AS 44.12.025 makes the Friday before a Saturday holiday a legal holiday for state officers and employees, which is who 2 AAC 96 covers. An unexpected closure is not on that list, so under 2 AAC 96 it doesn't extend the deadline; this clock shows no date, and a closure a clerk enters would only matter if it ever did. A day proclaimed a legal holiday by the President or the governor (44.12.010(a)(14)) can't be known ahead; the clerk enters it as a closure. The day after Thanksgiving is not a legal holiday. Years before 2026 use the current text; earlier versions weren't checked."
+  },
+  "extension": {
+    "count": 10,
+    "unit": "working",
+    "citation": "2 AAC 96.325(d)",
+    "conditions": "Only for the documents affected by one of the five circumstances in 96.325(d)(1) to (5): records in separate field offices, a voluminous request, a needed employee on leave, a peak workload period, or a need to consult legal counsel. A further extension needs the attorney general (96.325(e)).",
+    "notice": "Within the basic 10-working-day period, with the reasons, the date the agency expects to furnish the records or decide, and a statement that the extension is not invoked for purposes of delay."
+  },
+  "tolls": [
+    "fees"
+  ],
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "2 AAC 96.325(a)",
+      "quote": "Except as otherwise provided in this section, as soon as practicable, but not later than the 10th working day after the date the agency receives a request for public records that complies with this chapter, the public agency shall (1) furnish all requested records that are disclosable;",
+      "urls": [
+        "https://www.akleg.gov/basis/aac.asp?media=print&secStart=2.96.325&secEnd=2.96.325"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:37:22.724Z",
+        "results": [
+          {
+            "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=2.96.325&secEnd=2.96.325",
+            "found": true,
+            "sha256": "d133dc90c86b7a09ac413059c11b86f0aef1e6a784dfe2775f5129fb217c0974"
+          }
+        ]
+      }
+    },
+    {
+      "id": "public-agency",
+      "citation": "2 AAC 96.900(7)",
+      "quote": "\"public agency\" has the same meaning as in AS 40.25.220, but is limited to public agencies in the executive branch of the state not excluded by AS 40.25.123;",
+      "urls": [
+        "https://www.akleg.gov/basis/aac.asp?media=print&secStart=2.96.900&secEnd=2.96.900"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:37:22.724Z",
+        "results": [
+          {
+            "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=2.96.900&secEnd=2.96.900",
+            "found": true,
+            "sha256": "2b96a3f55b1ac16582be525f1254fb1a60aa2efab10b34fb0a5182b97367f14f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "working-day",
+      "citation": "2 AAC 96.900(10)",
+      "quote": "\"working day\" means every day except Saturday, Sunday, or a legal state holiday.",
+      "urls": [
+        "https://www.akleg.gov/basis/aac.asp?media=print&secStart=2.96.900&secEnd=2.96.900"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:37:22.724Z",
+        "results": [
+          {
+            "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=2.96.900&secEnd=2.96.900",
+            "found": true,
+            "sha256": "2b96a3f55b1ac16582be525f1254fb1a60aa2efab10b34fb0a5182b97367f14f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extension",
+      "citation": "2 AAC 96.325(d)",
+      "quote": "A public agency may extend the basic 10-working-day period established under (a) of this section for a period not to exceed 10 additional working days by providing notice to the requester within the basic 10-working-day period.",
+      "urls": [
+        "https://www.akleg.gov/basis/aac.asp?media=print&secStart=2.96.325&secEnd=2.96.325"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:37:22.724Z",
+        "results": [
+          {
+            "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=2.96.325&secEnd=2.96.325",
+            "found": true,
+            "sha256": "d133dc90c86b7a09ac413059c11b86f0aef1e6a784dfe2775f5129fb217c0974"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fees",
+      "citation": "2 AAC 96.325(c)",
+      "quote": "is excluded from the 10-working-day period of (a) of this section, or any extension of that period.",
+      "urls": [
+        "https://www.akleg.gov/basis/aac.asp?media=print&secStart=2.96.325&secEnd=2.96.325"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:37:22.724Z",
+        "results": [
+          {
+            "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=2.96.325&secEnd=2.96.325",
+            "found": true,
+            "sha256": "d133dc90c86b7a09ac413059c11b86f0aef1e6a784dfe2775f5129fb217c0974"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays",
+      "citation": "AS 44.12.010(a)",
+      "quote": "(4) the last Monday of March, known as Seward's Day; (5) the last Monday in May, known as Memorial Day; (6) the 19th of June, known as Juneteenth Day;",
+      "urls": [
+        "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=44.12.010&secEnd=44.12.025"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:37:22.724Z",
+        "results": [
+          {
+            "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=44.12.010&secEnd=44.12.025",
+            "found": true,
+            "sha256": "5171ba0c94880e8bdc4f65615ad24184bfbeec3a3f89706a2a1919b9b0ae7a4f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-sunday",
+      "citation": "AS 44.12.020",
+      "quote": "falls on a Sunday, Sunday and the following Monday are both legal holidays.",
+      "urls": [
+        "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=44.12.010&secEnd=44.12.025"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:37:22.724Z",
+        "results": [
+          {
+            "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=44.12.010&secEnd=44.12.025",
+            "found": true,
+            "sha256": "5171ba0c94880e8bdc4f65615ad24184bfbeec3a3f89706a2a1919b9b0ae7a4f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "holidays-saturday",
+      "citation": "AS 44.12.025",
+      "quote": "If a holiday listed in AS 44.12.010 falls on a Saturday, the Saturday and the preceding Friday are both legal holidays for officers and employees of the state.",
+      "urls": [
+        "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=44.12.010&secEnd=44.12.025"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-17T00:37:22.724Z",
+        "results": [
+          {
+            "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=44.12.010&secEnd=44.12.025",
+            "found": true,
+            "sha256": "5171ba0c94880e8bdc4f65615ad24184bfbeec3a3f89706a2a1919b9b0ae7a4f"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "oh",
+  "name": "Ohio",
+  "law": "Public Records Act, Ohio Revised Code 149.43",
+  "clock": {
+    "count": null,
+    "unit": "none",
+    "words": "promptly",
+    "unitWords": "",
+    "citation": "Ohio Revised Code 149.43(B)(1)",
+    "requires": "produce"
+  },
+  "receipt": {
+    "afterHoursNextDay": false,
+    "closedDayMovesDayZero": false,
+    "citation": "Ohio Revised Code 149.43(B)(1)",
+    "note": "The statute sets no number of days and no receipt rule. Records must be promptly prepared and made available; the copy-transmission duty in 149.43(B)(7) is 'within a reasonable period of time' and is not computed as a day count."
+  },
+  "holidays": {
+    "citation": "Not used: the clock is unit none, so no due date is computed.",
+    "fixed": [],
+    "nth": [],
+    "easter": [],
+    "observed": {
+      "saturday": 0,
+      "sunday": 0
+    },
+    "published": [],
+    "words": "Ohio state holidays",
+    "note": "Unused for this state: no business-day count applies."
+  },
+  "extension": {
+    "count": null,
+    "unit": "none",
+    "citation": "Ohio Revised Code 149.43(B)(1)",
+    "conditions": "No fixed extension; the statute sets no outer date.",
+    "notice": ""
+  },
+  "exemptions": null,
+  "rules": [
+    {
+      "id": "clock",
+      "citation": "Ohio Revised Code 149.43(B)(1)",
+      "quote": "all public records responsive to the request shall be promptly prepared and made available for inspection to the requester at all reasonable times during regular business hours.",
+      "urls": [
+        "https://codes.ohio.gov/ohio-revised-code/section-149.43"
+      ],
+      "status": "verified",
+      "checked": {
+        "at": "2026-12-15T22:28:39.859Z",
+        "results": [
+          {
+            "url": "https://codes.ohio.gov/ohio-revised-code/section-149.43",
+            "found": true,
+            "sha256": "51b848170b6dbd623e6343ccfc560dbcd93144bc817e8d152bd009099f4f10da"
+          }
+        ]
+      }
+    }
+  ]
+}
